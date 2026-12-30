@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/*.csv
+data/*.db
+_arsip/
+# file .pbix lama di folder utama; versi resmi ada di powerbi/
+/*.pbix

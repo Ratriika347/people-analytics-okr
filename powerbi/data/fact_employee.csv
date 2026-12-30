@@ -1,0 +1,1471 @@
+emp_id,dept_key,role_key,tenure_key,JobLevel,KelompokUsia,KuartilGaji,Lembur,PerjalananDinas,KepuasanKerja,KepuasanLingkungan,KeterlibatanKerja,WorkLifeBalance,RatingKinerja,YearsAtCompany,YearsSinceLastPromotion,Keluar,SkorRisiko,TingkatRisiko
+EMP-A119A169C8,3,8,4,2,41-50,Q3,Ya,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,1 Buruk,Excellent,6,0,1,0.892,Tinggi
+EMP-7878499EFF,2,7,4,2,41-50,Q3,Tidak,Sering,2 Sedang,3 Tinggi,2 Sedang,3 Baik,Outstanding,10,1,0,0.086,Rendah
+EMP-EC04DDE666,2,3,1,1,31-40,Q1 terendah,Ya,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,0,0,1,0.88,Tinggi
+EMP-0EF0D40471,2,7,4,1,31-40,Q1 terendah,Ya,Sering,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,8,3,0,0.549,Sedang
+EMP-B084841F33,2,3,2,1,26-30,Q2,Tidak,Kadang,2 Sedang,1 Rendah,3 Tinggi,3 Baik,Excellent,2,2,0,0.565,Sedang
+EMP-2D4872983D,2,3,4,1,31-40,Q2,Tidak,Sering,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,7,3,0,0.322,Rendah
+EMP-34AC4440A9,2,3,1,1,51-60,Q1 terendah,Ya,Kadang,1 Rendah,3 Tinggi,4 Sangat tinggi,2 Cukup,Outstanding,1,0,0,0.593,Sedang
+EMP-EDF909FCDB,2,3,1,1,26-30,Q1 terendah,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,1,0,0,0.244,Rendah
+EMP-9BB0A6C0DF,2,5,4,3,31-40,Q4 tertinggi,Tidak,Sering,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Outstanding,9,1,0,0.259,Rendah
+EMP-BBC1C5004B,2,1,4,2,31-40,Q3,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,7,7,0,0.314,Rendah
+EMP-425C97D992,2,3,3,1,31-40,Q1 terendah,Tidak,Kadang,2 Sedang,1 Rendah,4 Sangat tinggi,3 Baik,Excellent,5,0,0,0.231,Rendah
+EMP-13C248072C,2,3,4,2,26-30,Q2,Ya,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,9,0,0,0.368,Sedang
+EMP-67756EB3BC,2,7,3,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,5,4,0,0.512,Sedang
+EMP-F7D9556FC0,2,3,2,1,31-40,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,2,1,0,0.269,Rendah
+EMP-341C0D0AD3,2,3,3,1,26-30,Q1 terendah,Ya,Kadang,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,4,0,1,0.942,Tinggi
+EMP-E883335D29,2,5,4,3,26-30,Q4 tertinggi,Tidak,Kadang,1 Rendah,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,10,8,0,0.107,Rendah
+EMP-63F95BD4AE,2,7,4,1,31-40,Q2,Ya,Kadang,2 Sedang,1 Rendah,4 Sangat tinggi,2 Cukup,Excellent,6,0,0,0.36,Sedang
+EMP-BD10072383,2,3,1,1,18-25,Q2,Ya,Tidak pernah,4 Sangat tinggi,4 Sangat tinggi,4 Sangat tinggi,2 Cukup,Excellent,1,0,0,0.397,Sedang
+EMP-2DFB4DEC78,3,4,5,4,51-60,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,25,3,0,0.099,Rendah
+EMP-E747EFAE9E,2,7,2,1,31-40,Q2,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,3,1,0,0.527,Sedang
+EMP-52D171A9ED,2,5,3,2,18-25,Q2,Tidak,Tidak pernah,3 Tinggi,1 Rendah,4 Sangat tinggi,2 Cukup,Excellent,4,1,0,0.03,Rendah
+EMP-899EA88AD9,3,9,3,1,31-40,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,2 Sedang,3 Baik,Outstanding,5,0,1,0.822,Tinggi
+EMP-D5478AB081,2,6,5,3,31-40,Q4 tertinggi,Tidak,Kadang,2 Sedang,1 Rendah,3 Tinggi,3 Baik,Excellent,12,2,0,0.062,Rendah
+EMP-0CB4107897,2,7,1,1,18-25,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,0,0,0,0.256,Rendah
+EMP-144AA15D74,2,7,3,1,31-40,Q2,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Excellent,4,1,1,0.442,Sedang
+EMP-B7E601C21E,2,4,5,5,51-60,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,14,4,0,0.004,Rendah
+EMP-C020A2E35C,2,7,4,1,31-40,Q2,Ya,Sering,1 Rendah,2 Sedang,1 Rendah,3 Baik,Outstanding,10,6,1,0.954,Tinggi
+EMP-3FC856D0B0,3,8,4,2,41-50,Q3,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,9,4,0,0.355,Sedang
+EMP-AFE9966558,2,1,5,3,41-50,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,22,5,0,0.032,Rendah
+EMP-316073C8E2,3,4,2,5,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,2 Cukup,Excellent,2,2,0,0.314,Rendah
+EMP-2F50806117,2,3,1,1,31-40,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,1,0,0,0.493,Sedang
+EMP-C08C28F969,2,1,3,2,41-50,Q3,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,4,1,0,0.15,Rendah
+EMP-B7357E6FB3,2,3,4,1,26-30,Q1 terendah,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,10,1,0,0.542,Sedang
+EMP-9AAA8329C9,3,9,1,2,31-40,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,1,0,1,0.089,Rendah
+EMP-FC0678C5C3,2,7,2,1,18-25,Q1 terendah,Ya,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,2,2,1,0.686,Sedang
+EMP-12A1883F7D,2,7,3,1,41-50,Q1 terendah,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,4 Sangat tinggi,2 Cukup,Excellent,5,1,0,0.018,Rendah
+EMP-5CB8A3EB8F,3,9,2,1,41-50,Q1 terendah,Ya,Kadang,3 Tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,3,0,1,0.929,Tinggi
+EMP-1A1D17C1FA,3,9,2,1,31-40,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.322,Rendah
+EMP-43ED17983F,2,7,1,1,31-40,Q2,Ya,Kadang,1 Rendah,2 Sedang,2 Sedang,4 Sangat baik,Excellent,1,0,0,0.714,Tinggi
+EMP-B342D01507,3,8,3,2,31-40,Q3,Tidak,Sering,1 Rendah,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,5,1,0,0.317,Rendah
+EMP-F59CEA3A6B,2,3,1,1,31-40,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,1,0,0,0.193,Rendah
+EMP-B470CB5DF0,2,3,1,1,26-30,Q1 terendah,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,1,0,0,0.117,Rendah
+EMP-9B7345D14F,2,3,1,1,26-30,Q1 terendah,Tidak,Kadang,3 Tinggi,1 Rendah,1 Rendah,2 Cukup,Excellent,1,0,1,0.954,Tinggi
+EMP-DA3710D89F,3,8,4,3,26-30,Q4 tertinggi,Tidak,Sering,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,9,1,0,0.199,Rendah
+EMP-FBBB4B4208,2,3,5,2,26-30,Q2,Tidak,Sering,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Outstanding,12,3,0,0.193,Rendah
+EMP-0CDF2EA556,2,6,5,5,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,22,15,1,0.258,Rendah
+EMP-AF8A64F81C,3,8,4,2,31-40,Q2,Tidak,Tidak pernah,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Outstanding,9,8,0,0.554,Sedang
+EMP-F75EDBA660,2,7,1,1,31-40,Q2,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Outstanding,1,0,0,0.611,Sedang
+EMP-BA9B56999A,3,8,4,2,41-50,Q3,Ya,Sering,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Outstanding,9,0,0,0.637,Sedang
+EMP-A64AA82142,2,3,1,1,31-40,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,1,0,0,0.074,Rendah
+EMP-01F0EEC94E,2,3,1,3,41-50,Q3,Ya,Kadang,3 Tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,1,0,1,0.826,Tinggi
+EMP-1C1F074CC2,2,3,2,1,26-30,Q2,Ya,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,2,2,1,0.925,Tinggi
+EMP-3D1E42D746,3,8,3,2,41-50,Q3,Ya,Kadang,1 Rendah,2 Sedang,3 Tinggi,2 Cukup,Outstanding,4,1,0,0.781,Tinggi
+EMP-00A2E7E26E,2,1,3,3,31-40,Q4 tertinggi,Ya,Tidak pernah,1 Rendah,3 Tinggi,2 Sedang,3 Baik,Excellent,4,2,0,0.389,Sedang
+EMP-E7A344EFBA,3,8,2,2,26-30,Q2,Ya,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,2 Cukup,Excellent,2,0,0,0.837,Tinggi
+EMP-C612FB5234,2,6,5,3,31-40,Q4 tertinggi,Ya,Sering,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,15,8,0,0.203,Rendah
+EMP-A2B7C7A090,3,8,4,3,31-40,Q4 tertinggi,Tidak,Sering,1 Rendah,2 Sedang,3 Tinggi,2 Cukup,Outstanding,9,1,0,0.258,Rendah
+EMP-9F92620798,2,3,2,1,31-40,Q2,Ya,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.812,Tinggi
+EMP-6E8E6C21EA,2,3,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Outstanding,7,1,0,0.026,Rendah
+EMP-77A25DCC2D,2,5,4,2,31-40,Q3,Tidak,Kadang,3 Tinggi,1 Rendah,2 Sedang,4 Sangat baik,Excellent,7,0,0,0.061,Rendah
+EMP-27E235EC63,2,5,4,2,31-40,Q3,Ya,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Outstanding,9,7,0,0.434,Sedang
+EMP-7D7C6E8137,2,3,4,2,31-40,Q1 terendah,Tidak,Sering,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,10,9,0,0.688,Sedang
+EMP-0FA406749D,2,6,5,5,41-50,Q4 tertinggi,Ya,Kadang,3 Tinggi,2 Sedang,2 Sedang,2 Cukup,Excellent,27,13,0,0.832,Tinggi
+EMP-94F52619D7,3,8,5,3,51-60,Q3,Tidak,Kadang,1 Rendah,1 Rendah,3 Tinggi,2 Cukup,Excellent,21,7,0,0.53,Sedang
+EMP-3614B49C73,2,1,5,3,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,17,12,0,0.118,Rendah
+EMP-0FEF931CF4,2,4,3,4,51-60,Q4 tertinggi,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,0,0,0.05,Rendah
+EMP-D958526FDF,2,5,4,2,31-40,Q3,Tidak,Sering,2 Sedang,2 Sedang,2 Sedang,3 Baik,Excellent,6,0,0,0.534,Sedang
+EMP-2650DBA1EB,2,7,1,3,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Excellent,1,0,0,0.066,Rendah
+EMP-4F854425AA,2,7,2,1,31-40,Q1 terendah,Tidak,Sering,1 Rendah,2 Sedang,3 Tinggi,2 Cukup,Excellent,3,1,0,0.556,Sedang
+EMP-F556D1A732,2,7,1,1,31-40,Q2,Ya,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,2 Cukup,Excellent,1,0,1,0.591,Sedang
+EMP-EE529DCEF3,3,8,3,2,51-60,Q3,Tidak,Sering,3 Tinggi,1 Rendah,2 Sedang,2 Cukup,Excellent,4,1,0,0.685,Sedang
+EMP-F53849F855,2,7,3,1,26-30,Q1 terendah,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Outstanding,5,0,0,0.055,Rendah
+EMP-6EBA7956EA,2,7,1,1,31-40,Q1 terendah,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,1,1,0,0.339,Rendah
+EMP-2BAF97667C,2,7,4,2,31-40,Q3,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,10,0,0,0.043,Rendah
+EMP-3895BF3D14,2,3,1,1,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,1,0,0,0.242,Rendah
+EMP-E9D8617BC7,2,5,5,2,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Outstanding,11,1,0,0.063,Rendah
+EMP-8DEE1E89CC,3,8,5,2,31-40,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,2 Sedang,3 Baik,Excellent,15,2,0,0.445,Sedang
+EMP-2DCA9C4DB3,2,6,1,3,41-50,Q4 tertinggi,Ya,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,0,0,0,0.222,Rendah
+EMP-00B32C61B6,2,6,3,3,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,4 Sangat baik,Excellent,5,0,0,0.259,Rendah
+EMP-9B5B001908,1,2,3,2,41-50,Q3,Ya,Kadang,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Outstanding,4,0,0,0.639,Sedang
+EMP-1F7C6C161F,2,3,4,2,26-30,Q3,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,2 Cukup,Excellent,10,3,0,0.6,Sedang
+EMP-28A6441603,2,7,4,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,2 Sedang,2 Sedang,3 Baik,Excellent,6,0,0,0.251,Rendah
+EMP-71DD41D347,3,8,1,3,51-60,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,1,1,0,0.046,Rendah
+EMP-FA58414B02,2,7,5,2,31-40,Q3,Ya,Tidak pernah,4 Sangat tinggi,2 Sedang,1 Rendah,3 Baik,Excellent,13,1,0,0.069,Rendah
+EMP-F61792B276,2,5,3,2,31-40,Q2,Tidak,Kadang,2 Sedang,1 Rendah,3 Tinggi,3 Baik,Excellent,5,1,0,0.19,Rendah
+EMP-8FCCA67E5F,2,5,4,3,51-60,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,1 Rendah,2 Cukup,Excellent,6,0,0,0.182,Rendah
+EMP-0FB86B1AF9,3,9,1,1,18-25,Q1 terendah,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,0,0,0,0.763,Tinggi
+EMP-F993419C09,2,3,3,1,51-60,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,4,0,0,0.068,Rendah
+EMP-DCDD216D02,2,1,5,2,26-30,Q2,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,11,10,0,0.07,Rendah
+EMP-E5E66FB1E9,3,8,4,3,41-50,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,9,4,1,0.151,Rendah
+EMP-17FB3B6A4D,2,1,5,4,31-40,Q4 tertinggi,Tidak,Sering,2 Sedang,3 Tinggi,2 Sedang,2 Cukup,Outstanding,22,11,0,0.488,Sedang
+EMP-E4C2D8276E,3,8,4,2,51-60,Q3,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,1 Buruk,Outstanding,10,1,0,0.705,Tinggi
+EMP-03CF996504,3,8,5,2,26-30,Q3,Ya,Kadang,2 Sedang,3 Tinggi,2 Sedang,2 Cukup,Excellent,11,2,0,0.357,Sedang
+EMP-838151E07D,2,1,4,3,41-50,Q4 tertinggi,Ya,Sering,1 Rendah,3 Tinggi,2 Sedang,2 Cukup,Excellent,10,9,0,0.473,Sedang
+EMP-9B5F5967A4,3,8,5,2,31-40,Q3,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,11,5,0,0.391,Sedang
+EMP-49DD75D287,2,6,3,3,51-60,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,1 Buruk,Excellent,4,0,0,0.332,Rendah
+EMP-0302EEEBE6,3,8,2,2,18-25,Q3,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,2 Cukup,Outstanding,3,0,0,0.471,Sedang
+EMP-8CBCB3398F,3,8,3,2,26-30,Q2,Tidak,Tidak pernah,3 Tinggi,2 Sedang,3 Tinggi,4 Sangat baik,Excellent,5,0,0,0.094,Rendah
+EMP-C4F6B9C935,3,8,5,4,51-60,Q4 tertinggi,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,37,1,0,0.326,Rendah
+EMP-592EE52AC8,2,3,2,2,41-50,Q1 terendah,Tidak,Tidak pernah,2 Sedang,2 Sedang,3 Tinggi,4 Sangat baik,Excellent,3,1,0,0.229,Rendah
+EMP-DCB8E4C317,1,2,2,1,31-40,Q1 terendah,Ya,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Outstanding,3,0,1,0.609,Sedang
+EMP-C94AFDBE21,2,7,1,1,31-40,Q2,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,1,0,0,0.38,Sedang
+EMP-59823E1D60,2,3,1,1,18-25,Q2,Ya,Sering,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,1,1,1,0.862,Tinggi
+EMP-C1F9EA7DF1,2,7,5,2,31-40,Q2,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,16,2,0,0.089,Rendah
+EMP-92121E5724,2,1,1,2,31-40,Q3,Tidak,Tidak pernah,4 Sangat tinggi,3 Tinggi,2 Sedang,4 Sangat baik,Excellent,1,0,0,0.01,Rendah
+EMP-DFCE51D8B8,1,4,2,5,51-60,Q4 tertinggi,Tidak,Tidak pernah,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Outstanding,3,2,0,0.011,Rendah
+EMP-3D1E45FF99,2,6,4,5,41-50,Q4 tertinggi,Ya,Sering,2 Sedang,1 Rendah,3 Tinggi,2 Cukup,Excellent,8,0,0,0.27,Rendah
+EMP-5C0999053E,3,8,4,2,18-25,Q3,Ya,Kadang,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,6,0,1,0.819,Tinggi
+EMP-F3DC3BCC69,2,7,2,1,18-25,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,2,2,0,0.148,Rendah
+EMP-804A450481,2,3,1,1,18-25,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,0,0,0,0.439,Sedang
+EMP-F272CA22C1,2,1,5,3,51-60,Q3,Tidak,Sering,1 Rendah,1 Rendah,2 Sedang,2 Cukup,Outstanding,13,12,0,0.695,Tinggi
+EMP-5064A044B2,2,3,4,2,31-40,Q3,Ya,Sering,3 Tinggi,1 Rendah,1 Rendah,3 Baik,Outstanding,9,0,1,0.836,Tinggi
+EMP-89474FC558,1,4,3,4,51-60,Q4 tertinggi,Ya,Tidak pernah,4 Sangat tinggi,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,5,4,0,0.053,Rendah
+EMP-39B61BF1C8,2,3,3,1,18-25,Q1 terendah,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,5,1,0,0.498,Sedang
+EMP-0A8091D527,2,7,1,2,31-40,Q2,Tidak,Kadang,2 Sedang,3 Tinggi,2 Sedang,3 Baik,Excellent,1,0,0,0.187,Rendah
+EMP-DCFAEDD128,3,8,3,3,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,1,0,0.198,Rendah
+EMP-5A3B14D969,2,4,5,3,31-40,Q4 tertinggi,Tidak,Kadang,1 Rendah,3 Tinggi,2 Sedang,3 Baik,Excellent,11,5,0,0.143,Rendah
+EMP-F37150A669,3,8,4,3,31-40,Q4 tertinggi,Tidak,Sering,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,9,2,0,0.141,Rendah
+EMP-B2FACC5E5C,2,3,1,1,31-40,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Outstanding,1,0,0,0.31,Rendah
+EMP-C34C2F049E,3,4,5,4,41-50,Q4 tertinggi,Ya,Sering,4 Sangat tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,25,4,0,0.186,Rendah
+EMP-8644AAA026,2,7,4,1,26-30,Q1 terendah,Tidak,Sering,3 Tinggi,1 Rendah,1 Rendah,2 Cukup,Outstanding,10,0,0,0.29,Rendah
+EMP-F2E44A383C,3,8,4,2,31-40,Q3,Tidak,Tidak pernah,2 Sedang,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,7,0,0,0.124,Rendah
+EMP-182AC49013,2,7,3,1,51-60,Q3,Ya,Kadang,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,5,4,1,0.713,Tinggi
+EMP-C386309549,2,6,5,5,51-60,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,20,15,0,0.149,Rendah
+EMP-316188684D,3,8,4,2,31-40,Q3,Ya,Kadang,3 Tinggi,2 Sedang,1 Rendah,2 Cukup,Excellent,7,7,1,0.842,Tinggi
+EMP-951363E0EF,2,7,3,1,26-30,Q1 terendah,Tidak,Kadang,2 Sedang,3 Tinggi,2 Sedang,2 Cukup,Excellent,5,4,0,0.274,Rendah
+EMP-CBB7321470,2,1,5,3,51-60,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,40,15,1,0.249,Rendah
+EMP-799C1CE27D,3,9,1,1,18-25,Q1 terendah,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,0,0,1,0.946,Tinggi
+EMP-BD2EBEA3BA,2,3,2,1,18-25,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.514,Sedang
+EMP-6CF3F37D4A,2,5,5,2,41-50,Q3,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,2 Cukup,Excellent,15,5,0,0.053,Rendah
+EMP-88FC5C43B6,2,7,2,1,41-50,Q2,Tidak,Sering,3 Tinggi,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,3,1,0,0.27,Rendah
+EMP-3E70686679,3,8,2,3,41-50,Q4 tertinggi,Tidak,Sering,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.357,Sedang
+EMP-238BE0C5FE,3,8,2,2,31-40,Q2,Ya,Kadang,3 Tinggi,2 Sedang,1 Rendah,3 Baik,Excellent,2,2,1,0.904,Tinggi
+EMP-AAD4BDFFA8,3,8,4,3,41-50,Q3,Ya,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,9,0,0,0.209,Rendah
+EMP-58C4B8E86A,1,2,4,1,26-30,Q2,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Outstanding,8,5,0,0.149,Rendah
+EMP-88325E489B,2,5,2,2,31-40,Q3,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Outstanding,3,0,0,0.188,Rendah
+EMP-D25FB6DB06,2,5,3,3,51-60,Q4 tertinggi,Tidak,Sering,4 Sangat tinggi,1 Rendah,1 Rendah,3 Baik,Excellent,4,0,1,0.326,Rendah
+EMP-DB90B90906,3,8,5,2,31-40,Q3,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,4 Sangat baik,Excellent,15,5,0,0.053,Rendah
+EMP-C85D25DAAD,3,8,2,2,18-25,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,2,2,0,0.578,Sedang
+EMP-9BB9C01695,1,2,5,2,26-30,Q3,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,1 Buruk,Excellent,11,4,0,0.349,Sedang
+EMP-31B45DE4CE,2,3,3,1,31-40,Q2,Tidak,Kadang,1 Rendah,1 Rendah,3 Tinggi,4 Sangat baik,Outstanding,5,0,1,0.729,Tinggi
+EMP-6A9D945627,2,7,4,1,41-50,Q2,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,6,0,0,0.424,Sedang
+EMP-C41AD9F7BF,2,7,2,2,31-40,Q2,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,3,2,0,0.571,Sedang
+EMP-5245B67014,2,7,3,1,26-30,Q1 terendah,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,5,0,0,0.323,Rendah
+EMP-29EE1C6C3B,3,8,4,2,31-40,Q2,Tidak,Sering,4 Sangat tinggi,4 Sangat tinggi,1 Rendah,4 Sangat baik,Excellent,8,0,0,0.04,Rendah
+EMP-55EDC94BFF,2,7,2,1,26-30,Q2,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,3,2,0,0.242,Rendah
+EMP-F1E7676E73,2,3,3,1,26-30,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,2 Sedang,2 Sedang,3 Baik,Excellent,5,1,0,0.526,Sedang
+EMP-769D3F56BA,2,4,4,4,41-50,Q4 tertinggi,Tidak,Sering,1 Rendah,4 Sangat tinggi,2 Sedang,2 Cukup,Excellent,7,7,0,0.197,Rendah
+EMP-EB90C30700,2,3,3,1,41-50,Q1 terendah,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Outstanding,5,1,0,0.337,Rendah
+EMP-4B937F766E,2,3,1,1,18-25,Q1 terendah,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,1,0,0,0.606,Sedang
+EMP-996B707570,2,7,5,2,31-40,Q3,Tidak,Sering,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,20,2,0,0.213,Rendah
+EMP-732FE3C8E9,3,8,4,3,31-40,Q3,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,10,0,0,0.127,Rendah
+EMP-03C6C2AB6D,3,9,4,2,51-60,Q1 terendah,Ya,Kadang,3 Tinggi,2 Sedang,3 Tinggi,1 Buruk,Outstanding,7,4,0,0.851,Tinggi
+EMP-AEB8DCFDF3,2,3,5,2,41-50,Q1 terendah,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,1 Buruk,Excellent,17,0,0,0.174,Rendah
+EMP-FDF3657E41,3,8,4,3,31-40,Q4 tertinggi,Tidak,Sering,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,9,3,0,0.307,Rendah
+EMP-3F1844F613,2,5,4,2,26-30,Q2,Tidak,Tidak pernah,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,10,0,0,0.01,Rendah
+EMP-1A7EA703B9,2,5,1,2,51-60,Q3,Tidak,Kadang,3 Tinggi,2 Sedang,2 Sedang,3 Baik,Excellent,1,0,0,0.238,Rendah
+EMP-1B9F65BF34,2,7,1,1,51-60,Q2,Ya,Kadang,2 Sedang,2 Sedang,2 Sedang,2 Cukup,Outstanding,1,0,0,0.742,Tinggi
+EMP-FF31B33121,3,8,5,3,31-40,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,2 Cukup,Excellent,12,2,0,0.187,Rendah
+EMP-22B26E4B8D,3,9,3,1,31-40,Q1 terendah,Tidak,Sering,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,4,1,0,0.553,Sedang
+EMP-DF01D50AB8,2,7,2,1,18-25,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Outstanding,2,2,0,0.112,Rendah
+EMP-F360545BBB,2,7,2,1,26-30,Q1 terendah,Tidak,Tidak pernah,2 Sedang,4 Sangat tinggi,3 Tinggi,1 Buruk,Excellent,2,2,0,0.107,Rendah
+EMP-045446ABFB,2,7,3,1,26-30,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,1 Buruk,Excellent,5,0,0,0.345,Rendah
+EMP-A945004B92,2,1,3,3,51-60,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,3 Tinggi,4 Sangat tinggi,1 Buruk,Excellent,5,1,0,0.116,Rendah
+EMP-BB6246AE50,2,7,1,1,26-30,Q1 terendah,Ya,Tidak pernah,3 Tinggi,3 Tinggi,2 Sedang,2 Cukup,Excellent,1,0,0,0.25,Rendah
+EMP-FAC2B24432,2,4,3,5,41-50,Q4 tertinggi,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,4,0,0.073,Rendah
+EMP-9464117C4D,2,7,4,1,41-50,Q1 terendah,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,9,1,0,0.152,Rendah
+EMP-B7E53E1B50,3,8,4,3,26-30,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,10,7,0,0.155,Rendah
+EMP-9F79A3191A,3,8,4,2,31-40,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,1 Rendah,2 Sedang,4 Sangat baik,Outstanding,8,0,0,0.229,Rendah
+EMP-2D679C0071,2,7,3,1,31-40,Q2,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Outstanding,5,1,0,0.328,Rendah
+EMP-48F0D3DDE3,2,7,3,1,26-30,Q2,Ya,Kadang,2 Sedang,3 Tinggi,3 Tinggi,2 Cukup,Excellent,5,1,0,0.781,Tinggi
+EMP-3B9DD93B84,3,9,1,1,18-25,Q1 terendah,Tidak,Sering,1 Rendah,3 Tinggi,1 Rendah,4 Sangat baik,Outstanding,0,0,1,0.933,Tinggi
+EMP-DC54F52D06,2,3,4,1,31-40,Q1 terendah,Tidak,Sering,2 Sedang,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,8,7,0,0.844,Tinggi
+EMP-1BECCCD1B1,2,3,5,2,26-30,Q2,Tidak,Tidak pernah,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,12,6,0,0.072,Rendah
+EMP-F9F1EEE22E,3,8,3,2,41-50,Q3,Ya,Kadang,1 Rendah,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,5,0,0,0.409,Sedang
+EMP-B9CF581717,2,7,2,1,51-60,Q2,Ya,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.22,Rendah
+EMP-3FB1FDEC32,2,7,2,1,31-40,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,3,0,0,0.216,Rendah
+EMP-4E1FD728E7,2,3,1,1,18-25,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,2 Sedang,2 Sedang,2 Cukup,Outstanding,1,1,1,0.651,Sedang
+EMP-1B14A275B0,3,8,5,3,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Outstanding,24,15,0,0.175,Rendah
+EMP-E284F94DED,2,3,2,1,31-40,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.288,Rendah
+EMP-157DFB9124,2,7,3,1,31-40,Q2,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Outstanding,4,0,0,0.56,Sedang
+EMP-9AD437F32F,2,7,2,1,31-40,Q1 terendah,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,3,1,0,0.297,Rendah
+EMP-E85D58BCB5,3,9,3,1,41-50,Q2,Ya,Kadang,2 Sedang,2 Sedang,3 Tinggi,2 Cukup,Outstanding,4,0,1,0.83,Tinggi
+EMP-8890D85A6B,2,3,2,1,41-50,Q2,Tidak,Kadang,3 Tinggi,3 Tinggi,2 Sedang,2 Cukup,Excellent,3,0,0,0.273,Rendah
+EMP-C69599F64A,2,5,3,2,51-60,Q2,Tidak,Kadang,1 Rendah,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,4,1,0,0.033,Rendah
+EMP-2ECE4C2181,2,7,4,1,31-40,Q1 terendah,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,8,1,0,0.038,Rendah
+EMP-D119E10C93,2,4,5,5,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,20,9,0,0.049,Rendah
+EMP-1CA06A6121,2,6,5,5,51-60,Q4 tertinggi,Tidak,Kadang,2 Sedang,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,24,2,0,0.014,Rendah
+EMP-4E5312F578,2,5,4,2,31-40,Q4 tertinggi,Tidak,Sering,3 Tinggi,4 Sangat tinggi,2 Sedang,2 Cukup,Excellent,10,1,0,0.054,Rendah
+EMP-8DB5C234B4,2,1,4,4,51-60,Q4 tertinggi,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,7,1,0,0.013,Rendah
+EMP-7BD53AD938,2,4,5,5,51-60,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,33,11,0,0.057,Rendah
+EMP-859F219FEF,2,7,4,1,26-30,Q1 terendah,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,7,0,0,0.12,Rendah
+EMP-92EA6EC88D,2,5,1,2,31-40,Q3,Ya,Kadang,3 Tinggi,2 Sedang,2 Sedang,3 Baik,Excellent,1,0,1,0.891,Tinggi
+EMP-EF8A9349A5,2,7,3,1,41-50,Q1 terendah,Tidak,Tidak pernah,4 Sangat tinggi,4 Sangat tinggi,4 Sangat tinggi,4 Sangat baik,Excellent,5,2,0,0.011,Rendah
+EMP-04AEDEE91F,2,4,5,4,41-50,Q4 tertinggi,Tidak,Tidak pernah,4 Sangat tinggi,1 Rendah,2 Sedang,3 Baik,Outstanding,20,11,0,0.154,Rendah
+EMP-E66285111C,2,7,4,1,31-40,Q2,Ya,Kadang,1 Rendah,2 Sedang,4 Sangat tinggi,2 Cukup,Excellent,8,1,0,0.605,Sedang
+EMP-EF2E91BD1C,2,3,4,2,31-40,Q2,Tidak,Sering,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,6,1,0,0.743,Tinggi
+EMP-5567B3FA4F,2,5,3,2,41-50,Q3,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,0,0,0.01,Rendah
+EMP-5F182AC240,2,5,1,2,31-40,Q3,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,1,0,0,0.217,Rendah
+EMP-4C91F96BC3,2,5,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,1 Buruk,Excellent,7,1,0,0.084,Rendah
+EMP-E80D01DF8A,2,5,2,2,26-30,Q2,Tidak,Sering,1 Rendah,3 Tinggi,2 Sedang,3 Baik,Excellent,2,2,0,0.844,Tinggi
+EMP-39D176E9D5,2,5,4,2,41-50,Q3,Ya,Tidak pernah,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,7,1,0,0.014,Rendah
+EMP-D55CE33183,2,7,3,1,31-40,Q2,Ya,Sering,3 Tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,5,2,0,0.325,Rendah
+EMP-6B963F22FC,2,3,4,2,31-40,Q1 terendah,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,7,3,0,0.763,Tinggi
+EMP-75D6B495FB,2,1,1,2,31-40,Q3,Ya,Kadang,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Excellent,1,0,1,0.775,Tinggi
+EMP-D154A53E8B,3,8,4,3,26-30,Q3,Tidak,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,2 Cukup,Outstanding,10,1,1,0.067,Rendah
+EMP-34A93BA335,2,7,3,1,18-25,Q1 terendah,Ya,Kadang,2 Sedang,4 Sangat tinggi,4 Sangat tinggi,2 Cukup,Excellent,4,2,0,0.413,Sedang
+EMP-556381C41F,2,3,4,1,31-40,Q1 terendah,Tidak,Sering,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,8,1,0,0.667,Sedang
+EMP-4D12704C6A,2,1,2,2,31-40,Q2,Tidak,Tidak pernah,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,1 Buruk,Excellent,3,0,0,0.099,Rendah
+EMP-9FB8A1EE9C,2,1,3,3,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,4,0,0,0.034,Rendah
+EMP-40A867FDA0,3,8,5,3,31-40,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,1 Rendah,2 Cukup,Excellent,14,9,1,0.221,Rendah
+EMP-4487266658,2,5,5,3,26-30,Q4 tertinggi,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Outstanding,11,5,0,0.072,Rendah
+EMP-DFA81611C3,3,8,4,2,26-30,Q4 tertinggi,Tidak,Sering,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,7,0,0,0.181,Rendah
+EMP-E57B33B252,2,6,4,3,51-60,Q4 tertinggi,Tidak,Kadang,2 Sedang,2 Sedang,2 Sedang,1 Buruk,Excellent,10,4,0,0.062,Rendah
+EMP-0E73CB16B9,2,7,3,1,26-30,Q1 terendah,Ya,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,0,1,0.643,Sedang
+EMP-B4C75033C2,3,4,1,3,41-50,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,1,0,0,0.168,Rendah
+EMP-6ED99D267C,3,8,4,2,26-30,Q3,Tidak,Sering,1 Rendah,3 Tinggi,2 Sedang,2 Cukup,Excellent,6,0,1,0.918,Tinggi
+EMP-5094DFCD5F,2,7,4,1,26-30,Q1 terendah,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,6,1,1,0.405,Sedang
+EMP-654858A94F,3,8,5,3,41-50,Q4 tertinggi,Tidak,Tidak pernah,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,19,12,0,0.215,Rendah
+EMP-45E69FB75D,3,8,4,2,51-60,Q3,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,6,0,0,0.058,Rendah
+EMP-281061A629,2,3,5,2,31-40,Q3,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,13,3,0,0.239,Rendah
+EMP-F6B8D53049,2,7,2,1,31-40,Q1 terendah,Tidak,Kadang,2 Sedang,3 Tinggi,2 Sedang,3 Baik,Outstanding,3,1,0,0.269,Rendah
+EMP-A9203B4525,2,6,4,3,31-40,Q4 tertinggi,Ya,Sering,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,10,0,0,0.136,Rendah
+EMP-AA17CCE19E,3,8,5,3,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,16,5,0,0.03,Rendah
+EMP-0900D7C4CA,2,5,3,2,31-40,Q2,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,1 Rendah,3 Baik,Excellent,5,1,0,0.021,Rendah
+EMP-3BFEEA6899,2,7,1,1,51-60,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,1,0,0,0.097,Rendah
+EMP-58CA920753,3,9,4,1,31-40,Q1 terendah,Tidak,Sering,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,9,5,0,0.315,Rendah
+EMP-313D4C6056,3,8,5,3,26-30,Q3,Tidak,Sering,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,11,4,0,0.181,Rendah
+EMP-5E70C0B984,3,8,4,3,31-40,Q4 tertinggi,Tidak,Sering,3 Tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,10,0,0,0.238,Rendah
+EMP-43DF229484,2,7,3,1,26-30,Q1 terendah,Ya,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,2 Cukup,Excellent,4,0,1,0.831,Tinggi
+EMP-0BE3064E70,2,3,2,1,51-60,Q2,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,2 Cukup,Excellent,2,2,0,0.528,Sedang
+EMP-4927BEC1F6,2,4,5,5,41-50,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,22,11,0,0.042,Rendah
+EMP-EC2D39B6E8,1,2,2,1,51-60,Q1 terendah,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,2,2,0,0.425,Sedang
+EMP-C5C48B2032,3,4,4,5,41-50,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,7,0,0,0.004,Rendah
+EMP-E416C2378B,2,3,3,1,31-40,Q1 terendah,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,1 Buruk,Excellent,5,0,1,0.712,Tinggi
+EMP-19DCA1B8ED,3,4,5,4,41-50,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,17,1,0,0.049,Rendah
+EMP-BD8A4BDD98,2,3,4,1,31-40,Q1 terendah,Tidak,Kadang,1 Rendah,1 Rendah,3 Tinggi,4 Sangat baik,Outstanding,9,1,1,0.383,Sedang
+EMP-55862FFB66,3,4,5,5,51-60,Q4 tertinggi,Ya,Tidak pernah,3 Tinggi,1 Rendah,2 Sedang,4 Sangat baik,Excellent,33,15,0,0.713,Tinggi
+EMP-51D9F2BD42,3,9,3,1,31-40,Q2,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,4,1,0,0.407,Sedang
+EMP-3794DA985C,2,3,2,1,31-40,Q2,Ya,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,1 Buruk,Excellent,3,1,1,0.765,Tinggi
+EMP-3BB5F7A596,2,3,2,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,3,1,0,0.218,Rendah
+EMP-C8AA269BF1,3,8,2,2,31-40,Q2,Tidak,Tidak pernah,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,3,2,0,0.109,Rendah
+EMP-0D16912D07,2,7,1,2,41-50,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,2 Cukup,Excellent,1,0,0,0.245,Rendah
+EMP-91C5E9A995,2,7,4,2,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,9,4,0,0.289,Rendah
+EMP-9C4315CCB1,2,4,5,5,41-50,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,24,1,0,0.04,Rendah
+EMP-715FC19E14,2,6,2,3,31-40,Q4 tertinggi,Tidak,Sering,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,2,2,0,0.279,Rendah
+EMP-77549B6AAA,2,7,2,1,31-40,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,2 Cukup,Excellent,2,0,0,0.113,Rendah
+EMP-BA1AE45B8A,2,5,5,2,31-40,Q3,Tidak,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,11,5,0,0.237,Rendah
+EMP-2A41D15467,2,7,2,1,31-40,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,2 Sedang,2 Cukup,Excellent,3,0,0,0.272,Rendah
+EMP-F9A22D3B54,2,5,2,2,41-50,Q3,Tidak,Sering,3 Tinggi,1 Rendah,4 Sangat tinggi,3 Baik,Excellent,3,0,0,0.291,Rendah
+EMP-6CE4EF1A66,2,5,1,3,31-40,Q4 tertinggi,Tidak,Sering,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,1,0,1,0.236,Rendah
+EMP-124A6EAD5A,2,1,5,3,31-40,Q4 tertinggi,Tidak,Sering,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Outstanding,19,11,0,0.5,Sedang
+EMP-B697692247,2,7,4,1,26-30,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,6,1,0,0.187,Rendah
+EMP-03D413A567,2,7,2,2,41-50,Q3,Ya,Kadang,1 Rendah,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,3,0,0,0.499,Sedang
+EMP-6CFDC82783,3,8,2,2,26-30,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,3,0,0,0.092,Rendah
+EMP-B7618DEDCC,2,5,3,2,18-25,Q2,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,4,1,0,0.113,Rendah
+EMP-FED89EBE97,2,3,4,1,41-50,Q1 terendah,Ya,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,9,7,0,0.453,Sedang
+EMP-AD5E76EF0E,2,6,5,5,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,21,3,0,0.01,Rendah
+EMP-211A0C0071,2,7,1,1,51-60,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,1,0,0,0.205,Rendah
+EMP-A57EAA7C36,2,3,3,1,31-40,Q2,Tidak,Sering,2 Sedang,3 Tinggi,2 Sedang,4 Sangat baik,Excellent,5,1,1,0.804,Tinggi
+EMP-8164B840A5,2,3,3,1,31-40,Q1 terendah,Tidak,Sering,2 Sedang,2 Sedang,4 Sangat tinggi,1 Buruk,Outstanding,5,0,0,0.616,Sedang
+EMP-878D32E458,3,8,4,2,31-40,Q3,Tidak,Tidak pernah,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,8,7,0,0.048,Rendah
+EMP-B04E7A8678,2,3,4,2,31-40,Q1 terendah,Tidak,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,6,0,0,0.631,Sedang
+EMP-974D1CEB57,3,4,4,4,41-50,Q4 tertinggi,Ya,Kadang,2 Sedang,3 Tinggi,1 Rendah,2 Cukup,Excellent,7,7,0,0.814,Tinggi
+EMP-8E6D105371,2,3,1,1,26-30,Q2,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,1 Buruk,Excellent,0,0,1,0.653,Sedang
+EMP-F12003E3E4,3,8,1,2,26-30,Q3,Tidak,Kadang,2 Sedang,1 Rendah,2 Sedang,3 Baik,Excellent,0,0,0,0.501,Sedang
+EMP-688FBBE0BB,2,1,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,2 Sedang,2 Sedang,3 Baik,Outstanding,9,7,0,0.411,Sedang
+EMP-0567305231,2,1,4,2,18-25,Q2,Tidak,Tidak pernah,1 Rendah,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,6,1,0,0.016,Rendah
+EMP-0A7952C195,2,1,5,4,41-50,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,20,4,0,0.171,Rendah
+EMP-3DDBA25E40,2,3,5,1,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,15,10,0,0.065,Rendah
+EMP-88DFFE3DBA,2,4,5,5,51-60,Q4 tertinggi,Ya,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,36,4,0,0.283,Rendah
+EMP-64999BC26B,2,4,4,3,41-50,Q4 tertinggi,Ya,Tidak pernah,2 Sedang,1 Rendah,3 Tinggi,2 Cukup,Excellent,10,9,1,0.393,Sedang
+EMP-68B08CDA93,2,7,3,1,26-30,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Outstanding,5,0,0,0.053,Rendah
+EMP-EAFE746D65,3,8,3,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,5,0,0,0.087,Rendah
+EMP-22C8FE7D91,2,7,2,1,18-25,Q2,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,4 Sangat baik,Excellent,3,1,0,0.38,Sedang
+EMP-E0EA55914B,2,6,3,3,31-40,Q4 tertinggi,Ya,Tidak pernah,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,5,0,0,0.042,Rendah
+EMP-89DAA27387,2,4,4,3,31-40,Q4 tertinggi,Tidak,Kadang,2 Sedang,2 Sedang,4 Sangat tinggi,2 Cukup,Excellent,7,6,0,0.2,Rendah
+EMP-DDE643300F,3,8,4,2,31-40,Q3,Ya,Kadang,1 Rendah,1 Rendah,4 Sangat tinggi,3 Baik,Outstanding,8,7,0,0.618,Sedang
+EMP-15F78B908F,2,5,4,2,26-30,Q3,Tidak,Sering,2 Sedang,3 Tinggi,3 Tinggi,1 Buruk,Outstanding,6,1,0,0.072,Rendah
+EMP-E73CA74D07,2,6,4,5,41-50,Q4 tertinggi,Tidak,Kadang,2 Sedang,1 Rendah,3 Tinggi,2 Cukup,Excellent,10,1,0,0.018,Rendah
+EMP-79DA0DD6D2,2,6,3,4,51-60,Q4 tertinggi,Ya,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,5,1,0,0.056,Rendah
+EMP-61FC0E1C92,3,8,5,2,41-50,Q2,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Outstanding,20,11,0,0.129,Rendah
+EMP-E8983F8FB8,3,8,4,2,26-30,Q2,Tidak,Sering,4 Sangat tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,10,0,0,0.19,Rendah
+EMP-EA8155FD22,2,3,4,2,51-60,Q3,Ya,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,10,0,0,0.351,Sedang
+EMP-2CB6F315EE,2,1,3,2,26-30,Q2,Ya,Sering,1 Rendah,1 Rendah,3 Tinggi,3 Baik,Excellent,5,3,0,0.901,Tinggi
+EMP-EFF3FE18C5,2,7,5,1,31-40,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,17,5,0,0.073,Rendah
+EMP-ADCE39CD59,2,3,1,1,41-50,Q2,Ya,Sering,3 Tinggi,4 Sangat tinggi,3 Tinggi,1 Buruk,Outstanding,1,0,1,0.699,Tinggi
+EMP-F0782DDC66,2,1,2,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,2,1,0,0.171,Rendah
+EMP-C5E107173D,2,3,2,1,26-30,Q1 terendah,Ya,Kadang,2 Sedang,1 Rendah,3 Tinggi,3 Baik,Excellent,3,0,1,0.846,Tinggi
+EMP-009721BA18,2,7,3,1,26-30,Q2,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,5,0,0,0.074,Rendah
+EMP-2EE7885FE7,2,6,2,5,41-50,Q4 tertinggi,Ya,Sering,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,3,1,0,0.744,Tinggi
+EMP-229C3D906D,2,7,4,2,31-40,Q2,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,8,7,0,0.806,Tinggi
+EMP-7066D3DA28,3,9,2,1,31-40,Q1 terendah,Tidak,Sering,2 Sedang,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,2,2,0,0.462,Sedang
+EMP-8313F80338,3,8,4,2,26-30,Q3,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,8,7,1,0.926,Tinggi
+EMP-43226E1652,2,7,3,1,31-40,Q1 terendah,Ya,Sering,4 Sangat tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,4,1,0,0.664,Sedang
+EMP-4E3D80B303,3,8,5,4,41-50,Q4 tertinggi,Tidak,Sering,2 Sedang,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,20,4,0,0.664,Sedang
+EMP-66EEF53558,2,3,1,1,18-25,Q1 terendah,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,0,0,1,0.519,Sedang
+EMP-C507CDC15C,3,8,5,3,31-40,Q3,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,2 Cukup,Excellent,11,6,0,0.245,Rendah
+EMP-CA17C84631,2,3,1,1,31-40,Q2,Tidak,Sering,4 Sangat tinggi,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,1,0,0,0.219,Rendah
+EMP-708CBC8AFD,2,5,3,2,51-60,Q3,Tidak,Kadang,2 Sedang,4 Sangat tinggi,1 Rendah,3 Baik,Excellent,4,1,0,0.135,Rendah
+EMP-7B60F6295C,3,4,5,4,41-50,Q4 tertinggi,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,22,0,0,0.085,Rendah
+EMP-DA8ACCA15D,3,9,1,1,18-25,Q1 terendah,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,0,0,0,0.726,Tinggi
+EMP-06BEAC6894,2,1,4,2,26-30,Q3,Tidak,Kadang,1 Rendah,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,8,0,0,0.186,Rendah
+EMP-1ED505FE87,3,8,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,2 Sedang,4 Sangat tinggi,2 Cukup,Excellent,8,7,0,0.43,Sedang
+EMP-C78F39AA7D,2,1,5,3,31-40,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,4 Sangat tinggi,2 Cukup,Excellent,18,3,0,0.006,Rendah
+EMP-69E9D5EA64,2,3,4,2,31-40,Q3,Tidak,Tidak pernah,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,9,0,0,0.114,Rendah
+EMP-4CE82ECFC7,3,8,5,2,31-40,Q3,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,2 Cukup,Excellent,13,4,0,0.115,Rendah
+EMP-8C730E5352,2,6,4,3,31-40,Q4 tertinggi,Tidak,Kadang,2 Sedang,1 Rendah,2 Sedang,3 Baik,Excellent,10,0,0,0.181,Rendah
+EMP-4A4FCCED4A,2,1,3,2,51-60,Q3,Ya,Tidak pernah,3 Tinggi,4 Sangat tinggi,1 Rendah,3 Baik,Excellent,5,1,0,0.143,Rendah
+EMP-3434481B31,2,7,3,1,31-40,Q2,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,0,0,0.475,Sedang
+EMP-F33516ED43,1,2,2,2,31-40,Q3,Tidak,Kadang,1 Rendah,1 Rendah,2 Sedang,3 Baik,Excellent,2,1,0,0.851,Tinggi
+EMP-90913BBAD6,2,3,5,3,41-50,Q3,Tidak,Sering,1 Rendah,1 Rendah,3 Tinggi,3 Baik,Excellent,24,9,0,0.602,Sedang
+EMP-E8EC5B6479,2,7,2,1,31-40,Q1 terendah,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,1 Buruk,Excellent,2,2,0,0.316,Rendah
+EMP-C99954E76C,2,4,4,3,31-40,Q4 tertinggi,Tidak,Sering,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,10,8,0,0.225,Rendah
+EMP-6DB7D1EED1,2,4,5,4,31-40,Q4 tertinggi,Ya,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,21,11,0,0.579,Sedang
+EMP-E478DD09BC,2,3,4,1,41-50,Q1 terendah,Tidak,Sering,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,8,1,0,0.122,Rendah
+EMP-D90C1A7396,2,1,4,4,41-50,Q4 tertinggi,Ya,Kadang,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,7,0,0,0.417,Sedang
+EMP-60EF916F60,2,7,4,2,51-60,Q3,Tidak,Kadang,2 Sedang,3 Tinggi,2 Sedang,2 Cukup,Excellent,8,7,1,0.46,Sedang
+EMP-00E1EFBA52,2,7,3,1,26-30,Q1 terendah,Ya,Kadang,2 Sedang,3 Tinggi,3 Tinggi,2 Cukup,Excellent,4,1,0,0.721,Tinggi
+EMP-41D2AA949E,3,8,5,2,31-40,Q3,Ya,Kadang,2 Sedang,3 Tinggi,2 Sedang,3 Baik,Excellent,13,11,0,0.88,Tinggi
+EMP-72B5E1EE94,3,8,3,2,26-30,Q2,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,0,0,0.623,Sedang
+EMP-AAB0B83B0B,3,8,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,7,1,0,0.021,Rendah
+EMP-31B5D48880,2,7,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,1 Rendah,4 Sangat tinggi,2 Cukup,Excellent,7,0,0,0.206,Rendah
+EMP-25588DE8C6,2,7,2,1,26-30,Q2,Ya,Kadang,4 Sangat tinggi,1 Rendah,1 Rendah,2 Cukup,Excellent,3,2,1,0.847,Tinggi
+EMP-6DACCF3563,2,7,4,2,26-30,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,10,1,0,0.029,Rendah
+EMP-083C0E949F,2,5,4,3,31-40,Q4 tertinggi,Tidak,Sering,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Outstanding,10,8,0,0.108,Rendah
+EMP-72336EAE7F,2,4,5,5,31-40,Q4 tertinggi,Tidak,Sering,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,21,13,0,0.537,Sedang
+EMP-7E3F533A5D,3,8,1,2,31-40,Q3,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,1,0,1,0.444,Sedang
+EMP-0175B73A72,3,8,4,2,31-40,Q2,Tidak,Sering,4 Sangat tinggi,2 Sedang,2 Sedang,2 Cukup,Excellent,7,0,0,0.596,Sedang
+EMP-72ABCFE9CE,2,6,2,5,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,3,1,0,0.032,Rendah
+EMP-DA999E73F5,2,3,4,2,41-50,Q3,Tidak,Sering,3 Tinggi,3 Tinggi,2 Sedang,4 Sangat baik,Excellent,9,0,0,0.228,Rendah
+EMP-86C82837DD,3,8,3,2,26-30,Q3,Ya,Tidak pernah,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,1,0,0.424,Sedang
+EMP-7F19C5B794,2,7,3,2,51-60,Q2,Tidak,Sering,3 Tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,4,0,0,0.212,Rendah
+EMP-3A00DC4787,2,1,1,3,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,2 Cukup,Excellent,1,0,0,0.292,Rendah
+EMP-043086D60C,2,7,4,2,41-50,Q2,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,10,9,0,0.194,Rendah
+EMP-4E921178C7,3,8,3,2,31-40,Q3,Ya,Kadang,4 Sangat tinggi,2 Sedang,1 Rendah,2 Cukup,Outstanding,4,0,0,0.579,Sedang
+EMP-8F8B843933,2,3,4,1,26-30,Q1 terendah,Ya,Kadang,1 Rendah,2 Sedang,1 Rendah,2 Cukup,Excellent,7,0,1,0.828,Tinggi
+EMP-FEFACB742D,2,3,2,1,26-30,Q2,Tidak,Kadang,4 Sangat tinggi,2 Sedang,2 Sedang,3 Baik,Excellent,3,2,0,0.603,Sedang
+EMP-6583B2FDED,3,8,4,2,26-30,Q3,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,10,1,0,0.099,Rendah
+EMP-B0B4D38878,3,8,4,2,26-30,Q3,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,8,0,0,0.216,Rendah
+EMP-75467702BB,2,5,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,6,0,0,0.071,Rendah
+EMP-68A6D04FF8,2,6,5,3,31-40,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,11,2,0,0.052,Rendah
+EMP-DA33507AB8,2,5,5,3,31-40,Q3,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,11,4,0,0.289,Rendah
+EMP-363B45BB92,3,8,4,2,26-30,Q3,Ya,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,7,1,0,0.311,Rendah
+EMP-310E376734,2,5,5,3,31-40,Q3,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,16,0,0,0.135,Rendah
+EMP-E7664E1B52,2,7,3,1,18-25,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,4,0,0,0.211,Rendah
+EMP-49002B575A,2,5,3,2,41-50,Q3,Ya,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,5,1,0,0.704,Tinggi
+EMP-9D7D0C35EB,3,9,1,2,41-50,Q2,Tidak,Sering,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,0,0,0,0.783,Tinggi
+EMP-29EA5268D4,2,6,1,4,41-50,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,1,0,0,0.221,Rendah
+EMP-821C3FD933,3,8,3,2,26-30,Q2,Tidak,Tidak pernah,3 Tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,4,0,0,0.036,Rendah
+EMP-057D490549,1,2,2,1,41-50,Q1 terendah,Ya,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,3,1,0,0.483,Sedang
+EMP-FC2963DF21,2,3,4,1,31-40,Q1 terendah,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,8,0,0,0.186,Rendah
+EMP-B3006327F4,3,4,1,3,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,1 Buruk,Outstanding,0,0,0,0.504,Sedang
+EMP-6865287750,2,7,4,2,31-40,Q3,Ya,Kadang,1 Rendah,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,7,6,0,0.387,Sedang
+EMP-DFFE5CE5C0,3,8,2,2,26-30,Q2,Ya,Tidak pernah,3 Tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,2,2,0,0.819,Tinggi
+EMP-C18213E291,3,8,4,2,26-30,Q3,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,8,7,0,0.12,Rendah
+EMP-AAC8A11AE6,2,1,1,2,41-50,Q3,Tidak,Kadang,4 Sangat tinggi,1 Rendah,2 Sedang,3 Baik,Outstanding,1,0,0,0.149,Rendah
+EMP-2F9D4BAB88,3,9,2,1,18-25,Q1 terendah,Ya,Sering,2 Sedang,1 Rendah,2 Sedang,3 Baik,Excellent,3,1,1,0.995,Tinggi
+EMP-B78A7B56AD,3,8,1,2,31-40,Q3,Tidak,Tidak pernah,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,1,0,0,0.073,Rendah
+EMP-3AF81FE951,3,8,5,3,31-40,Q4 tertinggi,Tidak,Sering,4 Sangat tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,13,1,0,0.268,Rendah
+EMP-639077EBE6,2,1,2,2,51-60,Q3,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,3,1,0,0.026,Rendah
+EMP-C907BAB514,2,3,4,1,31-40,Q1 terendah,Ya,Kadang,3 Tinggi,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,7,1,0,0.128,Rendah
+EMP-120EA58E12,3,9,2,1,18-25,Q1 terendah,Tidak,Tidak pernah,4 Sangat tinggi,1 Rendah,3 Tinggi,2 Cukup,Outstanding,3,2,0,0.621,Sedang
+EMP-DC7B5864CE,3,9,1,1,31-40,Q1 terendah,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,1,0,1,0.88,Tinggi
+EMP-A8AF98D859,2,3,3,1,31-40,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Outstanding,5,0,0,0.336,Rendah
+EMP-9141C7C0BB,2,5,1,2,41-50,Q3,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,1,0,0,0.057,Rendah
+EMP-822739246A,3,8,4,2,41-50,Q4 tertinggi,Tidak,Sering,2 Sedang,1 Rendah,3 Tinggi,3 Baik,Excellent,8,7,1,0.525,Sedang
+EMP-1B1B20DFB8,2,1,3,3,41-50,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,4,1,0,0.294,Rendah
+EMP-C06FD3C2EB,3,8,4,2,31-40,Q3,Ya,Kadang,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,6,1,1,0.797,Tinggi
+EMP-6271D0D5D9,2,7,2,1,31-40,Q1 terendah,Ya,Kadang,2 Sedang,3 Tinggi,2 Sedang,3 Baik,Excellent,2,2,0,0.659,Sedang
+EMP-14D41369BD,3,9,1,1,18-25,Q1 terendah,Tidak,Kadang,2 Sedang,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,1,0,1,0.595,Sedang
+EMP-EF3761A44D,2,7,2,1,26-30,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,3,1,0,0.462,Sedang
+EMP-E3621C1B69,2,1,1,2,31-40,Q3,Tidak,Kadang,2 Sedang,3 Tinggi,2 Sedang,3 Baik,Excellent,1,0,0,0.369,Sedang
+EMP-6694D4D259,2,3,3,1,26-30,Q2,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,0,0,0.18,Rendah
+EMP-85D10720E8,3,8,4,2,26-30,Q3,Tidak,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,7,0,0,0.157,Rendah
+EMP-CEC7478751,2,1,3,3,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,2 Sedang,2 Sedang,3 Baik,Outstanding,5,0,0,0.39,Sedang
+EMP-007E15534D,3,8,4,2,51-60,Q3,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,7,0,0,0.062,Rendah
+EMP-D8543533B3,2,7,2,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.079,Rendah
+EMP-633333CBE0,3,8,3,2,31-40,Q3,Ya,Tidak pernah,4 Sangat tinggi,1 Rendah,4 Sangat tinggi,2 Cukup,Excellent,5,0,1,0.874,Tinggi
+EMP-DAE76960D2,2,4,3,4,51-60,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,1,0,0.036,Rendah
+EMP-CD15CA9B32,3,8,3,2,18-25,Q2,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,5,0,0,0.355,Sedang
+EMP-58EB85AB17,3,9,1,1,26-30,Q1 terendah,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,1,0,0,0.751,Tinggi
+EMP-49EDB7122B,2,7,4,1,26-30,Q2,Tidak,Sering,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Outstanding,6,0,1,0.575,Sedang
+EMP-BDFA57DD69,2,7,2,1,18-25,Q1 terendah,Tidak,Kadang,2 Sedang,1 Rendah,3 Tinggi,3 Baik,Excellent,2,1,0,0.389,Sedang
+EMP-E6DF287BC1,3,8,4,3,31-40,Q3,Tidak,Kadang,3 Tinggi,2 Sedang,2 Sedang,3 Baik,Excellent,10,9,0,0.56,Sedang
+EMP-A779A36E9F,2,7,1,1,26-30,Q1 terendah,Ya,Sering,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Outstanding,1,0,1,0.945,Tinggi
+EMP-16F5B19CF3,2,3,5,1,31-40,Q2,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,18,12,0,0.226,Rendah
+EMP-EFE7337AE1,3,8,3,2,31-40,Q3,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,1,0,0.101,Rendah
+EMP-826D52AF26,2,3,3,1,41-50,Q1 terendah,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Excellent,5,1,0,0.249,Rendah
+EMP-308C82A86C,2,5,1,2,31-40,Q2,Ya,Kadang,2 Sedang,3 Tinggi,3 Tinggi,2 Cukup,Excellent,1,0,0,0.638,Sedang
+EMP-3ED634CA77,2,6,5,4,41-50,Q4 tertinggi,Tidak,Kadang,2 Sedang,1 Rendah,2 Sedang,3 Baik,Excellent,25,3,0,0.091,Rendah
+EMP-2CA47B5907,2,3,1,2,31-40,Q2,Tidak,Kadang,3 Tinggi,2 Sedang,2 Sedang,3 Baik,Outstanding,1,0,0,0.303,Rendah
+EMP-D1320BE6EF,2,6,3,5,51-60,Q4 tertinggi,Tidak,Kadang,1 Rendah,1 Rendah,3 Tinggi,2 Cukup,Excellent,4,1,0,0.175,Rendah
+EMP-8DB2DC998B,3,8,2,2,31-40,Q3,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,3,1,0,0.244,Rendah
+EMP-44F344909A,2,5,5,2,31-40,Q2,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,1 Buruk,Excellent,13,3,0,0.109,Rendah
+EMP-788D32E11E,2,3,2,1,41-50,Q1 terendah,Tidak,Sering,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,3,1,0,0.627,Sedang
+EMP-197FB161F6,2,1,3,2,41-50,Q2,Ya,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,0,0,0.209,Rendah
+EMP-161D3D3294,3,8,3,2,18-25,Q2,Ya,Kadang,4 Sangat tinggi,2 Sedang,2 Sedang,3 Baik,Excellent,5,1,0,0.763,Tinggi
+EMP-B77465C292,2,7,5,2,31-40,Q2,Ya,Tidak pernah,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,13,10,0,0.515,Sedang
+EMP-3A1AD9ADA5,2,3,3,1,31-40,Q1 terendah,Tidak,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,4,3,0,0.504,Sedang
+EMP-85D7BC3537,2,4,5,5,31-40,Q4 tertinggi,Ya,Sering,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,21,1,0,0.136,Rendah
+EMP-5B8F318E7E,3,8,4,4,51-60,Q4 tertinggi,Tidak,Sering,1 Rendah,3 Tinggi,4 Sangat tinggi,2 Cukup,Excellent,7,7,0,0.106,Rendah
+EMP-0527907DDD,3,8,3,2,26-30,Q3,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,5,4,0,0.614,Sedang
+EMP-A659C7117A,3,8,4,3,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,10,0,0,0.143,Rendah
+EMP-10D8FD6EAA,2,3,4,2,26-30,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,10,1,0,0.31,Rendah
+EMP-68BCDDB50E,2,3,2,1,18-25,Q2,Tidak,Kadang,1 Rendah,1 Rendah,3 Tinggi,3 Baik,Excellent,2,0,1,0.466,Sedang
+EMP-E5DD7DBD3D,2,5,3,3,51-60,Q3,Ya,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,5,0,0,0.113,Rendah
+EMP-B0D1E3FD80,2,7,2,1,41-50,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,2 Cukup,Outstanding,2,0,0,0.091,Rendah
+EMP-8896B68BBE,2,4,3,4,51-60,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,1 Buruk,Excellent,5,1,0,0.012,Rendah
+EMP-40226F61CA,2,7,3,2,41-50,Q2,Tidak,Sering,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,5,0,0,0.422,Sedang
+EMP-852EA52826,2,5,3,2,26-30,Q3,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,1 Rendah,3 Baik,Outstanding,5,0,0,0.217,Rendah
+EMP-167A3C04BF,2,4,5,5,51-60,Q4 tertinggi,Tidak,Kadang,1 Rendah,1 Rendah,3 Tinggi,1 Buruk,Excellent,29,11,0,0.326,Rendah
+EMP-980F8B6A76,2,5,4,2,41-50,Q2,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,10,0,0,0.021,Rendah
+EMP-DE29C19A68,2,1,4,2,41-50,Q2,Tidak,Sering,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,4 Sangat baik,Excellent,6,0,0,0.078,Rendah
+EMP-158B5D54E7,3,9,3,1,18-25,Q2,Ya,Kadang,2 Sedang,1 Rendah,3 Tinggi,3 Baik,Excellent,5,1,1,0.961,Tinggi
+EMP-DB74942A0F,3,9,2,1,31-40,Q1 terendah,Tidak,Sering,3 Tinggi,4 Sangat tinggi,1 Rendah,2 Cukup,Excellent,2,1,1,0.385,Sedang
+EMP-556BC67113,2,3,1,1,31-40,Q1 terendah,Ya,Sering,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,1,0,0,0.668,Sedang
+EMP-D065271AC0,3,4,5,5,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,20,1,0,0.005,Rendah
+EMP-B3149A3F34,2,7,2,1,26-30,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,1 Buruk,Outstanding,3,0,0,0.213,Rendah
+EMP-5803BD5D17,2,3,3,1,26-30,Q1 terendah,Tidak,Tidak pernah,4 Sangat tinggi,3 Tinggi,3 Tinggi,1 Buruk,Excellent,5,1,0,0.156,Rendah
+EMP-C00176165D,2,6,4,3,26-30,Q4 tertinggi,Tidak,Kadang,3 Tinggi,2 Sedang,2 Sedang,3 Baik,Excellent,10,0,0,0.067,Rendah
+EMP-F62172A294,2,7,2,1,26-30,Q1 terendah,Tidak,Kadang,2 Sedang,3 Tinggi,2 Sedang,4 Sangat baik,Excellent,2,1,1,0.594,Sedang
+EMP-AC8DB79014,1,2,1,1,18-25,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,1 Rendah,2 Sedang,4 Sangat baik,Excellent,1,0,1,0.751,Tinggi
+EMP-E6B1892CC1,3,8,4,3,26-30,Q4 tertinggi,Tidak,Tidak pernah,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,9,7,0,0.178,Rendah
+EMP-1A85E0D72B,3,4,1,4,51-60,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,1 Rendah,2 Sedang,2 Cukup,Excellent,1,0,0,0.227,Rendah
+EMP-0EFFC4D7EC,2,4,5,4,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,2 Sedang,2 Sedang,3 Baik,Excellent,27,15,0,0.647,Sedang
+EMP-0515CE6FAD,2,3,5,1,26-30,Q1 terendah,Tidak,Tidak pernah,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,11,6,0,0.188,Rendah
+EMP-01FA86FFC6,3,8,5,3,51-60,Q4 tertinggi,Tidak,Sering,1 Rendah,3 Tinggi,2 Sedang,4 Sangat baik,Excellent,18,13,0,0.47,Sedang
+EMP-06B8D02523,2,5,3,2,41-50,Q3,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,5,0,0,0.072,Rendah
+EMP-EB9EFAEBC3,2,6,2,4,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,1 Buruk,Excellent,3,0,0,0.173,Rendah
+EMP-02AF9369BF,2,3,3,1,31-40,Q2,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,1 Rendah,3 Baik,Excellent,5,4,0,0.593,Sedang
+EMP-74A93DA3A5,2,3,1,2,51-60,Q2,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,1,0,0,0.327,Rendah
+EMP-4D4299FE26,2,7,4,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,7,5,0,0.104,Rendah
+EMP-C7EE298FF2,3,8,2,3,41-50,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,3,1,0,0.265,Rendah
+EMP-4F3E462273,2,5,5,3,31-40,Q4 tertinggi,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,4 Sangat baik,Outstanding,13,0,0,0.008,Rendah
+EMP-AE87BD1EEE,2,4,4,3,31-40,Q4 tertinggi,Ya,Kadang,3 Tinggi,2 Sedang,3 Tinggi,4 Sangat baik,Excellent,7,7,1,0.557,Sedang
+EMP-38CB51B717,2,3,3,1,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,1 Rendah,1 Rendah,3 Baik,Excellent,4,1,1,0.572,Sedang
+EMP-F7518B1264,3,9,2,1,26-30,Q2,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,3,1,0,0.699,Tinggi
+EMP-6BC6F21C4C,2,1,4,3,31-40,Q3,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,8,0,0,0.377,Sedang
+EMP-B7A669C99F,2,1,1,3,31-40,Q4 tertinggi,Tidak,Sering,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,1,0,1,0.469,Sedang
+EMP-07C8D31E6B,1,2,2,3,31-40,Q4 tertinggi,Ya,Sering,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Excellent,3,0,1,0.961,Tinggi
+EMP-E7C7C63F5E,2,3,2,1,41-50,Q1 terendah,Tidak,Sering,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,2,2,0,0.541,Sedang
+EMP-DEAE6349F1,3,8,4,3,31-40,Q4 tertinggi,Tidak,Tidak pernah,4 Sangat tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,10,9,0,0.311,Rendah
+EMP-557FF26515,2,3,2,1,18-25,Q2,Tidak,Sering,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,2,1,1,0.905,Tinggi
+EMP-60133D7B2B,3,8,4,2,41-50,Q2,Tidak,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,9,6,0,0.154,Rendah
+EMP-3188BDDCC9,3,4,4,4,51-60,Q4 tertinggi,Tidak,Kadang,2 Sedang,1 Rendah,3 Tinggi,3 Baik,Outstanding,10,7,0,0.144,Rendah
+EMP-90D21D3D3F,3,8,5,2,41-50,Q3,Tidak,Tidak pernah,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,14,1,0,0.069,Rendah
+EMP-77CBF4F179,3,8,5,2,31-40,Q2,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,11,6,0,0.475,Sedang
+EMP-02A1C75356,2,5,5,4,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,20,5,0,0.243,Rendah
+EMP-1CD79DDB25,2,3,4,1,31-40,Q2,Tidak,Sering,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,8,0,0,0.239,Rendah
+EMP-E2372F6364,3,8,4,2,31-40,Q3,Ya,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,4 Sangat baik,Excellent,6,0,0,0.565,Sedang
+EMP-DFB1B949DB,2,5,4,3,41-50,Q3,Ya,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,2 Cukup,Outstanding,10,5,0,0.304,Rendah
+EMP-955E700361,3,8,4,2,41-50,Q2,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,8,3,0,0.036,Rendah
+EMP-145A5E05B8,1,2,4,1,26-30,Q1 terendah,Ya,Sering,3 Tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,7,1,1,0.804,Tinggi
+EMP-EDDD206DDB,2,5,2,2,26-30,Q2,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,3,1,0,0.205,Rendah
+EMP-7A13678742,2,6,4,4,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,4 Sangat tinggi,3 Baik,Excellent,6,0,0,0.026,Rendah
+EMP-D8A0032192,3,4,3,3,31-40,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,2 Cukup,Outstanding,5,0,0,0.215,Rendah
+EMP-D04230CEA4,3,9,1,1,18-25,Q1 terendah,Ya,Sering,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,0,0,1,0.979,Tinggi
+EMP-B552F98B66,3,8,1,3,31-40,Q4 tertinggi,Tidak,Tidak pernah,1 Rendah,3 Tinggi,1 Rendah,3 Baik,Excellent,1,0,0,0.264,Rendah
+EMP-547B376ECF,2,1,4,2,41-50,Q3,Ya,Tidak pernah,3 Tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,8,0,0,0.28,Rendah
+EMP-0947A3CFEF,3,8,1,2,26-30,Q2,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,0,0,0,0.626,Sedang
+EMP-7703F7A0BC,3,8,3,2,31-40,Q2,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,5,0,0,0.238,Rendah
+EMP-12728352E1,3,8,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,10,5,0,0.167,Rendah
+EMP-BCED1C4122,2,3,1,1,26-30,Q1 terendah,Ya,Kadang,4 Sangat tinggi,3 Tinggi,1 Rendah,1 Buruk,Excellent,1,0,1,0.991,Tinggi
+EMP-B922095369,2,5,4,3,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,4 Sangat baik,Excellent,6,1,0,0.223,Rendah
+EMP-16AE602B50,2,1,2,3,41-50,Q4 tertinggi,Tidak,Sering,3 Tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,2,1,0,0.117,Rendah
+EMP-BDE71C5AF2,3,4,5,4,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Excellent,18,11,0,0.169,Rendah
+EMP-10B6A6C390,3,8,4,3,31-40,Q4 tertinggi,Tidak,Tidak pernah,2 Sedang,1 Rendah,3 Tinggi,3 Baik,Excellent,9,7,0,0.08,Rendah
+EMP-0E91385B81,2,7,4,2,51-60,Q3,Ya,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,10,6,0,0.386,Sedang
+EMP-EAC33EB116,3,8,3,2,31-40,Q2,Tidak,Tidak pernah,3 Tinggi,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,4,1,1,0.075,Rendah
+EMP-1BD1375539,3,9,2,1,18-25,Q1 terendah,Tidak,Sering,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.586,Sedang
+EMP-618D72CB29,2,1,1,2,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,1,0,0,0.024,Rendah
+EMP-FE2BACFB3F,2,5,4,2,31-40,Q3,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,2 Cukup,Excellent,6,4,0,0.463,Sedang
+EMP-C56EAFEE1A,2,6,5,5,41-50,Q4 tertinggi,Ya,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,31,0,0,0.044,Rendah
+EMP-09EB210112,2,7,4,1,18-25,Q1 terendah,Ya,Kadang,4 Sangat tinggi,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,6,1,0,0.43,Sedang
+EMP-ACE341DF50,3,8,3,2,26-30,Q3,Tidak,Kadang,2 Sedang,1 Rendah,3 Tinggi,4 Sangat baik,Outstanding,5,1,0,0.378,Sedang
+EMP-14109FA93E,2,3,1,1,18-25,Q1 terendah,Tidak,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,3 Baik,Outstanding,1,0,0,0.567,Sedang
+EMP-ACDE2FF5C5,1,4,5,5,41-50,Q4 tertinggi,Tidak,Sering,2 Sedang,1 Rendah,3 Tinggi,3 Baik,Excellent,32,10,0,0.718,Tinggi
+EMP-810A043EF7,3,9,4,1,18-25,Q1 terendah,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,7,0,0,0.546,Sedang
+EMP-60FCD22137,2,3,4,1,18-25,Q1 terendah,Ya,Sering,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,6,1,1,0.707,Tinggi
+EMP-DA55551711,3,9,1,1,26-30,Q1 terendah,Tidak,Sering,1 Rendah,2 Sedang,2 Sedang,4 Sangat baik,Excellent,1,0,1,0.861,Tinggi
+EMP-304808C275,2,7,4,1,31-40,Q2,Ya,Kadang,4 Sangat tinggi,2 Sedang,2 Sedang,3 Baik,Excellent,6,1,0,0.298,Rendah
+EMP-2014018941,3,8,2,2,31-40,Q2,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,1 Buruk,Excellent,3,1,1,0.562,Sedang
+EMP-0494650C89,2,3,2,2,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,3,0,0,0.824,Tinggi
+EMP-40255E6C40,3,8,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,1 Rendah,4 Sangat tinggi,4 Sangat baik,Outstanding,7,5,0,0.047,Rendah
+EMP-1929F79564,2,7,3,1,26-30,Q1 terendah,Tidak,Kadang,3 Tinggi,1 Rendah,2 Sedang,2 Cukup,Excellent,5,0,0,0.073,Rendah
+EMP-0C1FF7D51A,3,8,2,2,31-40,Q4 tertinggi,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,3,1,0,0.566,Sedang
+EMP-E587D23450,2,7,1,1,18-25,Q1 terendah,Tidak,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,4 Sangat baik,Excellent,1,0,0,0.411,Sedang
+EMP-4CE9FC1531,2,1,4,2,41-50,Q2,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,10,2,0,0.07,Rendah
+EMP-C30F5A7D67,2,6,1,4,41-50,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,2 Sedang,2 Sedang,2 Cukup,Excellent,1,0,0,0.269,Rendah
+EMP-CF4C694EF4,2,7,1,1,31-40,Q1 terendah,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,2 Cukup,Excellent,0,0,0,0.421,Sedang
+EMP-FCC95763CD,2,3,4,2,41-50,Q3,Ya,Sering,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,8,4,0,0.503,Sedang
+EMP-A7113D7E0E,2,4,2,4,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,1 Buruk,Excellent,3,0,0,0.094,Rendah
+EMP-9DE1EA3135,1,2,2,2,41-50,Q3,Tidak,Kadang,3 Tinggi,1 Rendah,2 Sedang,4 Sangat baik,Excellent,2,0,0,0.568,Sedang
+EMP-919D6A727B,3,9,4,1,31-40,Q1 terendah,Ya,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,8,0,0,0.678,Sedang
+EMP-3B2FC98A68,3,9,3,1,26-30,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,4,0,1,0.488,Sedang
+EMP-30B9AB7A11,3,9,2,1,18-25,Q2,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,3,1,0,0.898,Tinggi
+EMP-331CAA216B,2,4,2,5,41-50,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,2,0,0,0.091,Rendah
+EMP-5353CC3ED5,2,7,2,1,18-25,Q1 terendah,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Outstanding,2,2,0,0.192,Rendah
+EMP-63CF982EB0,3,8,3,2,31-40,Q3,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,1,0,0.21,Rendah
+EMP-1952F4A3FC,2,7,4,2,31-40,Q3,Ya,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,6,0,0,0.337,Rendah
+EMP-9ECA2B825F,2,7,1,1,26-30,Q1 terendah,Tidak,Sering,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Outstanding,1,0,0,0.186,Rendah
+EMP-F207C82BDD,3,8,5,2,51-60,Q4 tertinggi,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Outstanding,14,8,0,0.367,Sedang
+EMP-D96EA7CAD8,2,7,4,1,31-40,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,10,8,0,0.069,Rendah
+EMP-F511D9C821,3,8,1,2,41-50,Q2,Tidak,Sering,1 Rendah,1 Rendah,3 Tinggi,3 Baik,Excellent,1,0,1,0.455,Sedang
+EMP-23F749CF97,2,3,2,1,26-30,Q1 terendah,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,3,0,0,0.474,Sedang
+EMP-07833462C1,2,5,4,3,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,10,7,0,0.038,Rendah
+EMP-435B8C683D,3,8,4,2,26-30,Q3,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,6,1,0,0.346,Rendah
+EMP-8D50D56CF3,2,7,5,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,2 Sedang,1 Rendah,3 Baik,Excellent,17,11,0,0.477,Sedang
+EMP-AA6502A2A0,2,1,5,2,31-40,Q3,Tidak,Sering,4 Sangat tinggi,3 Tinggi,3 Tinggi,1 Buruk,Outstanding,13,4,0,0.035,Rendah
+EMP-4CCB7E3E07,1,2,4,3,51-60,Q4 tertinggi,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,9,7,0,0.339,Rendah
+EMP-BBA972B503,2,5,2,2,31-40,Q4 tertinggi,Ya,Kadang,2 Sedang,2 Sedang,2 Sedang,3 Baik,Excellent,3,0,0,0.439,Sedang
+EMP-0EA3410C35,2,7,3,1,26-30,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,4,1,0,0.565,Sedang
+EMP-8937AEFE71,2,7,1,1,18-25,Q1 terendah,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,1,1,1,0.527,Sedang
+EMP-B79C2A8C8B,2,7,4,1,31-40,Q2,Ya,Sering,1 Rendah,1 Rendah,3 Tinggi,3 Baik,Excellent,10,9,1,0.946,Tinggi
+EMP-FE76AD19AD,2,3,1,1,31-40,Q1 terendah,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,1,0,0,0.102,Rendah
+EMP-E9A9258BC2,2,7,2,1,18-25,Q1 terendah,Tidak,Kadang,1 Rendah,1 Rendah,4 Sangat tinggi,4 Sangat baik,Excellent,3,0,0,0.247,Rendah
+EMP-768812C673,3,8,2,2,18-25,Q2,Tidak,Kadang,2 Sedang,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Outstanding,3,1,0,0.07,Rendah
+EMP-2430A8E464,3,8,4,2,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Outstanding,7,0,0,0.096,Rendah
+EMP-2787820827,2,7,4,1,26-30,Q1 terendah,Tidak,Sering,4 Sangat tinggi,2 Sedang,1 Rendah,3 Baik,Excellent,10,2,0,0.058,Rendah
+EMP-1B82D7BC69,3,8,2,2,41-50,Q3,Tidak,Kadang,2 Sedang,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,2,2,0,0.234,Rendah
+EMP-603E0F2CA1,3,8,4,2,26-30,Q2,Ya,Sering,4 Sangat tinggi,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Outstanding,6,0,0,0.113,Rendah
+EMP-1DA092B112,2,7,1,1,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,1,0,0,0.163,Rendah
+EMP-81B584AF69,2,3,5,1,41-50,Q2,Ya,Kadang,3 Tinggi,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,20,3,0,0.416,Sedang
+EMP-201294DFB9,2,1,4,3,31-40,Q4 tertinggi,Tidak,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,4 Sangat baik,Excellent,8,7,0,0.168,Rendah
+EMP-FC9D201220,3,8,2,2,18-25,Q2,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,2,2,1,0.846,Tinggi
+EMP-4092FB7285,2,1,5,2,31-40,Q2,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,20,11,0,0.348,Sedang
+EMP-E236F61E03,3,8,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,10,0,0,0.145,Rendah
+EMP-5A82D4B9C0,3,8,3,2,41-50,Q3,Ya,Sering,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,4,1,1,0.819,Tinggi
+EMP-4A25B3539F,2,1,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,2 Sedang,4 Sangat tinggi,2 Cukup,Excellent,9,1,0,0.021,Rendah
+EMP-437DF303C8,2,5,4,3,26-30,Q3,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,9,0,0,0.031,Rendah
+EMP-E2499B6E9D,2,6,4,3,31-40,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,7,7,0,0.02,Rendah
+EMP-5E71091A91,3,8,4,2,41-50,Q3,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,7,1,0,0.152,Rendah
+EMP-8054856B63,3,8,5,3,31-40,Q4 tertinggi,Ya,Sering,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Outstanding,18,1,0,0.369,Sedang
+EMP-0F57BBF78F,2,6,3,4,51-60,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,5,1,0,0.008,Rendah
+EMP-42C48FA68E,1,4,5,5,41-50,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,2 Sedang,2 Sedang,2 Cukup,Excellent,21,12,0,0.518,Sedang
+EMP-8B25C13607,3,8,2,2,51-60,Q3,Tidak,Kadang,1 Rendah,1 Rendah,3 Tinggi,3 Baik,Excellent,2,2,0,0.885,Tinggi
+EMP-BF292FDC3D,2,5,4,3,26-30,Q4 tertinggi,Tidak,Sering,1 Rendah,4 Sangat tinggi,3 Tinggi,2 Cukup,Outstanding,9,1,0,0.11,Rendah
+EMP-97F481BED7,1,4,5,5,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,22,2,0,0.099,Rendah
+EMP-4F89FEE4E0,3,9,2,1,41-50,Q2,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.604,Sedang
+EMP-E41ED67D68,2,7,4,1,26-30,Q1 terendah,Ya,Kadang,2 Sedang,1 Rendah,1 Rendah,3 Baik,Excellent,7,3,1,0.803,Tinggi
+EMP-282A7A7C0E,2,6,4,3,31-40,Q4 tertinggi,Tidak,Tidak pernah,1 Rendah,1 Rendah,4 Sangat tinggi,3 Baik,Excellent,8,0,0,0.081,Rendah
+EMP-538DD24F43,2,5,1,3,31-40,Q3,Ya,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,1,0,0,0.28,Rendah
+EMP-CC9A9ADFEC,2,3,3,1,41-50,Q2,Tidak,Tidak pernah,3 Tinggi,1 Rendah,1 Rendah,3 Baik,Excellent,5,1,0,0.693,Sedang
+EMP-29C6ABFC6F,3,8,5,4,41-50,Q4 tertinggi,Ya,Sering,3 Tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,22,11,0,0.761,Tinggi
+EMP-15BD0EC887,3,8,4,2,26-30,Q3,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Outstanding,8,7,0,0.333,Rendah
+EMP-AAF4CEF4D2,3,9,1,1,26-30,Q1 terendah,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,1,0,0,0.562,Sedang
+EMP-601726FE66,2,7,2,1,41-50,Q1 terendah,Ya,Sering,3 Tinggi,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,2,2,1,0.608,Sedang
+EMP-101D0A9E2F,3,8,2,2,41-50,Q3,Tidak,Sering,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,2,2,0,0.195,Rendah
+EMP-43199A9CDE,2,1,3,2,31-40,Q3,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,5,4,0,0.501,Sedang
+EMP-6BB69D8DD8,2,3,3,1,18-25,Q1 terendah,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,4 Sangat baik,Excellent,4,0,0,0.452,Sedang
+EMP-1A058FE429,1,2,4,2,31-40,Q3,Tidak,Kadang,2 Sedang,3 Tinggi,4 Sangat tinggi,1 Buruk,Excellent,8,3,0,0.333,Rendah
+EMP-8FC6A0827E,2,1,4,4,51-60,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,10,1,0,0.097,Rendah
+EMP-EA9DC6BBEE,2,7,3,1,31-40,Q1 terendah,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,2 Cukup,Outstanding,4,2,0,0.506,Sedang
+EMP-265BC79785,2,1,4,2,26-30,Q3,Tidak,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,1 Buruk,Excellent,7,0,0,0.455,Sedang
+EMP-A5DFA9BCE6,3,9,2,1,26-30,Q1 terendah,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.388,Sedang
+EMP-042C771085,2,3,2,2,51-60,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.064,Rendah
+EMP-7C085E4DF7,2,1,1,2,31-40,Q3,Tidak,Tidak pernah,1 Rendah,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,1,0,0,0.023,Rendah
+EMP-26D370D092,2,3,4,2,31-40,Q3,Tidak,Sering,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,10,4,0,0.411,Sedang
+EMP-1B642749DD,2,7,1,1,31-40,Q2,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,1 Buruk,Excellent,1,0,0,0.688,Sedang
+EMP-7CB6A14E20,2,5,1,2,31-40,Q3,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Excellent,0,0,0,0.124,Rendah
+EMP-FE347145FB,3,4,5,4,51-60,Q4 tertinggi,Tidak,Kadang,1 Rendah,3 Tinggi,2 Sedang,4 Sangat baik,Excellent,34,1,0,0.212,Rendah
+EMP-3A9C1F5829,2,7,4,1,31-40,Q1 terendah,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,10,7,1,0.381,Sedang
+EMP-3727CB7442,3,8,4,2,18-25,Q3,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Outstanding,6,1,0,0.246,Rendah
+EMP-BD3E9D7C6C,3,9,4,2,41-50,Q3,Tidak,Kadang,3 Tinggi,2 Sedang,1 Rendah,3 Baik,Excellent,8,3,0,0.933,Tinggi
+EMP-62A99EFCE1,2,7,2,1,18-25,Q2,Tidak,Kadang,3 Tinggi,1 Rendah,4 Sangat tinggi,3 Baik,Excellent,2,0,0,0.272,Rendah
+EMP-198245BEF6,3,8,3,2,41-50,Q3,Ya,Sering,3 Tinggi,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,5,1,1,0.831,Tinggi
+EMP-16BC29F12C,3,8,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,6,1,0,0.074,Rendah
+EMP-1F9F2DE50D,2,4,3,5,51-60,Q4 tertinggi,Ya,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,1,1,0.064,Rendah
+EMP-823CB5C681,3,8,4,3,31-40,Q3,Tidak,Tidak pernah,1 Rendah,1 Rendah,2 Sedang,3 Baik,Excellent,10,0,0,0.306,Rendah
+EMP-B4F6C37390,2,7,3,1,51-60,Q2,Tidak,Tidak pernah,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,4,1,0,0.027,Rendah
+EMP-A73288BF37,2,3,2,1,26-30,Q2,Tidak,Sering,4 Sangat tinggi,1 Rendah,1 Rendah,3 Baik,Excellent,2,2,0,0.793,Tinggi
+EMP-CD59951B70,2,1,4,2,26-30,Q2,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,8,1,0,0.342,Rendah
+EMP-3CB940F50D,3,8,3,2,26-30,Q3,Tidak,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,2 Cukup,Excellent,4,1,1,0.911,Tinggi
+EMP-C8FA056054,2,7,3,1,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,4,1,0,0.095,Rendah
+EMP-99AD1D1E68,2,5,3,2,51-60,Q3,Ya,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,1,0,0.577,Sedang
+EMP-6B8E175FAB,3,8,3,2,26-30,Q2,Tidak,Sering,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,4,1,0,0.322,Rendah
+EMP-35B907E9EF,2,7,3,1,31-40,Q1 terendah,Ya,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,5,4,0,0.364,Sedang
+EMP-1CE5FDD763,2,5,5,2,31-40,Q3,Ya,Sering,1 Rendah,1 Rendah,4 Sangat tinggi,3 Baik,Excellent,15,4,0,0.718,Tinggi
+EMP-15FBDBF442,2,7,4,1,31-40,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,2 Sedang,3 Baik,Excellent,6,1,0,0.384,Sedang
+EMP-C5EAE3C0E1,3,9,2,1,31-40,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,3,0,0,0.391,Sedang
+EMP-692D1D9A11,2,3,2,1,26-30,Q2,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,1 Rendah,3 Baik,Outstanding,2,0,0,0.238,Rendah
+EMP-767EE013B3,2,1,4,2,31-40,Q2,Tidak,Sering,2 Sedang,3 Tinggi,4 Sangat tinggi,3 Baik,Outstanding,8,3,0,0.027,Rendah
+EMP-84995FC1D8,3,8,2,2,31-40,Q3,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,3,1,0,0.512,Sedang
+EMP-E9415B38C8,2,4,5,5,41-50,Q4 tertinggi,Tidak,Sering,4 Sangat tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,24,14,0,0.25,Rendah
+EMP-4B4161CCFF,2,3,1,1,18-25,Q1 terendah,Ya,Kadang,1 Rendah,3 Tinggi,4 Sangat tinggi,3 Baik,Outstanding,0,0,1,0.607,Sedang
+EMP-16D002CE77,2,3,1,1,18-25,Q1 terendah,Tidak,Tidak pernah,2 Sedang,3 Tinggi,2 Sedang,3 Baik,Excellent,1,0,0,0.203,Rendah
+EMP-6FAC9C3F03,2,3,3,2,51-60,Q2,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,5,1,0,0.198,Rendah
+EMP-D0239823DE,2,6,3,4,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,4,0,0,0.015,Rendah
+EMP-F4C9C4398F,2,3,1,1,26-30,Q1 terendah,Ya,Kadang,1 Rendah,2 Sedang,2 Sedang,3 Baik,Excellent,1,0,1,0.855,Tinggi
+EMP-94086022C4,2,6,5,3,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,13,3,0,0.021,Rendah
+EMP-9512657B35,3,8,2,2,31-40,Q3,Tidak,Kadang,1 Rendah,1 Rendah,3 Tinggi,3 Baik,Excellent,3,0,1,0.776,Tinggi
+EMP-2295A4FA57,2,4,5,4,41-50,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,26,3,0,0.171,Rendah
+EMP-3C04703889,2,5,4,2,31-40,Q3,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,9,0,0,0.083,Rendah
+EMP-8E2476C85B,2,7,4,1,26-30,Q1 terendah,Tidak,Kadang,3 Tinggi,3 Tinggi,4 Sangat tinggi,3 Baik,Outstanding,10,0,0,0.039,Rendah
+EMP-CAF7EFC48C,2,6,5,5,51-60,Q4 tertinggi,Ya,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,31,13,1,0.436,Sedang
+EMP-3593399F1F,2,7,2,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,2,2,0,0.128,Rendah
+EMP-3A623B8090,2,5,3,2,41-50,Q3,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,4,0,0,0.3,Rendah
+EMP-19158CDC7A,2,7,2,1,26-30,Q2,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,2,2,1,0.347,Rendah
+EMP-7CB72F5846,1,2,3,1,31-40,Q1 terendah,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,0,0,0.604,Sedang
+EMP-96497082D5,2,5,5,2,31-40,Q3,Tidak,Kadang,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,14,6,0,0.049,Rendah
+EMP-ED0853DC42,2,3,1,2,31-40,Q3,Tidak,Sering,3 Tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,1,0,0,0.854,Tinggi
+EMP-2C7182D514,2,5,1,2,26-30,Q3,Ya,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,2 Cukup,Outstanding,0,0,0,0.454,Sedang
+EMP-4E96571873,2,7,1,1,41-50,Q1 terendah,Tidak,Kadang,3 Tinggi,2 Sedang,2 Sedang,3 Baik,Excellent,1,0,0,0.237,Rendah
+EMP-A9CE51D199,2,5,4,2,41-50,Q2,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,2 Cukup,Excellent,9,7,0,0.288,Rendah
+EMP-67D75D77D0,2,1,3,2,31-40,Q3,Tidak,Sering,1 Rendah,1 Rendah,2 Sedang,2 Cukup,Excellent,4,1,0,0.6,Sedang
+EMP-5603FFA5D0,2,7,3,1,31-40,Q1 terendah,Tidak,Sering,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,5,1,0,0.418,Sedang
+EMP-D1A9D298A8,3,8,4,3,41-50,Q3,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,9,7,1,0.052,Rendah
+EMP-400B67091A,3,8,4,2,51-60,Q3,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,9,7,1,0.258,Rendah
+EMP-850D09D18C,2,6,3,4,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Outstanding,4,1,0,0.118,Rendah
+EMP-AA61039E98,2,6,4,3,26-30,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,9,0,0,0.106,Rendah
+EMP-FB6DD879E0,2,5,4,3,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Outstanding,8,1,0,0.097,Rendah
+EMP-CE6CC443E9,3,8,4,2,26-30,Q2,Ya,Kadang,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Outstanding,8,7,0,0.864,Tinggi
+EMP-7429A46E04,1,2,2,1,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,1 Buruk,Excellent,3,0,0,0.207,Rendah
+EMP-2250FEAA96,2,7,4,1,26-30,Q1 terendah,Ya,Sering,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,8,1,1,0.442,Sedang
+EMP-9F3CD1C7B4,2,7,1,1,26-30,Q1 terendah,Tidak,Tidak pernah,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,0,0,0,0.023,Rendah
+EMP-4EF306F648,3,4,5,4,51-60,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,20,4,0,0.065,Rendah
+EMP-A810280EEB,2,1,3,2,41-50,Q3,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,5,2,0,0.369,Sedang
+EMP-97A12D8911,2,7,3,1,18-25,Q2,Tidak,Kadang,1 Rendah,1 Rendah,4 Sangat tinggi,2 Cukup,Excellent,4,0,0,0.744,Tinggi
+EMP-ECA34E22C8,3,8,4,2,31-40,Q2,Tidak,Kadang,1 Rendah,1 Rendah,4 Sangat tinggi,3 Baik,Outstanding,9,0,0,0.06,Rendah
+EMP-FD82EA5F4D,2,7,4,1,31-40,Q1 terendah,Tidak,Kadang,1 Rendah,3 Tinggi,2 Sedang,2 Cukup,Excellent,6,1,0,0.695,Tinggi
+EMP-AA8504986D,3,8,5,2,31-40,Q3,Ya,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,18,4,0,0.218,Rendah
+EMP-C674C56BF6,3,8,3,2,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,5,0,0,0.194,Rendah
+EMP-52B22DF0ED,2,7,3,1,26-30,Q2,Tidak,Sering,4 Sangat tinggi,2 Sedang,2 Sedang,2 Cukup,Excellent,5,0,0,0.464,Sedang
+EMP-D7D597310F,3,8,3,3,51-60,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,5,0,0,0.497,Sedang
+EMP-C41E86E6BC,3,8,3,3,41-50,Q4 tertinggi,Ya,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,0,0,0.469,Sedang
+EMP-C5638174A0,2,7,3,2,31-40,Q3,Tidak,Kadang,3 Tinggi,3 Tinggi,4 Sangat tinggi,2 Cukup,Excellent,5,1,0,0.119,Rendah
+EMP-E59C2921B5,2,5,4,4,51-60,Q4 tertinggi,Tidak,Sering,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Outstanding,9,0,0,0.065,Rendah
+EMP-B0DFAFF7DE,3,8,1,2,31-40,Q3,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,1,0,0,0.215,Rendah
+EMP-D38804BDA1,1,2,3,1,26-30,Q3,Tidak,Kadang,4 Sangat tinggi,2 Sedang,2 Sedang,3 Baik,Excellent,5,0,0,0.13,Rendah
+EMP-08B280E1FF,2,5,2,2,18-25,Q2,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,1 Buruk,Outstanding,2,2,0,0.345,Rendah
+EMP-3B2E1122AC,2,3,2,1,41-50,Q1 terendah,Ya,Kadang,4 Sangat tinggi,1 Rendah,4 Sangat tinggi,2 Cukup,Outstanding,3,0,0,0.572,Sedang
+EMP-65FE1D5AAB,2,7,2,1,41-50,Q1 terendah,Ya,Sering,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,2,2,0,0.767,Tinggi
+EMP-DFA6D8388A,1,2,3,1,31-40,Q1 terendah,Tidak,Kadang,1 Rendah,1 Rendah,2 Sedang,3 Baik,Outstanding,5,0,0,0.429,Sedang
+EMP-CD94036F8C,3,8,3,2,18-25,Q2,Ya,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,0,0,0.679,Sedang
+EMP-69C7B4B496,2,5,5,3,31-40,Q4 tertinggi,Ya,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Outstanding,17,5,0,0.126,Rendah
+EMP-D536E59C99,2,7,4,1,31-40,Q1 terendah,Ya,Sering,2 Sedang,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,10,7,1,0.783,Tinggi
+EMP-F6849C762A,2,3,2,1,31-40,Q1 terendah,Tidak,Tidak pernah,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,3,0,0,0.054,Rendah
+EMP-6D22DF3CC4,3,8,3,2,18-25,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,2 Sedang,4 Sangat baik,Excellent,5,0,0,0.746,Tinggi
+EMP-6EA26AD9B6,2,7,3,1,41-50,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,4,0,0,0.241,Rendah
+EMP-30478E10C8,2,3,3,1,18-25,Q2,Tidak,Tidak pernah,4 Sangat tinggi,1 Rendah,2 Sedang,2 Cukup,Excellent,5,3,0,0.297,Rendah
+EMP-1696E4C6EE,3,8,4,2,31-40,Q3,Tidak,Sering,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,10,5,0,0.494,Sedang
+EMP-B9AB2DF295,3,9,2,1,31-40,Q1 terendah,Tidak,Kadang,2 Sedang,2 Sedang,2 Sedang,3 Baik,Excellent,2,1,0,0.593,Sedang
+EMP-7C696477F3,2,3,3,2,41-50,Q3,Ya,Kadang,4 Sangat tinggi,3 Tinggi,4 Sangat tinggi,2 Cukup,Excellent,5,1,0,0.316,Rendah
+EMP-1ADB7B90B4,2,7,4,1,31-40,Q1 terendah,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,6,0,0,0.243,Rendah
+EMP-7911E5C2B6,3,9,2,1,26-30,Q1 terendah,Ya,Kadang,3 Tinggi,2 Sedang,2 Sedang,3 Baik,Excellent,3,0,1,0.679,Sedang
+EMP-450050710C,3,8,2,4,51-60,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,2,2,0,0.168,Rendah
+EMP-9C936A408A,2,5,5,3,31-40,Q4 tertinggi,Tidak,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,13,4,0,0.584,Sedang
+EMP-FF4FED3976,3,9,3,1,31-40,Q2,Tidak,Sering,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,0,0,0.62,Sedang
+EMP-33BB0AF45F,2,6,5,4,51-60,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,12,3,0,0.018,Rendah
+EMP-8ACDE97EC5,2,1,3,2,41-50,Q3,Tidak,Sering,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,5,2,0,0.103,Rendah
+EMP-16F83D61B0,3,8,4,2,41-50,Q2,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Outstanding,7,7,0,0.298,Rendah
+EMP-24953B3D08,3,8,4,3,31-40,Q3,Ya,Tidak pernah,2 Sedang,1 Rendah,3 Tinggi,3 Baik,Excellent,10,0,0,0.802,Tinggi
+EMP-AB52B6F491,2,4,5,4,41-50,Q4 tertinggi,Tidak,Tidak pernah,1 Rendah,1 Rendah,3 Tinggi,3 Baik,Excellent,31,14,0,0.375,Sedang
+EMP-9320FA263C,1,2,3,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,5,0,0,0.11,Rendah
+EMP-2E03F7A7F1,1,2,3,1,31-40,Q1 terendah,Ya,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,4,0,0,0.461,Sedang
+EMP-E19FE0DAC8,2,3,1,1,31-40,Q1 terendah,Ya,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,1 Buruk,Outstanding,1,0,1,0.937,Tinggi
+EMP-80D99C6024,2,3,3,1,26-30,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,4,0,0,0.241,Rendah
+EMP-42F6E89C8D,2,7,4,1,41-50,Q1 terendah,Ya,Kadang,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Excellent,8,7,0,0.88,Tinggi
+EMP-033ABC8873,3,8,3,2,26-30,Q2,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,4,0,0,0.506,Sedang
+EMP-49FA9881EE,2,3,1,1,51-60,Q1 terendah,Ya,Sering,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,2 Cukup,Excellent,1,0,1,0.642,Sedang
+EMP-955EF63437,2,5,1,2,41-50,Q2,Tidak,Kadang,2 Sedang,1 Rendah,3 Tinggi,4 Sangat baik,Outstanding,1,0,0,0.266,Rendah
+EMP-4DF24650DD,3,9,2,1,18-25,Q1 terendah,Tidak,Kadang,3 Tinggi,3 Tinggi,2 Sedang,2 Cukup,Excellent,2,0,1,0.485,Sedang
+EMP-0BC4384993,2,7,1,1,18-25,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,1,0,1,0.287,Rendah
+EMP-C41BB75016,2,1,5,2,31-40,Q3,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,16,4,0,0.211,Rendah
+EMP-3E41208A15,3,9,2,1,41-50,Q2,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,2 Cukup,Excellent,3,1,0,0.862,Tinggi
+EMP-EF2E558662,2,5,2,2,18-25,Q2,Ya,Kadang,3 Tinggi,2 Sedang,3 Tinggi,4 Sangat baik,Excellent,3,0,1,0.264,Rendah
+EMP-EA8271A26E,2,3,4,1,41-50,Q1 terendah,Ya,Kadang,4 Sangat tinggi,2 Sedang,1 Rendah,2 Cukup,Excellent,7,1,1,0.769,Tinggi
+EMP-EAE4052838,2,7,2,1,26-30,Q1 terendah,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.154,Rendah
+EMP-4818DA4806,2,3,2,1,31-40,Q1 terendah,Ya,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,1 Buruk,Outstanding,2,2,1,0.893,Tinggi
+EMP-9D5D50EB11,2,7,1,1,26-30,Q1 terendah,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,1,0,0,0.264,Rendah
+EMP-AF32199892,2,3,1,1,31-40,Q1 terendah,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,1,1,0,0.45,Sedang
+EMP-F1BD10C8B8,3,8,3,2,41-50,Q3,Tidak,Kadang,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,5,0,0,0.416,Sedang
+EMP-F53249D41C,2,7,2,1,31-40,Q1 terendah,Ya,Kadang,1 Rendah,3 Tinggi,2 Sedang,3 Baik,Excellent,3,0,0,0.881,Tinggi
+EMP-6D2F73A961,2,1,4,3,51-60,Q4 tertinggi,Ya,Kadang,2 Sedang,3 Tinggi,2 Sedang,3 Baik,Excellent,6,0,0,0.302,Rendah
+EMP-4517E49301,3,9,4,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,2 Sedang,2 Sedang,4 Sangat baik,Excellent,7,5,0,0.646,Sedang
+EMP-1EC5694D50,2,1,4,2,31-40,Q2,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,1 Buruk,Outstanding,10,0,0,0.109,Rendah
+EMP-7B8080D163,2,3,5,3,41-50,Q3,Tidak,Kadang,2 Sedang,1 Rendah,3 Tinggi,2 Cukup,Excellent,26,1,0,0.504,Sedang
+EMP-49A402629A,2,7,1,1,41-50,Q1 terendah,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,0,0,0,0.218,Rendah
+EMP-8ECA72DEC4,3,8,4,2,31-40,Q3,Tidak,Tidak pernah,3 Tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,9,0,0,0.107,Rendah
+EMP-2DA0022B20,2,7,4,1,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,6,0,0,0.176,Rendah
+EMP-3A534F6F72,2,6,5,3,31-40,Q4 tertinggi,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,15,5,0,0.029,Rendah
+EMP-9E11AC30C5,2,3,2,1,31-40,Q1 terendah,Tidak,Tidak pernah,2 Sedang,3 Tinggi,2 Sedang,3 Baik,Outstanding,3,0,0,0.342,Rendah
+EMP-5BEEA3E092,3,9,1,1,18-25,Q1 terendah,Ya,Kadang,2 Sedang,3 Tinggi,2 Sedang,3 Baik,Excellent,1,0,1,0.937,Tinggi
+EMP-F355EBB3FB,3,8,1,3,31-40,Q4 tertinggi,Tidak,Kadang,2 Sedang,1 Rendah,2 Sedang,2 Cukup,Excellent,1,0,0,0.638,Sedang
+EMP-50DF6A30D2,3,8,4,2,26-30,Q2,Tidak,Sering,1 Rendah,3 Tinggi,2 Sedang,3 Baik,Excellent,7,0,0,0.529,Sedang
+EMP-0F5302B093,2,3,5,1,41-50,Q2,Ya,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,18,2,0,0.337,Rendah
+EMP-FF96D959C0,2,3,5,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Outstanding,11,3,0,0.12,Rendah
+EMP-424C353D77,3,9,1,1,18-25,Q1 terendah,Ya,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,4 Sangat baik,Excellent,1,0,1,0.95,Tinggi
+EMP-352BC56915,2,3,1,1,18-25,Q2,Tidak,Kadang,1 Rendah,1 Rendah,3 Tinggi,3 Baik,Excellent,1,0,1,0.931,Tinggi
+EMP-583EE5A1ED,2,1,4,2,31-40,Q3,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,1 Buruk,Excellent,9,8,0,0.335,Rendah
+EMP-26834F6890,2,7,1,1,31-40,Q2,Ya,Sering,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,1,0,0,0.683,Sedang
+EMP-A291B03361,2,5,4,2,31-40,Q3,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,8,6,0,0.219,Rendah
+EMP-8CA59E1253,3,8,5,3,31-40,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,16,3,1,0.312,Rendah
+EMP-0E238C5341,2,1,3,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,2 Sedang,2 Sedang,3 Baik,Excellent,5,1,0,0.231,Rendah
+EMP-E6F921F9FB,3,8,5,3,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,2 Sedang,1 Buruk,Excellent,14,11,1,0.883,Tinggi
+EMP-A9112ACD27,2,3,4,2,41-50,Q2,Tidak,Tidak pernah,2 Sedang,3 Tinggi,3 Tinggi,2 Cukup,Excellent,9,0,0,0.046,Rendah
+EMP-3532CC70F5,3,9,2,1,26-30,Q1 terendah,Tidak,Sering,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,3,0,0,0.759,Tinggi
+EMP-69E7335E5E,3,8,3,2,31-40,Q2,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,1,0,0.374,Sedang
+EMP-06D5DA1579,2,4,4,4,51-60,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,9,7,0,0.013,Rendah
+EMP-A137C4C8F5,2,7,1,1,51-60,Q1 terendah,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,1,0,1,0.343,Rendah
+EMP-8CE7C9BFFB,3,4,5,4,51-60,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,17,15,0,0.164,Rendah
+EMP-4E1AB6E8A8,3,8,4,3,26-30,Q3,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,8,7,0,0.27,Rendah
+EMP-4B1B66B0E8,3,8,3,2,31-40,Q3,Ya,Tidak pernah,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,1,0,0.673,Sedang
+EMP-256614B1B0,3,8,4,3,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,10,0,0,0.02,Rendah
+EMP-57FDA71DFE,3,8,4,3,31-40,Q3,Tidak,Kadang,3 Tinggi,1 Rendah,4 Sangat tinggi,3 Baik,Excellent,8,0,0,0.051,Rendah
+EMP-9D2949547F,3,8,1,4,31-40,Q4 tertinggi,Ya,Tidak pernah,2 Sedang,2 Sedang,4 Sangat tinggi,2 Cukup,Excellent,1,0,1,0.376,Sedang
+EMP-D751441747,2,5,5,2,41-50,Q3,Ya,Sering,3 Tinggi,3 Tinggi,4 Sangat tinggi,4 Sangat baik,Excellent,19,2,0,0.172,Rendah
+EMP-D55B34CDF9,3,8,4,2,31-40,Q3,Tidak,Tidak pernah,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,7,0,0,0.077,Rendah
+EMP-378D8DA479,2,7,2,1,31-40,Q1 terendah,Ya,Tidak pernah,1 Rendah,3 Tinggi,2 Sedang,3 Baik,Outstanding,3,1,1,0.729,Tinggi
+EMP-0770301C5C,3,4,4,4,31-40,Q4 tertinggi,Tidak,Tidak pernah,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,10,6,0,0.155,Rendah
+EMP-CD479FCB8E,2,7,1,1,26-30,Q1 terendah,Ya,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Outstanding,0,0,1,0.846,Tinggi
+EMP-99AB73BC52,2,7,2,1,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,3,0,0,0.213,Rendah
+EMP-59DCB42C5E,2,3,3,1,41-50,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,0,0,0.035,Rendah
+EMP-323320BA27,2,6,3,4,41-50,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Outstanding,5,1,0,0.012,Rendah
+EMP-D2A5D13059,2,1,4,2,31-40,Q3,Ya,Sering,2 Sedang,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,6,1,0,0.418,Sedang
+EMP-4E039193BD,2,6,5,5,41-50,Q4 tertinggi,Tidak,Sering,3 Tinggi,1 Rendah,3 Tinggi,4 Sangat baik,Excellent,18,0,0,0.011,Rendah
+EMP-5718D1CD77,2,3,2,1,26-30,Q1 terendah,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.885,Tinggi
+EMP-3D30D1DF77,2,3,4,2,41-50,Q2,Ya,Tidak pernah,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,9,0,0,0.211,Rendah
+EMP-8E4D35C4AE,3,8,4,2,41-50,Q2,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,9,0,0,0.425,Sedang
+EMP-7626068590,2,7,3,1,26-30,Q1 terendah,Ya,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,5,0,1,0.896,Tinggi
+EMP-76426F5997,2,5,5,4,41-50,Q4 tertinggi,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,12,1,0,0.066,Rendah
+EMP-E7C202F075,2,7,2,1,31-40,Q1 terendah,Tidak,Sering,3 Tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,2,0,0,0.364,Sedang
+EMP-7F09E9BABE,2,5,4,3,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,8,0,0,0.028,Rendah
+EMP-C7752CAA86,2,5,3,2,18-25,Q2,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,4,3,0,0.094,Rendah
+EMP-DA33F15B15,2,3,3,1,31-40,Q2,Ya,Kadang,2 Sedang,3 Tinggi,2 Sedang,1 Buruk,Outstanding,4,0,1,0.726,Tinggi
+EMP-96305EA822,2,5,3,2,31-40,Q2,Tidak,Sering,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,4,0,0,0.352,Sedang
+EMP-66B61B7F11,2,7,1,1,18-25,Q1 terendah,Tidak,Tidak pernah,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,0,0,0,0.194,Rendah
+EMP-24B8C977B5,2,5,4,3,51-60,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,10,0,0,0.085,Rendah
+EMP-064F6F634B,2,1,5,3,31-40,Q4 tertinggi,Ya,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,16,10,0,0.528,Sedang
+EMP-3D553CF767,2,6,4,3,26-30,Q4 tertinggi,Ya,Kadang,1 Rendah,2 Sedang,4 Sangat tinggi,2 Cukup,Excellent,8,1,0,0.05,Rendah
+EMP-2C9BE9B3C9,2,7,1,1,18-25,Q1 terendah,Ya,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,1,0,1,0.892,Tinggi
+EMP-D3E7A4D97C,2,3,2,1,26-30,Q1 terendah,Tidak,Sering,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,3,1,1,0.727,Tinggi
+EMP-69C1651D22,2,5,4,2,26-30,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,8,1,0,0.063,Rendah
+EMP-3AD7E7DBD3,2,3,3,1,18-25,Q1 terendah,Tidak,Kadang,1 Rendah,2 Sedang,1 Rendah,2 Cukup,Excellent,4,1,0,0.885,Tinggi
+EMP-436A2A2F45,2,1,2,2,41-50,Q2,Tidak,Kadang,3 Tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,2,2,0,0.274,Rendah
+EMP-57429A2F57,2,1,5,3,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,15,4,0,0.074,Rendah
+EMP-35F90066BA,2,5,2,2,41-50,Q3,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.107,Rendah
+EMP-5A35489DFA,2,5,5,4,31-40,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,21,11,0,0.089,Rendah
+EMP-63E5B6D53F,2,5,2,2,26-30,Q2,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,3,2,0,0.185,Rendah
+EMP-065A008B84,2,3,2,1,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,2 Cukup,Outstanding,3,1,0,0.274,Rendah
+EMP-2B7962CE95,3,4,1,5,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,1,0,0,0.103,Rendah
+EMP-2CAFE2E29D,2,3,1,1,41-50,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,1,0,0,0.355,Sedang
+EMP-41898F850D,2,5,3,4,51-60,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,5,4,0,0.15,Rendah
+EMP-7438F12F6C,2,1,1,2,31-40,Q2,Tidak,Kadang,2 Sedang,1 Rendah,1 Rendah,1 Buruk,Excellent,1,0,1,0.696,Tinggi
+EMP-D47D3682FF,2,1,4,2,51-60,Q3,Ya,Sering,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,8,6,0,0.299,Rendah
+EMP-FA0433E97C,2,6,5,5,41-50,Q4 tertinggi,Tidak,Tidak pernah,3 Tinggi,2 Sedang,1 Rendah,3 Baik,Outstanding,21,5,0,0.003,Rendah
+EMP-349414D348,3,8,1,2,31-40,Q3,Ya,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,1,0,0,0.774,Tinggi
+EMP-6759C26585,3,8,2,2,26-30,Q3,Tidak,Tidak pernah,1 Rendah,2 Sedang,1 Rendah,3 Baik,Excellent,2,2,1,0.74,Tinggi
+EMP-C7E6A7759F,3,4,5,5,51-60,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,1 Rendah,1 Rendah,3 Baik,Excellent,32,6,1,0.061,Rendah
+EMP-569F93C8BD,3,8,5,4,41-50,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,12,11,0,0.141,Rendah
+EMP-1D13C3581F,3,8,5,2,41-50,Q3,Tidak,Tidak pernah,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,18,0,0,0.006,Rendah
+EMP-51B7989326,2,3,5,1,31-40,Q1 terendah,Tidak,Kadang,1 Rendah,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,17,15,1,0.568,Sedang
+EMP-0766CF1641,2,5,5,3,31-40,Q4 tertinggi,Ya,Sering,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,21,2,0,0.837,Tinggi
+EMP-C324B365D5,3,9,2,1,31-40,Q1 terendah,Tidak,Tidak pernah,4 Sangat tinggi,2 Sedang,2 Sedang,2 Cukup,Excellent,2,2,0,0.397,Sedang
+EMP-0590F788EC,3,4,4,4,41-50,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,9,1,0,0.024,Rendah
+EMP-E6D6CC31E1,2,3,4,1,31-40,Q2,Tidak,Tidak pernah,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,8,7,0,0.598,Sedang
+EMP-56D271B7E9,3,8,5,2,31-40,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,2 Sedang,4 Sangat tinggi,2 Cukup,Excellent,15,0,0,0.081,Rendah
+EMP-F732844FB8,3,4,4,3,51-60,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,1 Buruk,Excellent,6,0,0,0.581,Sedang
+EMP-22046A41A3,1,2,4,1,41-50,Q1 terendah,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,6,0,0,0.739,Tinggi
+EMP-0E414ECCE3,3,8,5,3,51-60,Q3,Tidak,Sering,2 Sedang,3 Tinggi,2 Sedang,3 Baik,Excellent,15,6,0,0.256,Rendah
+EMP-4DA01CBF06,2,3,1,2,31-40,Q2,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,1,0,1,0.571,Sedang
+EMP-F1EB846023,2,7,2,1,26-30,Q1 terendah,Ya,Sering,1 Rendah,1 Rendah,3 Tinggi,3 Baik,Excellent,3,1,1,0.925,Tinggi
+EMP-0D90A4685D,3,9,1,1,31-40,Q1 terendah,Ya,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,1,0,0,0.65,Sedang
+EMP-B7FF31E2BC,3,9,1,1,26-30,Q1 terendah,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,1,0,0,0.424,Sedang
+EMP-A88E7F4460,2,7,2,1,31-40,Q1 terendah,Tidak,Sering,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.326,Rendah
+EMP-75F6195281,2,6,4,5,41-50,Q4 tertinggi,Ya,Kadang,3 Tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,8,7,0,0.259,Rendah
+EMP-283A25DE52,2,1,3,2,31-40,Q2,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,4,0,0,0.209,Rendah
+EMP-7E65499A13,3,8,4,2,31-40,Q4 tertinggi,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,2 Cukup,Excellent,7,7,0,0.53,Sedang
+EMP-CAD5854E39,2,7,3,1,26-30,Q1 terendah,Tidak,Sering,3 Tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,5,1,0,0.157,Rendah
+EMP-428114482F,2,6,2,5,41-50,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.012,Rendah
+EMP-A00B9B6C09,3,8,4,3,51-60,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,9,7,0,0.407,Sedang
+EMP-11B220FB02,2,7,3,1,51-60,Q2,Tidak,Sering,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,5,0,0,0.115,Rendah
+EMP-94BD14B3C4,2,5,5,3,31-40,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,2 Cukup,Excellent,14,7,0,0.385,Sedang
+EMP-5343929CFD,2,4,4,4,51-60,Q4 tertinggi,Tidak,Tidak pernah,1 Rendah,3 Tinggi,2 Sedang,4 Sangat baik,Excellent,9,6,0,0.062,Rendah
+EMP-AD118CEFC3,3,8,1,3,41-50,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,1,0,0,0.181,Rendah
+EMP-1F2951276F,3,9,2,1,18-25,Q1 terendah,Ya,Sering,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,2,0,1,0.85,Tinggi
+EMP-ACA2D925CD,2,3,1,1,18-25,Q1 terendah,Tidak,Kadang,1 Rendah,3 Tinggi,2 Sedang,2 Cukup,Excellent,1,1,1,0.821,Tinggi
+EMP-81302B0A73,2,7,5,2,41-50,Q2,Ya,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Outstanding,16,1,0,0.271,Rendah
+EMP-04ABC8343E,2,7,4,1,51-60,Q1 terendah,Ya,Kadang,3 Tinggi,1 Rendah,3 Tinggi,4 Sangat baik,Excellent,10,2,1,0.47,Sedang
+EMP-70DA0FDD11,2,1,4,3,26-30,Q4 tertinggi,Tidak,Tidak pernah,1 Rendah,2 Sedang,2 Sedang,2 Cukup,Excellent,10,1,1,0.454,Sedang
+EMP-92873014D1,2,3,3,1,26-30,Q2,Tidak,Kadang,1 Rendah,1 Rendah,2 Sedang,3 Baik,Excellent,5,1,0,0.653,Sedang
+EMP-BB0CB95559,2,5,4,2,26-30,Q4 tertinggi,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,2 Cukup,Excellent,6,0,0,0.339,Rendah
+EMP-A7AD7931C4,2,7,4,1,41-50,Q2,Tidak,Kadang,3 Tinggi,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,10,0,0,0.049,Rendah
+EMP-93F286825E,2,1,5,3,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,2 Sedang,2 Cukup,Excellent,19,1,0,0.041,Rendah
+EMP-C7AA8254A5,2,1,5,3,31-40,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Outstanding,11,11,0,0.534,Sedang
+EMP-4468A8C66C,2,3,2,1,26-30,Q2,Tidak,Tidak pernah,3 Tinggi,1 Rendah,1 Rendah,3 Baik,Excellent,3,1,0,0.245,Rendah
+EMP-28AE8703E0,2,5,2,3,51-60,Q4 tertinggi,Tidak,Sering,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,3,1,0,0.039,Rendah
+EMP-927BF09AF8,2,7,4,2,26-30,Q2,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,8,1,0,0.095,Rendah
+EMP-4BC733B78C,1,2,5,3,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,2 Sedang,2 Sedang,3 Baik,Excellent,20,3,1,0.62,Sedang
+EMP-22F2F1CF2E,2,1,2,3,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,3,1,0,0.037,Rendah
+EMP-147A61A179,3,8,4,3,31-40,Q4 tertinggi,Ya,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,8,4,1,0.711,Tinggi
+EMP-BA9ED91E1F,2,7,5,2,31-40,Q2,Tidak,Sering,3 Tinggi,1 Rendah,2 Sedang,3 Baik,Outstanding,13,3,1,0.513,Sedang
+EMP-EC72DBEB60,2,3,3,1,26-30,Q1 terendah,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,4,2,0,0.311,Rendah
+EMP-BAB2B38EAB,2,1,4,2,31-40,Q3,Tidak,Sering,4 Sangat tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,6,0,0,0.245,Rendah
+EMP-0FB8C01B47,3,8,1,2,31-40,Q3,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,1,0,0,0.142,Rendah
+EMP-EDB2B65F98,2,3,4,1,18-25,Q2,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,7,5,1,0.568,Sedang
+EMP-7982A8E9C5,2,3,1,1,26-30,Q1 terendah,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,2 Cukup,Outstanding,1,0,1,0.754,Tinggi
+EMP-19614707A3,2,7,2,1,31-40,Q1 terendah,Ya,Kadang,2 Sedang,1 Rendah,2 Sedang,3 Baik,Outstanding,2,2,1,0.983,Tinggi
+EMP-3298B7E4B7,2,4,5,4,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,22,13,0,0.171,Rendah
+EMP-E3131BA4EE,2,3,1,1,26-30,Q1 terendah,Tidak,Sering,2 Sedang,1 Rendah,2 Sedang,3 Baik,Excellent,1,0,1,0.752,Tinggi
+EMP-239C60CFF1,3,8,1,2,41-50,Q2,Ya,Sering,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,0,0,1,0.612,Sedang
+EMP-6A6BE27A86,3,8,2,2,31-40,Q2,Tidak,Sering,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,3,0,0,0.215,Rendah
+EMP-11B58BEDD3,2,7,1,1,31-40,Q2,Tidak,Tidak pernah,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,0,0,0,0.032,Rendah
+EMP-70B59C9F3D,2,4,3,4,41-50,Q4 tertinggi,Tidak,Tidak pernah,4 Sangat tinggi,1 Rendah,4 Sangat tinggi,2 Cukup,Outstanding,5,2,0,0.019,Rendah
+EMP-F30B485696,3,8,5,2,41-50,Q3,Tidak,Tidak pernah,3 Tinggi,2 Sedang,2 Sedang,3 Baik,Excellent,15,4,0,0.032,Rendah
+EMP-8CDE024979,2,1,4,3,51-60,Q4 tertinggi,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,8,4,0,0.304,Rendah
+EMP-0F5457DBF8,3,8,4,3,31-40,Q4 tertinggi,Ya,Kadang,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,8,2,0,0.369,Sedang
+EMP-FE4D031A85,2,7,4,1,26-30,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Outstanding,7,1,0,0.136,Rendah
+EMP-D2772EBB7F,2,5,4,3,26-30,Q3,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,9,1,0,0.012,Rendah
+EMP-E8DCF0B7C1,3,4,5,4,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,12,4,0,0.097,Rendah
+EMP-2C5E52368C,3,8,1,3,31-40,Q3,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,1,0,0,0.54,Sedang
+EMP-9AD1EA0514,2,5,4,3,41-50,Q4 tertinggi,Tidak,Sering,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,8,0,0,0.447,Sedang
+EMP-1318FFB552,2,1,5,4,31-40,Q4 tertinggi,Tidak,Sering,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,18,11,1,0.114,Rendah
+EMP-FEA3F79331,2,6,5,5,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,2 Sedang,4 Sangat baik,Excellent,20,4,0,0.127,Rendah
+EMP-B96E5E4461,2,7,2,1,18-25,Q1 terendah,Ya,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,4 Sangat baik,Excellent,2,2,0,0.608,Sedang
+EMP-360A10A923,2,3,3,2,31-40,Q3,Tidak,Tidak pernah,2 Sedang,3 Tinggi,3 Tinggi,2 Cukup,Excellent,5,0,0,0.501,Sedang
+EMP-7892C0EC78,2,5,5,2,31-40,Q3,Tidak,Tidak pernah,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Outstanding,11,0,0,0.102,Rendah
+EMP-84F4B3187C,3,9,2,1,31-40,Q1 terendah,Tidak,Sering,4 Sangat tinggi,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,2,2,0,0.465,Sedang
+EMP-AE48D79B7E,2,7,3,1,26-30,Q2,Tidak,Kadang,2 Sedang,1 Rendah,2 Sedang,1 Buruk,Excellent,5,0,0,0.523,Sedang
+EMP-D8C36D177F,3,8,3,2,31-40,Q3,Tidak,Sering,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,0,0,0.149,Rendah
+EMP-EEAED70724,3,8,4,4,41-50,Q4 tertinggi,Tidak,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,9,2,0,0.225,Rendah
+EMP-326593A98F,2,5,2,2,31-40,Q2,Tidak,Sering,3 Tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,3,0,0,0.312,Rendah
+EMP-6531059215,2,7,4,1,26-30,Q2,Tidak,Sering,2 Sedang,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,7,1,0,0.127,Rendah
+EMP-499AE11614,2,3,1,2,41-50,Q2,Tidak,Kadang,4 Sangat tinggi,2 Sedang,1 Rendah,3 Baik,Excellent,1,0,0,0.78,Tinggi
+EMP-39EC0B4B49,2,5,4,2,26-30,Q3,Ya,Kadang,4 Sangat tinggi,2 Sedang,2 Sedang,2 Cukup,Excellent,10,1,0,0.604,Sedang
+EMP-02D4600CA1,1,2,4,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,3 Tinggi,4 Sangat tinggi,4 Sangat baik,Excellent,7,5,0,0.185,Rendah
+EMP-3D6E470A14,2,7,2,1,26-30,Q1 terendah,Ya,Sering,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,3,0,0,0.509,Sedang
+EMP-A4F4B993A9,2,3,1,1,18-25,Q1 terendah,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,0,0,1,0.37,Sedang
+EMP-1AB29B4B88,3,8,3,2,31-40,Q3,Ya,Kadang,1 Rendah,1 Rendah,3 Tinggi,3 Baik,Excellent,5,0,1,0.855,Tinggi
+EMP-146B3BC264,2,3,1,1,41-50,Q2,Ya,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,1,0,0,0.761,Tinggi
+EMP-4CEA32F217,2,3,2,1,31-40,Q1 terendah,Tidak,Sering,3 Tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,2,2,1,0.523,Sedang
+EMP-9C245CC10C,2,1,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,6,1,0,0.14,Rendah
+EMP-69E855807D,2,7,3,1,26-30,Q1 terendah,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,4,2,0,0.286,Rendah
+EMP-B8787A3751,3,8,4,2,31-40,Q3,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,2 Cukup,Outstanding,6,1,0,0.205,Rendah
+EMP-353FB17F91,1,2,3,1,31-40,Q2,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,1 Buruk,Excellent,5,1,0,0.623,Sedang
+EMP-E3C2033032,3,8,5,3,26-30,Q3,Tidak,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,1 Buruk,Excellent,11,3,1,0.225,Rendah
+EMP-1B5EBED59F,2,6,5,3,31-40,Q4 tertinggi,Tidak,Sering,3 Tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,18,2,0,0.228,Rendah
+EMP-A462689D61,3,8,5,4,41-50,Q4 tertinggi,Ya,Sering,1 Rendah,3 Tinggi,3 Tinggi,2 Cukup,Excellent,21,13,1,0.932,Tinggi
+EMP-7248E30CFF,3,8,4,2,41-50,Q3,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,4 Sangat baik,Excellent,6,1,0,0.627,Sedang
+EMP-80D6FA0275,2,3,4,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,8,1,0,0.492,Sedang
+EMP-1D06A6F570,2,3,3,1,18-25,Q2,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,4,1,0,0.794,Tinggi
+EMP-0223CC2F11,2,3,1,1,26-30,Q1 terendah,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,1,0,1,0.589,Sedang
+EMP-821A0423CA,2,3,4,1,26-30,Q2,Tidak,Kadang,4 Sangat tinggi,1 Rendah,4 Sangat tinggi,3 Baik,Outstanding,8,0,0,0.101,Rendah
+EMP-EA87148FE0,3,8,4,2,26-30,Q3,Tidak,Kadang,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,10,1,0,0.51,Sedang
+EMP-DBA66B42AE,2,7,1,2,31-40,Q2,Ya,Sering,4 Sangat tinggi,3 Tinggi,2 Sedang,1 Buruk,Excellent,1,0,0,0.824,Tinggi
+EMP-9DB165F8AF,2,5,4,3,31-40,Q4 tertinggi,Tidak,Kadang,2 Sedang,3 Tinggi,2 Sedang,4 Sangat baik,Excellent,7,6,0,0.056,Rendah
+EMP-0BC17DC008,2,1,5,2,31-40,Q3,Tidak,Sering,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Outstanding,13,4,0,0.157,Rendah
+EMP-8C71DCAD19,2,3,2,1,31-40,Q1 terendah,Tidak,Sering,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,4 Sangat baik,Excellent,2,2,0,0.407,Sedang
+EMP-82135B4333,3,8,3,2,41-50,Q3,Tidak,Kadang,3 Tinggi,1 Rendah,1 Rendah,2 Cukup,Excellent,4,1,1,0.917,Tinggi
+EMP-F96FAAA886,3,9,1,1,31-40,Q1 terendah,Tidak,Tidak pernah,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,1,0,0,0.164,Rendah
+EMP-4D11DB8948,2,4,3,5,51-60,Q4 tertinggi,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,4,0,0.058,Rendah
+EMP-9FB568EBD4,2,3,4,1,26-30,Q2,Tidak,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,10,0,0,0.07,Rendah
+EMP-8C0A0A671D,2,7,1,1,18-25,Q1 terendah,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Outstanding,1,0,0,0.453,Sedang
+EMP-133C222033,2,7,2,1,41-50,Q2,Ya,Kadang,3 Tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,3,0,0,0.567,Sedang
+EMP-0D3FFAEA6C,2,5,5,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,2 Cukup,Excellent,14,3,0,0.067,Rendah
+EMP-02D5E2F52F,2,3,2,1,18-25,Q2,Tidak,Kadang,3 Tinggi,1 Rendah,2 Sedang,2 Cukup,Excellent,2,1,0,0.859,Tinggi
+EMP-05F3D48938,2,7,4,1,41-50,Q2,Ya,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,6,0,1,0.374,Sedang
+EMP-7188EE9900,2,4,4,5,51-60,Q4 tertinggi,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,7,4,0,0.003,Rendah
+EMP-6D20898E65,2,7,3,1,26-30,Q1 terendah,Ya,Kadang,4 Sangat tinggi,2 Sedang,1 Rendah,2 Cukup,Excellent,5,1,0,0.723,Tinggi
+EMP-975F922709,2,7,1,1,18-25,Q1 terendah,Ya,Sering,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,0,0,1,0.604,Sedang
+EMP-A6D1A88EFA,3,4,5,4,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Outstanding,26,15,0,0.749,Tinggi
+EMP-C6CD2278DF,2,7,1,1,41-50,Q1 terendah,Tidak,Tidak pernah,3 Tinggi,4 Sangat tinggi,1 Rendah,3 Baik,Excellent,0,0,0,0.16,Rendah
+EMP-EA0C8B2D30,1,2,3,1,31-40,Q2,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,5,1,0,0.22,Rendah
+EMP-664A68CBC4,2,7,1,1,41-50,Q1 terendah,Tidak,Tidak pernah,1 Rendah,1 Rendah,2 Sedang,1 Buruk,Excellent,1,0,1,0.65,Sedang
+EMP-9E12EC89FF,3,8,3,2,26-30,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,4,0,0,0.44,Sedang
+EMP-C3E3C84F6A,3,8,1,2,31-40,Q2,Tidak,Sering,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,0,0,0,0.528,Sedang
+EMP-AF8744DBA5,2,4,2,4,41-50,Q4 tertinggi,Tidak,Sering,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,2,2,0,0.009,Rendah
+EMP-38BC2DB5B9,2,3,4,1,26-30,Q2,Tidak,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,6,3,0,0.557,Sedang
+EMP-97DB05AD02,2,6,3,5,41-50,Q4 tertinggi,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,4,0,0,0.048,Rendah
+EMP-CEE5B4EDEA,3,8,4,2,31-40,Q4 tertinggi,Ya,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,7,1,0,0.275,Rendah
+EMP-52DC91CC68,2,3,1,1,18-25,Q1 terendah,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,1 Buruk,Excellent,1,0,1,0.442,Sedang
+EMP-F8A3DCD9A8,3,8,4,2,31-40,Q2,Tidak,Sering,3 Tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,10,0,0,0.573,Sedang
+EMP-965E88B593,2,3,4,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,3 Tinggi,1 Rendah,3 Baik,Excellent,7,1,0,0.118,Rendah
+EMP-BC73A46B9B,2,3,4,2,26-30,Q2,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,10,8,0,0.13,Rendah
+EMP-776110DA2D,2,7,5,2,41-50,Q2,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,20,13,0,0.146,Rendah
+EMP-D08B6C7526,3,9,2,1,18-25,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,2,2,0,0.675,Sedang
+EMP-098718FF96,2,5,4,2,41-50,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,6,1,0,0.025,Rendah
+EMP-7C9CA74723,1,2,3,2,41-50,Q3,Tidak,Tidak pernah,1 Rendah,4 Sangat tinggi,4 Sangat tinggi,4 Sangat baik,Excellent,4,0,0,0.062,Rendah
+EMP-3FBCA327DA,3,8,5,2,51-60,Q3,Ya,Kadang,4 Sangat tinggi,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,11,1,0,0.069,Rendah
+EMP-CE3C8851D8,2,3,2,1,31-40,Q1 terendah,Tidak,Sering,2 Sedang,3 Tinggi,2 Sedang,3 Baik,Outstanding,2,2,0,0.586,Sedang
+EMP-1153FF377F,2,7,4,2,31-40,Q3,Ya,Sering,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,8,0,0,0.269,Rendah
+EMP-4AB2AA2090,2,5,4,3,31-40,Q4 tertinggi,Ya,Kadang,1 Rendah,3 Tinggi,1 Rendah,3 Baik,Outstanding,7,7,0,0.681,Sedang
+EMP-AEBC46FE6A,2,7,5,1,31-40,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,14,4,0,0.054,Rendah
+EMP-916D136723,3,8,3,2,31-40,Q3,Tidak,Kadang,2 Sedang,2 Sedang,2 Sedang,4 Sangat baik,Excellent,5,1,0,0.667,Sedang
+EMP-E9DDA31741,3,8,3,2,18-25,Q3,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,4,1,0,0.303,Rendah
+EMP-259BA668CF,2,7,5,1,26-30,Q2,Ya,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,11,5,0,0.316,Rendah
+EMP-F079296CA4,2,6,1,3,41-50,Q4 tertinggi,Ya,Sering,1 Rendah,1 Rendah,3 Tinggi,3 Baik,Excellent,1,0,0,0.468,Sedang
+EMP-48E4917760,3,8,5,3,31-40,Q4 tertinggi,Ya,Tidak pernah,4 Sangat tinggi,3 Tinggi,2 Sedang,2 Cukup,Excellent,13,4,0,0.186,Rendah
+EMP-56A093B47E,2,7,4,1,26-30,Q1 terendah,Ya,Kadang,1 Rendah,1 Rendah,3 Tinggi,2 Cukup,Excellent,9,6,0,0.734,Tinggi
+EMP-2D34DE3A62,2,5,3,3,51-60,Q4 tertinggi,Tidak,Sering,3 Tinggi,4 Sangat tinggi,3 Tinggi,1 Buruk,Excellent,5,1,0,0.026,Rendah
+EMP-E834617321,2,7,4,1,41-50,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,1 Rendah,4 Sangat tinggi,3 Baik,Excellent,10,7,0,0.057,Rendah
+EMP-356D101A98,2,7,1,1,18-25,Q1 terendah,Ya,Tidak pernah,2 Sedang,1 Rendah,2 Sedang,4 Sangat baik,Outstanding,1,0,1,0.798,Tinggi
+EMP-0E1C2E2C54,2,7,2,1,26-30,Q2,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,3,1,0,0.044,Rendah
+EMP-263733FB5F,2,6,4,4,51-60,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,10,0,0,0.001,Rendah
+EMP-B1D2CE3C90,2,1,4,2,31-40,Q3,Ya,Kadang,1 Rendah,3 Tinggi,3 Tinggi,2 Cukup,Excellent,6,0,0,0.479,Sedang
+EMP-A1AA5AA8AF,2,1,4,2,31-40,Q3,Tidak,Kadang,1 Rendah,3 Tinggi,2 Sedang,3 Baik,Excellent,10,1,0,0.243,Rendah
+EMP-6EB1016E90,3,8,4,2,51-60,Q3,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,6,0,0,0.163,Rendah
+EMP-06CEFD2517,2,6,4,5,41-50,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,1 Rendah,3 Baik,Excellent,8,0,0,0.01,Rendah
+EMP-A5F51E0B2C,2,4,1,5,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,2 Sedang,4 Sangat baik,Excellent,1,0,0,0.033,Rendah
+EMP-EABA5747B9,2,7,5,1,31-40,Q2,Tidak,Sering,2 Sedang,3 Tinggi,3 Tinggi,2 Cukup,Excellent,11,0,0,0.244,Rendah
+EMP-14C2F4AB88,2,3,1,1,41-50,Q1 terendah,Tidak,Kadang,2 Sedang,4 Sangat tinggi,4 Sangat tinggi,2 Cukup,Excellent,1,0,0,0.69,Sedang
+EMP-649295B8E3,2,7,3,1,26-30,Q1 terendah,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,5,0,0,0.117,Rendah
+EMP-397D75BD82,2,1,4,2,26-30,Q3,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,6,1,0,0.37,Sedang
+EMP-456C0FD119,2,6,1,5,41-50,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,4 Sangat baik,Excellent,1,0,0,0.022,Rendah
+EMP-24383DC3ED,2,6,4,4,26-30,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,2 Cukup,Excellent,7,1,0,0.01,Rendah
+EMP-BFA70AB1A0,2,7,1,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,3 Tinggi,4 Sangat tinggi,2 Cukup,Excellent,1,0,0,0.187,Rendah
+EMP-D704687CCD,3,4,5,5,41-50,Q4 tertinggi,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,22,3,0,0.108,Rendah
+EMP-3B456ACD19,3,8,4,3,31-40,Q4 tertinggi,Ya,Kadang,3 Tinggi,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,9,0,0,0.041,Rendah
+EMP-EA61A06BCE,2,7,1,1,18-25,Q2,Ya,Kadang,4 Sangat tinggi,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,1,0,0,0.75,Tinggi
+EMP-E5F356FB26,2,7,1,1,18-25,Q1 terendah,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,1,0,0,0.107,Rendah
+EMP-202A277643,3,9,1,1,18-25,Q1 terendah,Ya,Sering,4 Sangat tinggi,3 Tinggi,1 Rendah,3 Baik,Excellent,1,1,1,0.979,Tinggi
+EMP-CC4441E6DC,2,7,4,1,26-30,Q1 terendah,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Outstanding,8,2,0,0.698,Tinggi
+EMP-8416A70738,3,4,5,5,41-50,Q4 tertinggi,Ya,Kadang,2 Sedang,1 Rendah,1 Rendah,3 Baik,Excellent,24,1,1,0.649,Sedang
+EMP-812102233C,2,1,5,4,51-60,Q4 tertinggi,Ya,Tidak pernah,2 Sedang,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,33,15,0,0.536,Sedang
+EMP-9DEBAD7F49,2,3,2,1,18-25,Q1 terendah,Tidak,Sering,3 Tinggi,1 Rendah,2 Sedang,1 Buruk,Outstanding,2,2,1,0.94,Tinggi
+EMP-7623E4F557,3,4,5,5,41-50,Q4 tertinggi,Tidak,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,11,0,0,0.057,Rendah
+EMP-11F6DCAAE8,3,8,2,2,31-40,Q2,Ya,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,3,0,0,0.744,Tinggi
+EMP-D49324242E,3,4,5,5,51-60,Q4 tertinggi,Ya,Sering,2 Sedang,4 Sangat tinggi,3 Tinggi,2 Cukup,Outstanding,29,11,0,0.523,Sedang
+EMP-E4C0AA598D,2,5,4,3,51-60,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,9,5,0,0.046,Rendah
+EMP-FA446EADE7,2,3,5,2,31-40,Q2,Tidak,Sering,2 Sedang,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,11,5,0,0.222,Rendah
+EMP-A05AFD02EA,2,3,3,1,26-30,Q1 terendah,Ya,Sering,3 Tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,4,0,0,0.827,Tinggi
+EMP-C94B0C88C1,2,4,5,5,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,3 Tinggi,4 Sangat tinggi,2 Cukup,Excellent,25,14,0,0.037,Rendah
+EMP-79457E5CC9,1,2,4,2,31-40,Q2,Tidak,Sering,2 Sedang,3 Tinggi,2 Sedang,4 Sangat baik,Excellent,10,1,0,0.126,Rendah
+EMP-B5515D234D,2,7,2,1,31-40,Q2,Ya,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,3,2,0,0.381,Sedang
+EMP-F8D07ABDE9,2,7,1,2,41-50,Q1 terendah,Ya,Kadang,2 Sedang,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,1,0,0,0.518,Sedang
+EMP-EC19577200,3,8,5,3,41-50,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,4 Sangat baik,Excellent,21,15,0,0.308,Rendah
+EMP-75071AEF05,2,5,5,2,31-40,Q3,Ya,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,16,5,0,0.399,Sedang
+EMP-86D68ED8B9,2,1,4,3,41-50,Q3,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,10,0,1,0.028,Rendah
+EMP-511FA1856A,2,3,2,1,26-30,Q2,Ya,Sering,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,2,2,0,0.801,Tinggi
+EMP-B70943C7E6,2,3,4,1,51-60,Q1 terendah,Tidak,Sering,3 Tinggi,2 Sedang,2 Sedang,2 Cukup,Excellent,7,7,0,0.773,Tinggi
+EMP-0FB4C9F981,2,5,4,2,26-30,Q2,Ya,Tidak pernah,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,8,1,0,0.166,Rendah
+EMP-B137F17BBB,2,3,4,1,26-30,Q2,Ya,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,7,7,1,0.708,Tinggi
+EMP-6AFFF942DB,2,7,2,1,26-30,Q1 terendah,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,3,1,0,0.741,Tinggi
+EMP-8926EF5B99,2,7,2,1,18-25,Q1 terendah,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,2,2,0,0.213,Rendah
+EMP-E5FB72AC4D,3,8,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,4 Sangat tinggi,4 Sangat baik,Excellent,10,0,0,0.018,Rendah
+EMP-75662519DE,2,4,1,5,41-50,Q4 tertinggi,Tidak,Sering,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Outstanding,0,0,0,0.225,Rendah
+EMP-327063A7BD,2,4,5,4,31-40,Q4 tertinggi,Ya,Kadang,2 Sedang,3 Tinggi,2 Sedang,3 Baik,Excellent,19,15,0,0.803,Tinggi
+EMP-3D38F22CA0,2,7,2,1,51-60,Q1 terendah,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,2,2,0,0.095,Rendah
+EMP-9F5DCCCBD1,2,3,4,2,31-40,Q2,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,10,1,1,0.154,Rendah
+EMP-A3BDF003AF,2,7,3,1,31-40,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,0,1,0.47,Sedang
+EMP-8114DFE4B5,2,3,4,2,26-30,Q2,Tidak,Kadang,4 Sangat tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,9,6,0,0.697,Tinggi
+EMP-B8D3E518A3,2,1,4,3,31-40,Q3,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,7,1,0,0.06,Rendah
+EMP-C85A0B60F8,1,2,4,1,41-50,Q2,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,7,5,0,0.292,Rendah
+EMP-434845B5BA,2,3,4,2,26-30,Q3,Tidak,Tidak pernah,4 Sangat tinggi,3 Tinggi,1 Rendah,3 Baik,Excellent,9,7,0,0.07,Rendah
+EMP-B6BB2E372F,2,6,2,4,41-50,Q4 tertinggi,Ya,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,3,1,0,0.227,Rendah
+EMP-5857470E06,3,8,3,3,31-40,Q4 tertinggi,Ya,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,5,1,1,0.904,Tinggi
+EMP-698CA5BD92,3,8,4,3,51-60,Q4 tertinggi,Ya,Kadang,2 Sedang,2 Sedang,3 Tinggi,2 Cukup,Excellent,8,7,1,0.89,Tinggi
+EMP-16C4DF1521,2,4,4,3,26-30,Q4 tertinggi,Ya,Kadang,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Outstanding,9,0,0,0.27,Rendah
+EMP-60935888E6,2,5,4,2,31-40,Q2,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,8,1,0,0.163,Rendah
+EMP-6ED8D041B0,3,8,4,3,31-40,Q4 tertinggi,Ya,Tidak pernah,3 Tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,10,9,0,0.09,Rendah
+EMP-29CC2B0F27,3,8,5,2,41-50,Q3,Tidak,Tidak pernah,2 Sedang,3 Tinggi,1 Rendah,3 Baik,Excellent,19,11,0,0.828,Tinggi
+EMP-BF9F775CC5,3,9,2,1,31-40,Q1 terendah,Ya,Sering,2 Sedang,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,3,2,1,0.906,Tinggi
+EMP-44315FFEBC,2,3,2,1,41-50,Q1 terendah,Tidak,Kadang,1 Rendah,1 Rendah,3 Tinggi,4 Sangat baik,Excellent,3,1,1,0.393,Sedang
+EMP-9EC0BEF71E,2,4,5,4,41-50,Q4 tertinggi,Ya,Tidak pernah,3 Tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,20,2,0,0.027,Rendah
+EMP-C4FC7AA186,2,4,5,5,51-60,Q4 tertinggi,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,1 Rendah,3 Baik,Excellent,19,9,0,0.016,Rendah
+EMP-EB0ABBD7E2,1,4,4,5,51-60,Q4 tertinggi,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,7,7,0,0.094,Rendah
+EMP-E3F490F6D2,2,7,3,1,31-40,Q2,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,4,0,0,0.264,Rendah
+EMP-3C207A0F86,2,1,4,3,31-40,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,9,1,0,0.015,Rendah
+EMP-9B9306EAC8,2,7,4,2,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,9,8,0,0.11,Rendah
+EMP-FCCCCAEB39,3,8,4,2,41-50,Q2,Tidak,Sering,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,9,1,0,0.16,Rendah
+EMP-2F5FB34FD7,2,7,4,2,31-40,Q2,Ya,Sering,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,9,1,0,0.785,Tinggi
+EMP-4D85591D7D,1,4,5,4,51-60,Q4 tertinggi,Ya,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,33,0,0,0.22,Rendah
+EMP-5D60ECBB17,3,8,4,2,31-40,Q3,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Excellent,7,1,0,0.078,Rendah
+EMP-65B0D516E7,3,8,4,2,31-40,Q3,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,10,9,0,0.298,Rendah
+EMP-D2223B58ED,2,3,2,1,18-25,Q2,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,3,1,0,0.189,Rendah
+EMP-FFB8791584,2,5,4,3,51-60,Q4 tertinggi,Ya,Kadang,1 Rendah,3 Tinggi,2 Sedang,2 Cukup,Excellent,10,5,1,0.254,Rendah
+EMP-3239C5A5B6,2,3,3,1,31-40,Q1 terendah,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Outstanding,4,0,0,0.236,Rendah
+EMP-D8DEF263F6,3,8,5,2,31-40,Q2,Tidak,Sering,1 Rendah,1 Rendah,4 Sangat tinggi,2 Cukup,Excellent,15,6,0,0.542,Sedang
+EMP-9FD85D32B7,2,5,4,3,41-50,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,10,0,0,0.035,Rendah
+EMP-3D5E5B01B2,3,9,1,1,26-30,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,1,0,0,0.373,Sedang
+EMP-FF068ED9C6,2,5,3,4,51-60,Q4 tertinggi,Tidak,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,2 Cukup,Excellent,5,0,0,0.309,Rendah
+EMP-00A50DC788,2,3,1,1,18-25,Q1 terendah,Tidak,Tidak pernah,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,0,0,0,0.041,Rendah
+EMP-D5248A25D9,2,3,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,9,0,0,0.18,Rendah
+EMP-0DF50E1992,3,8,4,2,26-30,Q3,Tidak,Sering,4 Sangat tinggi,4 Sangat tinggi,1 Rendah,3 Baik,Outstanding,6,0,0,0.732,Tinggi
+EMP-7E53049E05,3,8,5,4,51-60,Q4 tertinggi,Ya,Kadang,3 Tinggi,1 Rendah,4 Sangat tinggi,2 Cukup,Excellent,19,3,1,0.781,Tinggi
+EMP-D97B71FC1A,2,5,5,4,51-60,Q4 tertinggi,Ya,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,19,15,0,0.63,Sedang
+EMP-EF8E38DCFB,2,7,3,1,31-40,Q1 terendah,Tidak,Tidak pernah,3 Tinggi,1 Rendah,2 Sedang,3 Baik,Outstanding,5,0,0,0.3,Rendah
+EMP-401F3E45A6,2,1,5,2,31-40,Q3,Tidak,Kadang,3 Tinggi,2 Sedang,4 Sangat tinggi,3 Baik,Outstanding,12,11,0,0.096,Rendah
+EMP-2AC76D717D,2,3,4,2,31-40,Q3,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,8,7,0,0.67,Sedang
+EMP-E1325FB553,3,9,1,1,31-40,Q1 terendah,Tidak,Sering,4 Sangat tinggi,3 Tinggi,2 Sedang,4 Sangat baik,Excellent,1,0,1,0.805,Tinggi
+EMP-2AD28AA9F8,3,8,3,2,31-40,Q2,Ya,Sering,3 Tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,4,3,1,0.703,Tinggi
+EMP-11E86B0719,2,7,3,1,31-40,Q1 terendah,Tidak,Sering,3 Tinggi,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,4,0,0,0.038,Rendah
+EMP-321E324026,2,1,5,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,14,4,0,0.095,Rendah
+EMP-7116BB21F3,3,8,3,2,26-30,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,2 Sedang,3 Baik,Excellent,5,0,0,0.655,Sedang
+EMP-B0D2DA47A4,2,5,4,2,31-40,Q3,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,10,6,1,0.323,Rendah
+EMP-9334C63A34,3,8,3,2,31-40,Q3,Ya,Kadang,4 Sangat tinggi,1 Rendah,2 Sedang,4 Sangat baik,Excellent,5,1,0,0.563,Sedang
+EMP-87D798B7DE,3,8,3,3,51-60,Q4 tertinggi,Tidak,Sering,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,4,3,0,0.479,Sedang
+EMP-5D233B23F7,2,7,4,2,41-50,Q3,Ya,Sering,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,6,3,0,0.402,Sedang
+EMP-8A5D0E04BA,2,7,4,1,31-40,Q2,Ya,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,6,1,0,0.58,Sedang
+EMP-DC8C264383,3,8,3,2,31-40,Q4 tertinggi,Tidak,Sering,4 Sangat tinggi,2 Sedang,3 Tinggi,4 Sangat baik,Excellent,5,1,0,0.415,Sedang
+EMP-607F63E6C4,3,8,2,2,31-40,Q2,Ya,Kadang,2 Sedang,3 Tinggi,3 Tinggi,2 Cukup,Excellent,3,1,0,0.706,Tinggi
+EMP-C11C036CD3,2,1,4,3,31-40,Q4 tertinggi,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Outstanding,6,0,0,0.023,Rendah
+EMP-2627958832,3,8,2,2,18-25,Q3,Tidak,Kadang,3 Tinggi,1 Rendah,4 Sangat tinggi,2 Cukup,Excellent,3,1,0,0.542,Sedang
+EMP-96E6BFD6E5,2,5,3,4,51-60,Q4 tertinggi,Ya,Sering,3 Tinggi,4 Sangat tinggi,4 Sangat tinggi,2 Cukup,Excellent,5,0,0,0.235,Rendah
+EMP-AE7D4BC3C6,2,7,5,2,41-50,Q2,Ya,Kadang,3 Tinggi,1 Rendah,2 Sedang,1 Buruk,Excellent,20,1,0,0.72,Tinggi
+EMP-4F246FE7CA,3,8,4,2,26-30,Q3,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,6,4,0,0.533,Sedang
+EMP-0A2335831D,2,7,4,1,26-30,Q1 terendah,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,8,7,1,0.713,Tinggi
+EMP-F081C8CC1C,2,7,3,1,26-30,Q2,Tidak,Kadang,4 Sangat tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,4,1,0,0.529,Sedang
+EMP-94EF80657C,1,4,5,4,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,20,0,0,0.043,Rendah
+EMP-BE90860237,2,3,3,1,51-60,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,1 Buruk,Excellent,5,0,0,0.538,Sedang
+EMP-03C5945D39,2,3,2,1,31-40,Q2,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,3,0,0,0.507,Sedang
+EMP-CDE98C5099,2,5,2,3,31-40,Q4 tertinggi,Tidak,Sering,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.324,Rendah
+EMP-152F2CAA7E,2,3,2,1,18-25,Q2,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,3,0,0,0.746,Tinggi
+EMP-06FD314045,2,3,4,1,26-30,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,7,0,0,0.242,Rendah
+EMP-364AA1E1A5,1,2,4,3,26-30,Q3,Tidak,Kadang,1 Rendah,2 Sedang,2 Sedang,2 Cukup,Excellent,10,0,0,0.591,Sedang
+EMP-C4EE76A7D2,2,3,3,2,41-50,Q2,Tidak,Sering,1 Rendah,1 Rendah,2 Sedang,3 Baik,Outstanding,4,1,1,0.905,Tinggi
+EMP-3036741AC7,2,1,4,3,26-30,Q3,Ya,Sering,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,8,7,1,0.682,Sedang
+EMP-4EB32D17F9,2,6,5,4,51-60,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,20,12,0,0.051,Rendah
+EMP-79D8D08AFA,2,6,4,5,51-60,Q4 tertinggi,Ya,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,9,1,0,0.013,Rendah
+EMP-9586176DA6,2,6,4,4,51-60,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,2 Sedang,4 Sangat tinggi,4 Sangat baik,Excellent,7,0,0,0.001,Rendah
+EMP-3A3C09B51A,3,8,3,2,31-40,Q4 tertinggi,Ya,Kadang,2 Sedang,1 Rendah,3 Tinggi,3 Baik,Excellent,5,0,0,0.738,Tinggi
+EMP-A84AD02594,3,9,1,1,31-40,Q1 terendah,Tidak,Sering,3 Tinggi,2 Sedang,1 Rendah,3 Baik,Excellent,1,0,1,0.872,Tinggi
+EMP-550FDEC433,3,8,2,2,26-30,Q2,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,3,0,0,0.35,Sedang
+EMP-49D712481F,2,6,2,4,31-40,Q4 tertinggi,Tidak,Kadang,2 Sedang,1 Rendah,3 Tinggi,4 Sangat baik,Excellent,3,1,0,0.233,Rendah
+EMP-4ED677F6C6,2,7,3,1,31-40,Q2,Tidak,Sering,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,4,1,0,0.158,Rendah
+EMP-6535E393FD,2,7,1,1,31-40,Q1 terendah,Tidak,Kadang,2 Sedang,1 Rendah,2 Sedang,4 Sangat baik,Excellent,1,0,1,0.478,Sedang
+EMP-E423C68C2E,2,3,3,1,26-30,Q1 terendah,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,4 Sangat baik,Excellent,5,1,0,0.579,Sedang
+EMP-9331074177,2,3,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,1 Rendah,2 Sedang,2 Cukup,Excellent,10,1,0,0.5,Sedang
+EMP-7A2313076D,3,8,2,2,31-40,Q3,Tidak,Kadang,1 Rendah,3 Tinggi,2 Sedang,2 Cukup,Excellent,3,0,0,0.63,Sedang
+EMP-19B2A55230,2,7,4,1,41-50,Q2,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,6,1,0,0.441,Sedang
+EMP-E23E6D70BE,3,9,2,1,18-25,Q2,Tidak,Kadang,1 Rendah,1 Rendah,2 Sedang,3 Baik,Excellent,3,2,1,0.935,Tinggi
+EMP-1A0F3C4B3F,2,3,4,1,31-40,Q2,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,4 Sangat tinggi,1 Buruk,Excellent,6,1,0,0.425,Sedang
+EMP-85105DF760,2,7,2,1,51-60,Q1 terendah,Tidak,Kadang,1 Rendah,1 Rendah,3 Tinggi,4 Sangat baik,Outstanding,3,1,0,0.148,Rendah
+EMP-C8B2F2B348,2,6,5,4,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,4 Sangat baik,Excellent,20,5,0,0.011,Rendah
+EMP-2170374964,3,8,3,2,18-25,Q2,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,0,0,0.252,Rendah
+EMP-7052B3AB5C,3,8,3,2,31-40,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,4,0,0,0.084,Rendah
+EMP-0F1982EA78,2,3,3,1,31-40,Q2,Tidak,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,2 Cukup,Excellent,5,0,0,0.436,Sedang
+EMP-F960481200,2,7,3,1,41-50,Q1 terendah,Ya,Kadang,3 Tinggi,2 Sedang,4 Sangat tinggi,2 Cukup,Excellent,4,0,0,0.495,Sedang
+EMP-FFB5E2174A,2,3,4,2,31-40,Q2,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,8,0,0,0.021,Rendah
+EMP-D2DBEF8E3F,3,8,5,3,31-40,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,13,9,0,0.213,Rendah
+EMP-6C648A6BE3,3,8,4,3,41-50,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,4 Sangat baik,Excellent,7,4,1,0.103,Rendah
+EMP-A9517ED48A,2,3,1,1,31-40,Q2,Ya,Tidak pernah,1 Rendah,1 Rendah,2 Sedang,4 Sangat baik,Outstanding,1,0,1,0.763,Tinggi
+EMP-C63AC90695,2,5,4,3,31-40,Q3,Tidak,Sering,2 Sedang,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,10,4,1,0.113,Rendah
+EMP-693C0638A3,2,1,4,3,41-50,Q4 tertinggi,Ya,Kadang,1 Rendah,2 Sedang,1 Rendah,3 Baik,Excellent,7,0,0,0.185,Rendah
+EMP-2AE9721CAB,1,2,2,1,31-40,Q1 terendah,Tidak,Kadang,2 Sedang,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,3,0,0,0.345,Rendah
+EMP-C86318D935,2,3,2,1,31-40,Q2,Ya,Sering,4 Sangat tinggi,2 Sedang,3 Tinggi,1 Buruk,Excellent,2,2,1,0.926,Tinggi
+EMP-DCCE35E3E5,2,5,2,3,41-50,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,4 Sangat baik,Excellent,3,1,0,0.559,Sedang
+EMP-4E579354E1,3,8,2,2,41-50,Q3,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.219,Rendah
+EMP-AF8522E628,1,2,2,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,2,2,1,0.508,Sedang
+EMP-402815A2FF,2,6,4,3,31-40,Q4 tertinggi,Tidak,Tidak pernah,2 Sedang,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,9,4,0,0.004,Rendah
+EMP-09F17184F7,3,8,3,2,26-30,Q4 tertinggi,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,1,0,0.203,Rendah
+EMP-1F70323D44,2,3,3,1,41-50,Q2,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,5,0,0,0.22,Rendah
+EMP-668BE8AF5D,2,6,4,4,51-60,Q4 tertinggi,Tidak,Kadang,2 Sedang,4 Sangat tinggi,4 Sangat tinggi,2 Cukup,Excellent,9,8,0,0.027,Rendah
+EMP-BAB0BF3E60,2,1,2,2,41-50,Q3,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,3,1,0,0.201,Rendah
+EMP-A03614DC82,2,7,2,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,3,1,0,0.053,Rendah
+EMP-239C7F80B6,2,7,3,1,41-50,Q2,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,5,1,0,0.331,Rendah
+EMP-BED7B607BC,3,8,3,2,31-40,Q2,Tidak,Sering,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,4,0,0,0.394,Sedang
+EMP-29CBBCE44F,3,8,5,2,31-40,Q2,Tidak,Kadang,1 Rendah,4 Sangat tinggi,1 Rendah,3 Baik,Excellent,13,3,0,0.253,Rendah
+EMP-D8F0E57CAB,3,8,2,2,26-30,Q3,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,2,2,0,0.381,Sedang
+EMP-6614D9F3FB,2,3,5,1,41-50,Q2,Tidak,Sering,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,12,5,0,0.501,Sedang
+EMP-D9031EFF35,3,8,1,2,41-50,Q2,Tidak,Sering,3 Tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,1,0,0,0.575,Sedang
+EMP-8EBA425AB5,2,7,1,1,26-30,Q1 terendah,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,1,0,0,0.209,Rendah
+EMP-B98160BDEC,2,7,5,2,51-60,Q2,Tidak,Kadang,3 Tinggi,2 Sedang,4 Sangat tinggi,2 Cukup,Outstanding,12,2,0,0.033,Rendah
+EMP-D0E2F23E96,2,1,4,3,41-50,Q4 tertinggi,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,8,0,0,0.007,Rendah
+EMP-4BB0B55479,2,6,5,4,31-40,Q4 tertinggi,Tidak,Sering,1 Rendah,2 Sedang,3 Tinggi,2 Cukup,Excellent,14,6,0,0.209,Rendah
+EMP-975D589081,3,9,2,1,26-30,Q1 terendah,Tidak,Sering,3 Tinggi,1 Rendah,3 Tinggi,4 Sangat baik,Excellent,3,1,1,0.745,Tinggi
+EMP-42CEFA0E97,3,8,3,2,26-30,Q3,Tidak,Sering,2 Sedang,1 Rendah,3 Tinggi,1 Buruk,Excellent,5,0,1,0.973,Tinggi
+EMP-74EB0B6CAB,3,8,5,2,31-40,Q2,Ya,Kadang,2 Sedang,1 Rendah,2 Sedang,4 Sangat baik,Outstanding,15,10,1,0.882,Tinggi
+EMP-B9A3AC50F6,3,9,1,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,1,0,0,0.475,Sedang
+EMP-EE1A7954C8,2,3,1,1,18-25,Q2,Ya,Sering,1 Rendah,2 Sedang,3 Tinggi,2 Cukup,Excellent,0,0,1,0.986,Tinggi
+EMP-2500FBE6EC,3,9,1,1,18-25,Q1 terendah,Tidak,Tidak pernah,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,1,0,0,0.285,Rendah
+EMP-623FA785E6,2,5,2,3,41-50,Q4 tertinggi,Ya,Sering,3 Tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,2,2,0,0.845,Tinggi
+EMP-2F48F1AD1A,3,8,4,2,26-30,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,10,0,0,0.117,Rendah
+EMP-598214B6F1,1,2,3,1,26-30,Q1 terendah,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Outstanding,5,1,0,0.101,Rendah
+EMP-CFBB713C09,2,1,2,2,51-60,Q2,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,3,1,0,0.21,Rendah
+EMP-718B5E64D5,2,3,3,1,31-40,Q2,Tidak,Kadang,2 Sedang,1 Rendah,2 Sedang,3 Baik,Excellent,5,0,0,0.7,Tinggi
+EMP-60FE6AEC2B,3,8,3,2,41-50,Q2,Ya,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,5,1,0,0.442,Sedang
+EMP-4022C9805D,2,3,1,1,26-30,Q1 terendah,Tidak,Sering,1 Rendah,3 Tinggi,2 Sedang,2 Cukup,Excellent,0,0,1,0.916,Tinggi
+EMP-A8A929F7E7,2,7,1,1,26-30,Q1 terendah,Tidak,Kadang,3 Tinggi,1 Rendah,2 Sedang,1 Buruk,Excellent,1,0,0,0.397,Sedang
+EMP-BABF764B66,3,8,3,2,26-30,Q2,Tidak,Sering,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,4,1,0,0.556,Sedang
+EMP-15A0781EC7,2,3,2,2,41-50,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,2 Sedang,3 Baik,Outstanding,3,1,0,0.374,Sedang
+EMP-EB38FE557E,2,3,2,1,26-30,Q2,Tidak,Sering,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,3,0,0,0.188,Rendah
+EMP-5403627674,2,5,4,2,26-30,Q3,Tidak,Kadang,2 Sedang,3 Tinggi,1 Rendah,2 Cukup,Excellent,8,1,0,0.509,Sedang
+EMP-13DDF37534,2,1,1,2,31-40,Q3,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,0,0,0,0.279,Rendah
+EMP-694C2848D4,2,4,3,3,31-40,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Outstanding,5,0,0,0.063,Rendah
+EMP-89D3C29EC3,2,4,5,4,51-60,Q4 tertinggi,Tidak,Sering,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Outstanding,14,1,0,0.006,Rendah
+EMP-9B1BD9DECC,2,7,4,1,26-30,Q1 terendah,Tidak,Kadang,1 Rendah,1 Rendah,2 Sedang,1 Buruk,Excellent,9,0,1,0.801,Tinggi
+EMP-E5B10186BA,2,6,5,4,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,20,14,0,0.19,Rendah
+EMP-E7F16C15A8,2,5,2,3,31-40,Q3,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,2,2,0,0.234,Rendah
+EMP-FEAD3D3941,3,4,5,4,41-50,Q4 tertinggi,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,13,5,0,0.078,Rendah
+EMP-B488932051,2,1,5,3,31-40,Q4 tertinggi,Tidak,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,1 Buruk,Excellent,11,3,0,0.174,Rendah
+EMP-7B27FE7494,2,3,3,2,18-25,Q1 terendah,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,4,1,0,0.708,Tinggi
+EMP-82F7B4FDD6,2,3,3,1,31-40,Q1 terendah,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,1 Buruk,Excellent,5,1,1,0.615,Sedang
+EMP-26A6D9082D,3,8,4,3,31-40,Q3,Ya,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,10,8,0,0.704,Tinggi
+EMP-81E8E1D9B0,2,7,4,1,31-40,Q2,Tidak,Sering,3 Tinggi,4 Sangat tinggi,3 Tinggi,1 Buruk,Excellent,7,7,1,0.571,Sedang
+EMP-129848C874,2,6,5,4,41-50,Q4 tertinggi,Ya,Sering,4 Sangat tinggi,3 Tinggi,1 Rendah,3 Baik,Excellent,32,13,0,0.958,Tinggi
+EMP-2B0C637D3C,3,9,5,1,31-40,Q1 terendah,Ya,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Outstanding,11,5,0,0.809,Tinggi
+EMP-5C510299C7,2,3,1,1,41-50,Q2,Tidak,Kadang,2 Sedang,3 Tinggi,2 Sedang,3 Baik,Excellent,1,0,0,0.499,Sedang
+EMP-D486484F0A,2,7,4,2,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,10,3,0,0.139,Rendah
+EMP-3330B6C523,2,1,4,2,26-30,Q4 tertinggi,Tidak,Kadang,1 Rendah,3 Tinggi,1 Rendah,3 Baik,Excellent,7,0,0,0.08,Rendah
+EMP-EF0B3F1E01,2,5,3,2,31-40,Q2,Tidak,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,5,0,0,0.324,Rendah
+EMP-3CBF938C5D,2,7,3,1,41-50,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,5,0,0,0.133,Rendah
+EMP-38921E7634,2,1,5,3,41-50,Q4 tertinggi,Ya,Sering,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,1 Buruk,Excellent,20,13,0,0.562,Sedang
+EMP-D59BA73D73,3,8,4,2,31-40,Q3,Tidak,Kadang,1 Rendah,1 Rendah,3 Tinggi,4 Sangat baik,Excellent,8,7,0,0.606,Sedang
+EMP-EFF80350F6,2,3,5,2,31-40,Q3,Ya,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,15,5,0,0.632,Sedang
+EMP-DFF394E368,1,4,5,4,31-40,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Outstanding,21,7,0,0.427,Sedang
+EMP-9649930070,2,3,1,1,18-25,Q1 terendah,Tidak,Kadang,1 Rendah,3 Tinggi,2 Sedang,3 Baik,Excellent,1,0,0,0.739,Tinggi
+EMP-CF46C5904D,2,1,2,2,31-40,Q2,Ya,Tidak pernah,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.1,Rendah
+EMP-251CAF7611,2,1,4,3,41-50,Q3,Tidak,Kadang,2 Sedang,1 Rendah,3 Tinggi,3 Baik,Excellent,10,7,0,0.182,Rendah
+EMP-B8BF44002E,3,9,3,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,2 Sedang,2 Sedang,3 Baik,Outstanding,5,4,0,0.479,Sedang
+EMP-A14A7C2A3A,2,7,4,2,31-40,Q3,Tidak,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,7,2,0,0.189,Rendah
+EMP-79EE20ADF4,3,9,2,1,31-40,Q1 terendah,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Outstanding,3,1,0,0.773,Tinggi
+EMP-E0CB24976F,3,8,4,2,41-50,Q3,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,8,7,0,0.114,Rendah
+EMP-34C5181CB0,2,7,1,1,26-30,Q1 terendah,Tidak,Kadang,3 Tinggi,3 Tinggi,4 Sangat tinggi,2 Cukup,Excellent,1,0,0,0.435,Sedang
+EMP-B036F74AF4,3,8,2,2,31-40,Q3,Tidak,Kadang,1 Rendah,1 Rendah,3 Tinggi,1 Buruk,Excellent,2,2,0,0.374,Sedang
+EMP-F3AA9C0A7C,3,8,4,2,26-30,Q4 tertinggi,Tidak,Kadang,1 Rendah,2 Sedang,2 Sedang,3 Baik,Excellent,10,6,1,0.295,Rendah
+EMP-56A33A192C,1,2,4,2,31-40,Q3,Tidak,Sering,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,6,1,0,0.575,Sedang
+EMP-342C3F759E,2,3,2,1,31-40,Q1 terendah,Tidak,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,3,1,0,0.599,Sedang
+EMP-78C143CF0C,3,8,3,3,26-30,Q4 tertinggi,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,4,1,0,0.627,Sedang
+EMP-F3A8E1C031,2,3,1,1,31-40,Q1 terendah,Ya,Kadang,1 Rendah,1 Rendah,3 Tinggi,3 Baik,Excellent,1,0,1,0.7,Tinggi
+EMP-22BAC67B93,2,5,5,3,51-60,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,33,1,1,0.024,Rendah
+EMP-BADA7FBF8B,2,5,3,2,31-40,Q2,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,1,1,0.103,Rendah
+EMP-94709DCEC0,2,7,4,2,31-40,Q2,Tidak,Tidak pernah,1 Rendah,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,6,1,0,0.218,Rendah
+EMP-04A876B500,2,7,4,1,41-50,Q1 terendah,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,2 Cukup,Excellent,8,7,0,0.639,Sedang
+EMP-1315A9A69B,2,7,1,1,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,1 Buruk,Excellent,1,0,0,0.509,Sedang
+EMP-37A03FBC3A,3,4,5,5,51-60,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Outstanding,36,2,0,0.158,Rendah
+EMP-A7E9E5A151,2,7,2,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,2,2,0,0.243,Rendah
+EMP-B08683D108,2,7,1,1,26-30,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Outstanding,1,0,0,0.16,Rendah
+EMP-1F89A9F38B,3,8,4,2,31-40,Q4 tertinggi,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,9,7,0,0.159,Rendah
+EMP-16C48D0490,3,8,2,2,31-40,Q2,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,4 Sangat baik,Excellent,3,1,0,0.447,Sedang
+EMP-AEAA4CDB9D,3,8,1,2,31-40,Q3,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,1,0,0,0.367,Sedang
+EMP-C4E67D4B4C,2,3,4,1,26-30,Q2,Ya,Kadang,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Excellent,10,1,0,0.626,Sedang
+EMP-D10FC55044,2,1,3,2,31-40,Q3,Ya,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,5,0,0,0.616,Sedang
+EMP-72BBABE6DA,3,8,4,3,31-40,Q3,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,7,7,0,0.153,Rendah
+EMP-5D007F9F2F,2,1,4,2,26-30,Q4 tertinggi,Tidak,Sering,4 Sangat tinggi,1 Rendah,3 Tinggi,4 Sangat baik,Excellent,6,1,0,0.055,Rendah
+EMP-6234162B17,3,4,1,5,41-50,Q4 tertinggi,Ya,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,1,0,0,0.195,Rendah
+EMP-ADB2D44515,2,7,2,1,18-25,Q1 terendah,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,2,2,0,0.188,Rendah
+EMP-DDCACF547C,2,3,2,2,31-40,Q3,Ya,Sering,1 Rendah,1 Rendah,4 Sangat tinggi,3 Baik,Excellent,3,0,0,0.82,Tinggi
+EMP-E3B6176788,2,4,1,5,41-50,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Outstanding,1,0,0,0.058,Rendah
+EMP-872ED06502,2,3,4,2,31-40,Q2,Tidak,Kadang,3 Tinggi,2 Sedang,4 Sangat tinggi,2 Cukup,Excellent,10,6,0,0.213,Rendah
+EMP-9730AD1E72,2,1,4,2,31-40,Q3,Tidak,Sering,3 Tinggi,4 Sangat tinggi,2 Sedang,2 Cukup,Excellent,8,7,0,0.66,Sedang
+EMP-AC5946A4AB,3,8,3,2,31-40,Q2,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,1,0,0.239,Rendah
+EMP-DC78A10248,2,3,4,1,41-50,Q2,Tidak,Kadang,2 Sedang,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,6,0,0,0.557,Sedang
+EMP-A1E5A7124D,2,3,1,1,31-40,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,2 Cukup,Excellent,1,0,0,0.175,Rendah
+EMP-814CDF43D8,3,4,5,4,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,4 Sangat tinggi,4 Sangat tinggi,1 Buruk,Excellent,26,0,0,0.094,Rendah
+EMP-4D1E05B670,2,3,1,1,26-30,Q1 terendah,Ya,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,1,0,1,0.828,Tinggi
+EMP-9F15C7CE9B,2,7,3,1,18-25,Q1 terendah,Ya,Tidak pernah,3 Tinggi,2 Sedang,2 Sedang,2 Cukup,Excellent,4,1,0,0.792,Tinggi
+EMP-D2F7FDFAD3,2,1,5,4,41-50,Q4 tertinggi,Ya,Sering,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,30,12,0,0.751,Tinggi
+EMP-DB43D5C9FE,2,7,2,1,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,3,0,0,0.039,Rendah
+EMP-5354369B70,2,6,5,5,41-50,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,22,1,0,0.032,Rendah
+EMP-CDAB86D235,2,7,4,1,26-30,Q1 terendah,Tidak,Kadang,2 Sedang,2 Sedang,2 Sedang,2 Cukup,Excellent,6,1,0,0.435,Sedang
+EMP-5709456614,2,3,4,2,41-50,Q3,Ya,Kadang,1 Rendah,3 Tinggi,1 Rendah,3 Baik,Excellent,10,1,0,0.841,Tinggi
+EMP-B43C349BD3,3,8,4,2,41-50,Q2,Tidak,Tidak pernah,1 Rendah,1 Rendah,2 Sedang,3 Baik,Excellent,10,4,0,0.671,Sedang
+EMP-886C757231,3,8,3,2,31-40,Q3,Tidak,Sering,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,0,0,0.63,Sedang
+EMP-E5E440B76B,2,5,2,2,31-40,Q2,Ya,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,3,1,0,0.712,Tinggi
+EMP-55F374F5FF,2,5,4,2,31-40,Q2,Tidak,Sering,4 Sangat tinggi,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,9,7,0,0.106,Rendah
+EMP-A5326E61F9,2,3,4,1,41-50,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,2 Cukup,Excellent,9,1,0,0.269,Rendah
+EMP-762A1A3088,2,5,4,2,31-40,Q3,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Excellent,7,7,0,0.155,Rendah
+EMP-92CD935870,2,3,4,1,26-30,Q2,Tidak,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,7,0,0,0.192,Rendah
+EMP-6E05C48B64,2,7,5,2,31-40,Q3,Tidak,Kadang,1 Rendah,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,16,1,0,0.054,Rendah
+EMP-19273B9235,2,5,3,2,26-30,Q2,Tidak,Kadang,1 Rendah,2 Sedang,1 Rendah,2 Cukup,Outstanding,5,0,0,0.432,Sedang
+EMP-2D6650D034,2,7,2,1,18-25,Q2,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.255,Rendah
+EMP-5D7FDC7CF8,3,9,1,1,18-25,Q1 terendah,Ya,Sering,4 Sangat tinggi,2 Sedang,3 Tinggi,4 Sangat baik,Excellent,0,0,1,0.941,Tinggi
+EMP-7B4E797D46,1,4,3,5,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,1,0,0.021,Rendah
+EMP-F1A591ABEF,2,3,4,2,31-40,Q2,Tidak,Kadang,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,10,0,0,0.046,Rendah
+EMP-130427BD4B,2,5,5,3,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,18,14,0,0.198,Rendah
+EMP-549A9A04C3,2,1,5,2,31-40,Q2,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,14,2,0,0.004,Rendah
+EMP-C15CDA4608,2,5,3,2,31-40,Q3,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,4,0,0,0.23,Rendah
+EMP-670F51B88C,2,5,4,2,31-40,Q3,Tidak,Sering,3 Tinggi,1 Rendah,3 Tinggi,1 Buruk,Excellent,9,3,0,0.525,Sedang
+EMP-841CE7C6D5,2,5,4,2,41-50,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,10,3,0,0.027,Rendah
+EMP-CE2937682E,2,5,3,3,31-40,Q3,Ya,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,4 Sangat baik,Excellent,5,0,0,0.052,Rendah
+EMP-28BF79BF90,3,8,5,3,31-40,Q4 tertinggi,Tidak,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,13,6,1,0.53,Sedang
+EMP-81EE376ECD,2,7,4,1,31-40,Q2,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,1 Buruk,Excellent,8,7,0,0.611,Sedang
+EMP-2C9D9186BE,2,5,3,3,31-40,Q3,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,4,3,0,0.563,Sedang
+EMP-842AB2FFE7,1,2,4,2,41-50,Q3,Ya,Sering,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,10,0,0,0.76,Tinggi
+EMP-E260223361,2,4,2,4,41-50,Q4 tertinggi,Tidak,Sering,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Outstanding,2,2,0,0.045,Rendah
+EMP-023441F261,3,8,2,2,31-40,Q3,Ya,Kadang,4 Sangat tinggi,1 Rendah,1 Rendah,2 Cukup,Excellent,2,2,1,0.83,Tinggi
+EMP-58EB07EB6F,2,7,4,1,18-25,Q2,Ya,Sering,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,6,1,0,0.884,Tinggi
+EMP-E038939AC5,2,7,2,1,26-30,Q2,Tidak,Kadang,3 Tinggi,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,3,0,0,0.37,Sedang
+EMP-D9FCD5041E,2,7,3,1,26-30,Q1 terendah,Tidak,Sering,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,4,1,0,0.493,Sedang
+EMP-7B3C5FF3FC,2,3,3,1,31-40,Q1 terendah,Ya,Kadang,1 Rendah,1 Rendah,3 Tinggi,1 Buruk,Excellent,4,0,1,0.972,Tinggi
+EMP-8E3BE2D924,3,8,3,2,26-30,Q3,Tidak,Kadang,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,5,1,0,0.747,Tinggi
+EMP-8E103A389A,2,1,2,3,31-40,Q3,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Excellent,3,0,0,0.082,Rendah
+EMP-729841FF6B,2,5,4,2,18-25,Q3,Tidak,Sering,3 Tinggi,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,7,0,0,0.011,Rendah
+EMP-8C2474EE7A,2,5,3,2,31-40,Q3,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,5,1,0,0.203,Rendah
+EMP-71F29FC5F6,2,6,3,4,41-50,Q4 tertinggi,Tidak,Kadang,2 Sedang,1 Rendah,3 Tinggi,3 Baik,Excellent,4,1,0,0.061,Rendah
+EMP-043998EC20,2,6,5,3,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,14,1,0,0.007,Rendah
+EMP-715B7558FD,3,9,2,1,18-25,Q1 terendah,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.596,Sedang
+EMP-39B5819728,2,7,5,2,31-40,Q3,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,11,7,0,0.036,Rendah
+EMP-584FDE0B23,2,3,3,1,31-40,Q1 terendah,Tidak,Kadang,2 Sedang,1 Rendah,3 Tinggi,3 Baik,Excellent,4,1,0,0.478,Sedang
+EMP-ACA1CD9A9F,2,1,5,4,41-50,Q4 tertinggi,Ya,Kadang,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,15,2,0,0.035,Rendah
+EMP-B1DE0E18A3,2,5,2,2,31-40,Q2,Tidak,Tidak pernah,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,3,1,0,0.031,Rendah
+EMP-D11AAAEFF0,2,1,3,2,31-40,Q3,Tidak,Kadang,1 Rendah,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Outstanding,5,0,0,0.053,Rendah
+EMP-CB0AE0960C,2,4,4,4,51-60,Q4 tertinggi,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Outstanding,10,4,0,0.004,Rendah
+EMP-4A902A8F16,2,6,5,4,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Outstanding,14,6,0,0.03,Rendah
+EMP-BF40CFF88E,3,8,5,2,31-40,Q2,Ya,Sering,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Outstanding,11,6,1,0.697,Tinggi
+EMP-BF6624CC3D,2,7,5,2,31-40,Q2,Tidak,Sering,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,13,2,0,0.012,Rendah
+EMP-4450DC8757,3,8,4,2,26-30,Q2,Ya,Kadang,2 Sedang,1 Rendah,2 Sedang,2 Cukup,Excellent,10,0,0,0.761,Tinggi
+EMP-96229BA3E5,3,8,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,6,0,0,0.037,Rendah
+EMP-B1132DE7DB,2,7,4,2,31-40,Q3,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,9,1,0,0.03,Rendah
+EMP-1525FA6D81,3,8,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,10,0,0,0.303,Rendah
+EMP-9EA73C277F,2,3,2,1,41-50,Q1 terendah,Ya,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,2,2,0,0.634,Sedang
+EMP-0B0F7177A5,2,3,3,1,31-40,Q1 terendah,Tidak,Sering,2 Sedang,4 Sangat tinggi,2 Sedang,3 Baik,Outstanding,4,3,0,0.628,Sedang
+EMP-D492102D4A,3,4,2,4,41-50,Q4 tertinggi,Tidak,Kadang,2 Sedang,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,3,1,0,0.024,Rendah
+EMP-B54EFA0DFA,2,4,4,4,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,8,0,0,0.064,Rendah
+EMP-283098F84B,3,8,2,3,41-50,Q3,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,2,0,0,0.529,Sedang
+EMP-11C1A68BBB,3,9,2,1,18-25,Q1 terendah,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,2,0,0,0.754,Tinggi
+EMP-31842167D3,3,8,4,2,31-40,Q3,Ya,Tidak pernah,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Outstanding,6,1,0,0.203,Rendah
+EMP-D34CEA54E5,2,1,2,2,31-40,Q3,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,3,0,0,0.438,Sedang
+EMP-0CEEDBFCFB,1,2,2,1,41-50,Q2,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.295,Rendah
+EMP-9F59FB122A,2,3,3,1,18-25,Q2,Ya,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,5,1,1,0.862,Tinggi
+EMP-403CA8EF15,2,3,1,1,31-40,Q2,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,0,0,0,0.165,Rendah
+EMP-8A9446D5ED,2,1,3,3,51-60,Q3,Tidak,Kadang,4 Sangat tinggi,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,4,1,0,0.113,Rendah
+EMP-6C57A4BA2B,3,9,4,1,41-50,Q1 terendah,Ya,Sering,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,9,7,1,0.597,Sedang
+EMP-F6DEE129B8,2,3,1,1,31-40,Q1 terendah,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,1,0,1,0.5,Sedang
+EMP-46DA7618F5,2,3,4,1,26-30,Q1 terendah,Tidak,Tidak pernah,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,7,5,0,0.038,Rendah
+EMP-EF4A15A812,2,7,3,1,51-60,Q2,Tidak,Kadang,2 Sedang,1 Rendah,2 Sedang,3 Baik,Excellent,4,1,0,0.774,Tinggi
+EMP-E435F451A7,2,3,5,2,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,2 Sedang,2 Sedang,4 Sangat baik,Excellent,15,4,0,0.054,Rendah
+EMP-04D647C043,2,1,1,3,51-60,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,1 Rendah,4 Sangat baik,Outstanding,1,0,0,0.011,Rendah
+EMP-0D7AA7BDD3,2,3,5,1,31-40,Q1 terendah,Tidak,Kadang,2 Sedang,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,14,2,0,0.037,Rendah
+EMP-DF73B05BE1,3,8,4,2,31-40,Q4 tertinggi,Tidak,Sering,4 Sangat tinggi,3 Tinggi,1 Rendah,2 Cukup,Excellent,6,1,0,0.322,Rendah
+EMP-8372465ECE,2,7,4,1,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,2 Sedang,2 Sedang,3 Baik,Excellent,10,8,0,0.219,Rendah
+EMP-BE25F96615,3,9,2,1,18-25,Q1 terendah,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Outstanding,3,0,1,0.586,Sedang
+EMP-8373B5DDB9,2,1,4,3,41-50,Q3,Ya,Kadang,4 Sangat tinggi,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,8,6,0,0.06,Rendah
+EMP-44E4073E82,2,7,3,1,31-40,Q3,Ya,Sering,4 Sangat tinggi,1 Rendah,2 Sedang,4 Sangat baik,Excellent,5,1,0,0.625,Sedang
+EMP-CD7EC23099,3,8,4,2,41-50,Q3,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,10,8,0,0.237,Rendah
+EMP-998502521E,2,7,3,1,18-25,Q2,Tidak,Kadang,3 Tinggi,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,5,0,0,0.07,Rendah
+EMP-13AD1C24F6,3,8,4,3,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,10,8,0,0.306,Rendah
+EMP-8B0B802E79,2,3,3,1,26-30,Q2,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,1,0,0.449,Sedang
+EMP-129472B624,3,9,5,2,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,13,6,0,0.432,Sedang
+EMP-6201917B79,2,1,5,3,41-50,Q4 tertinggi,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,2 Sedang,2 Cukup,Outstanding,23,14,0,0.051,Rendah
+EMP-5C57313BDC,1,2,1,1,18-25,Q1 terendah,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,1 Rendah,3 Baik,Excellent,1,0,1,0.691,Sedang
+EMP-2240DE579D,3,8,5,4,41-50,Q4 tertinggi,Tidak,Sering,3 Tinggi,3 Tinggi,1 Rendah,1 Buruk,Excellent,23,14,1,0.945,Tinggi
+EMP-88CADE489F,2,3,2,1,26-30,Q1 terendah,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,1 Rendah,4 Sangat baik,Excellent,3,0,0,0.356,Sedang
+EMP-6107A17C5C,2,6,5,4,41-50,Q4 tertinggi,Tidak,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,21,8,0,0.64,Sedang
+EMP-699960F106,2,7,3,1,31-40,Q2,Tidak,Sering,3 Tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,5,1,0,0.749,Tinggi
+EMP-6C57057A53,2,3,3,1,31-40,Q2,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,4 Sangat baik,Excellent,5,0,0,0.165,Rendah
+EMP-4874CCF861,1,2,2,2,41-50,Q3,Tidak,Tidak pernah,2 Sedang,3 Tinggi,1 Rendah,3 Baik,Excellent,3,1,0,0.29,Rendah
+EMP-A1398AB7E3,2,5,1,2,31-40,Q3,Ya,Kadang,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Excellent,1,0,0,0.503,Sedang
+EMP-D97FE04B88,2,3,4,1,18-25,Q2,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,4 Sangat baik,Excellent,6,1,0,0.577,Sedang
+EMP-DDED87B637,2,1,4,2,41-50,Q3,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,10,0,0,0.094,Rendah
+EMP-B31FBBA3E9,2,5,4,2,31-40,Q3,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,7,0,0,0.046,Rendah
+EMP-BFD0FA672B,2,7,4,1,26-30,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,10,0,0,0.32,Rendah
+EMP-02EDBC2FF2,3,8,1,2,41-50,Q3,Tidak,Tidak pernah,2 Sedang,3 Tinggi,3 Tinggi,1 Buruk,Excellent,1,0,0,0.378,Sedang
+EMP-4B8813EF4C,3,8,4,3,41-50,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,10,0,0,0.173,Rendah
+EMP-DE06CAB67E,3,8,2,2,31-40,Q3,Ya,Kadang,1 Rendah,2 Sedang,2 Sedang,3 Baik,Excellent,2,2,1,0.813,Tinggi
+EMP-6C8584747F,3,8,1,2,31-40,Q3,Tidak,Kadang,2 Sedang,1 Rendah,1 Rendah,3 Baik,Excellent,0,0,1,0.863,Tinggi
+EMP-97B6833875,2,3,2,1,18-25,Q2,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,1 Buruk,Excellent,3,1,0,0.62,Sedang
+EMP-62976B673B,2,5,3,2,31-40,Q3,Tidak,Sering,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Outstanding,5,1,0,0.427,Sedang
+EMP-302DC04721,2,3,4,2,31-40,Q3,Ya,Tidak pernah,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,9,5,0,0.084,Rendah
+EMP-720EA2B241,3,8,3,3,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,1 Rendah,1 Buruk,Excellent,4,0,0,0.377,Sedang
+EMP-42869CD3BB,3,4,5,5,31-40,Q4 tertinggi,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,2 Cukup,Excellent,21,12,0,0.617,Sedang
+EMP-CF24AA653B,1,2,3,3,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,1 Rendah,4 Sangat baik,Outstanding,5,0,0,0.196,Rendah
+EMP-A67B07656B,2,7,4,1,26-30,Q3,Tidak,Sering,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,9,0,0,0.247,Rendah
+EMP-162042C079,1,2,2,1,18-25,Q1 terendah,Tidak,Sering,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,2,2,0,0.475,Sedang
+EMP-90683D6AB6,1,2,3,1,26-30,Q1 terendah,Tidak,Sering,4 Sangat tinggi,3 Tinggi,2 Sedang,2 Cukup,Excellent,4,1,1,0.759,Tinggi
+EMP-9D42BD6756,3,8,3,2,31-40,Q3,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,5,0,0,0.343,Rendah
+EMP-9CC9D9B788,2,7,4,1,26-30,Q2,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,6,1,0,0.174,Rendah
+EMP-B7C1CBED2D,3,9,2,1,26-30,Q1 terendah,Tidak,Kadang,2 Sedang,2 Sedang,1 Rendah,3 Baik,Excellent,2,2,1,0.847,Tinggi
+EMP-2A7C59BE1B,2,1,2,2,26-30,Q3,Ya,Sering,3 Tinggi,4 Sangat tinggi,4 Sangat tinggi,4 Sangat baik,Excellent,3,0,0,0.48,Sedang
+EMP-FD399E208D,3,8,4,3,26-30,Q3,Tidak,Kadang,1 Rendah,3 Tinggi,2 Sedang,3 Baik,Excellent,7,1,0,0.342,Rendah
+EMP-42ECDC8699,2,7,3,1,31-40,Q2,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,5,1,0,0.145,Rendah
+EMP-C1D33F3BD1,3,8,5,2,31-40,Q3,Tidak,Tidak pernah,2 Sedang,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,11,1,0,0.214,Rendah
+EMP-9B64FA1441,3,8,3,2,41-50,Q2,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,5,0,0,0.136,Rendah
+EMP-DCA3C598B5,3,8,1,3,31-40,Q4 tertinggi,Ya,Kadang,1 Rendah,1 Rendah,3 Tinggi,2 Cukup,Outstanding,0,0,1,0.951,Tinggi
+EMP-83B18FBE11,2,3,4,1,31-40,Q1 terendah,Tidak,Sering,2 Sedang,3 Tinggi,2 Sedang,2 Cukup,Excellent,6,0,0,0.521,Sedang
+EMP-E7158A40F2,3,8,1,3,31-40,Q3,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,1,0,1,0.405,Sedang
+EMP-3F292838D1,2,7,1,1,26-30,Q1 terendah,Tidak,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,1,0,0,0.398,Sedang
+EMP-71E4FF1095,2,1,4,2,26-30,Q3,Tidak,Kadang,3 Tinggi,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,7,1,0,0.065,Rendah
+EMP-6A066C0A7A,2,7,4,1,31-40,Q1 terendah,Tidak,Tidak pernah,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,7,0,0,0.112,Rendah
+EMP-C6CB15E6FC,2,1,1,2,31-40,Q3,Ya,Kadang,4 Sangat tinggi,2 Sedang,1 Rendah,3 Baik,Excellent,1,1,0,0.647,Sedang
+EMP-C5ABAB615E,2,7,1,1,41-50,Q1 terendah,Ya,Sering,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,1,0,1,0.949,Tinggi
+EMP-E413349D8D,2,3,3,1,41-50,Q1 terendah,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,2 Cukup,Outstanding,5,0,0,0.347,Rendah
+EMP-2B9A1AADE7,2,6,1,5,51-60,Q4 tertinggi,Tidak,Kadang,1 Rendah,3 Tinggi,2 Sedang,3 Baik,Excellent,1,0,0,0.041,Rendah
+EMP-D6EA378939,2,7,4,2,31-40,Q2,Tidak,Tidak pernah,2 Sedang,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,9,1,0,0.051,Rendah
+EMP-DFE4CFB80D,2,3,3,1,41-50,Q1 terendah,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Outstanding,5,0,0,0.174,Rendah
+EMP-515A1B3084,3,8,5,2,31-40,Q2,Ya,Tidak pernah,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,15,0,0,0.039,Rendah
+EMP-A632B178B8,2,5,2,4,51-60,Q4 tertinggi,Ya,Tidak pernah,3 Tinggi,1 Rendah,2 Sedang,2 Cukup,Outstanding,3,0,0,0.095,Rendah
+EMP-E947CC9449,1,2,4,1,41-50,Q2,Tidak,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,9,1,0,0.116,Rendah
+EMP-E14D1B28F8,3,8,2,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,1 Rendah,3 Baik,Excellent,2,2,0,0.431,Sedang
+EMP-9514DFA65C,3,9,1,1,18-25,Q1 terendah,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,1,1,1,0.881,Tinggi
+EMP-832F989241,2,3,3,1,31-40,Q2,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,5,0,0,0.155,Rendah
+EMP-648949D374,2,3,1,1,18-25,Q1 terendah,Ya,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,1,0,1,0.73,Tinggi
+EMP-86658856BD,3,8,5,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,12,5,0,0.689,Sedang
+EMP-718D67112F,2,4,2,3,51-60,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,2,2,0,0.232,Rendah
+EMP-25835CD17A,3,8,3,2,31-40,Q2,Tidak,Kadang,2 Sedang,2 Sedang,2 Sedang,3 Baik,Excellent,5,0,0,0.639,Sedang
+EMP-C4B6D9E70E,2,6,2,5,41-50,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.052,Rendah
+EMP-5F5B4C81A8,2,1,5,3,31-40,Q3,Ya,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,12,5,0,0.529,Sedang
+EMP-8A405E7B6F,2,7,3,1,41-50,Q1 terendah,Ya,Sering,2 Sedang,3 Tinggi,3 Tinggi,2 Cukup,Excellent,5,2,1,0.443,Sedang
+EMP-521D1E2E3E,1,2,4,2,31-40,Q2,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,2 Cukup,Excellent,10,4,0,0.273,Rendah
+EMP-E647454CBA,3,8,4,2,31-40,Q3,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,10,7,1,0.763,Tinggi
+EMP-7EE18AF123,2,7,4,1,31-40,Q2,Tidak,Kadang,1 Rendah,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,10,7,0,0.29,Rendah
+EMP-A6E51BEEA7,2,7,3,1,26-30,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,5,0,0,0.038,Rendah
+EMP-E5A92D8BE0,2,6,3,3,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Outstanding,4,2,0,0.213,Rendah
+EMP-37EF0003FE,3,8,2,2,41-50,Q3,Tidak,Tidak pernah,2 Sedang,2 Sedang,2 Sedang,3 Baik,Excellent,2,2,0,0.734,Tinggi
+EMP-F4C41B73BA,2,3,3,1,31-40,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,2 Cukup,Excellent,4,0,0,0.144,Rendah
+EMP-F639545A12,2,1,1,2,41-50,Q3,Tidak,Kadang,1 Rendah,2 Sedang,4 Sangat tinggi,2 Cukup,Excellent,0,0,0,0.164,Rendah
+EMP-2020E278D8,2,5,4,2,31-40,Q3,Tidak,Tidak pernah,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,7,1,0,0.004,Rendah
+EMP-B5D6CCCA9A,1,2,5,1,31-40,Q1 terendah,Tidak,Tidak pernah,2 Sedang,1 Rendah,3 Tinggi,3 Baik,Excellent,11,3,0,0.054,Rendah
+EMP-A13DF6601F,2,3,4,2,31-40,Q3,Tidak,Sering,1 Rendah,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,7,0,1,0.285,Rendah
+EMP-791EB401B2,2,5,4,2,31-40,Q2,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,1 Buruk,Excellent,10,0,1,0.13,Rendah
+EMP-58722E4F40,3,8,2,2,31-40,Q2,Tidak,Sering,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.092,Rendah
+EMP-05C89EA45F,2,7,2,1,41-50,Q1 terendah,Tidak,Tidak pernah,3 Tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,3,1,0,0.423,Sedang
+EMP-92A54F76EC,2,1,2,2,41-50,Q3,Tidak,Kadang,2 Sedang,2 Sedang,4 Sangat tinggi,1 Buruk,Excellent,3,1,0,0.385,Sedang
+EMP-85DDD368C6,3,8,5,3,41-50,Q4 tertinggi,Ya,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,22,13,0,0.391,Sedang
+EMP-2EE0AF7A26,2,5,4,3,26-30,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,7,0,0,0.48,Sedang
+EMP-8D6128919E,1,2,3,1,26-30,Q1 terendah,Ya,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,1,1,0.55,Sedang
+EMP-83FEA79F84,2,1,4,2,41-50,Q4 tertinggi,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Outstanding,9,3,1,0.02,Rendah
+EMP-EC9EB261DB,2,1,3,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,0,0,0.016,Rendah
+EMP-42B1B30D85,3,8,4,2,31-40,Q3,Tidak,Kadang,3 Tinggi,2 Sedang,4 Sangat tinggi,3 Baik,Outstanding,10,4,0,0.097,Rendah
+EMP-035BBAE081,3,4,5,4,51-60,Q4 tertinggi,Tidak,Tidak pernah,2 Sedang,2 Sedang,3 Tinggi,2 Cukup,Outstanding,16,14,0,0.066,Rendah
+EMP-63D729BFB0,2,3,3,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,2 Sedang,1 Rendah,4 Sangat baik,Excellent,5,0,0,0.527,Sedang
+EMP-20AC00027B,2,5,5,3,41-50,Q4 tertinggi,Ya,Kadang,2 Sedang,3 Tinggi,2 Sedang,3 Baik,Excellent,22,14,0,0.681,Sedang
+EMP-FA6BB0AB4B,2,1,4,2,31-40,Q2,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Excellent,7,7,0,0.2,Rendah
+EMP-C777785C8A,2,7,4,2,51-60,Q3,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,7,1,0,0.026,Rendah
+EMP-7607A7DEFD,3,8,2,3,31-40,Q4 tertinggi,Tidak,Sering,1 Rendah,1 Rendah,3 Tinggi,3 Baik,Excellent,3,2,0,0.569,Sedang
+EMP-961019BDB7,2,7,2,1,26-30,Q2,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Outstanding,3,1,0,0.102,Rendah
+EMP-4D3967D26F,3,9,3,2,31-40,Q3,Ya,Kadang,4 Sangat tinggi,2 Sedang,1 Rendah,2 Cukup,Outstanding,4,0,0,0.835,Tinggi
+EMP-BB667E950F,3,8,3,2,26-30,Q2,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,1,0,0.5,Sedang
+EMP-2C01D8FC94,2,6,2,4,51-60,Q4 tertinggi,Ya,Sering,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,2,2,0,0.528,Sedang
+EMP-4F3236F8B6,2,7,1,1,18-25,Q1 terendah,Tidak,Tidak pernah,3 Tinggi,2 Sedang,3 Tinggi,1 Buruk,Excellent,0,0,0,0.262,Rendah
+EMP-2D4F1DA1BB,1,2,1,1,31-40,Q2,Tidak,Kadang,1 Rendah,4 Sangat tinggi,4 Sangat tinggi,3 Baik,Excellent,1,0,1,0.224,Rendah
+EMP-C268BBD953,1,2,2,1,26-30,Q1 terendah,Ya,Kadang,1 Rendah,1 Rendah,2 Sedang,3 Baik,Excellent,2,2,1,0.917,Tinggi
+EMP-26FCEE88B5,3,8,4,2,41-50,Q3,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Outstanding,8,5,0,0.026,Rendah
+EMP-6D4DFC7CBD,2,7,1,2,31-40,Q3,Ya,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,1,0,0,0.204,Rendah
+EMP-918074DBB8,3,8,4,2,41-50,Q3,Tidak,Sering,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Outstanding,7,7,0,0.156,Rendah
+EMP-23DA32B8DE,2,3,3,1,26-30,Q1 terendah,Ya,Sering,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,5,0,0,0.705,Tinggi
+EMP-B8C508EACF,2,3,5,1,26-30,Q2,Tidak,Sering,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,11,3,0,0.175,Rendah
+EMP-A85830B79E,3,8,1,2,31-40,Q2,Tidak,Sering,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,0,0,0,0.761,Tinggi
+EMP-DE59437A3B,2,7,4,1,41-50,Q2,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,3 Tinggi,2 Cukup,Outstanding,6,3,0,0.293,Rendah
+EMP-42D97026D9,2,3,2,1,41-50,Q1 terendah,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,2,2,0,0.58,Sedang
+EMP-6BE6FBA185,2,5,4,3,41-50,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,9,4,0,0.01,Rendah
+EMP-D99FED1E7F,1,2,2,1,26-30,Q1 terendah,Tidak,Tidak pernah,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,3,2,0,0.062,Rendah
+EMP-2D9CD14978,2,1,4,2,26-30,Q3,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,1 Rendah,3 Baik,Excellent,7,1,0,0.284,Rendah
+EMP-93B7F4DFAA,2,3,1,1,41-50,Q2,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,0,0,0,0.286,Rendah
+EMP-0E6EEC0270,3,8,2,2,31-40,Q4 tertinggi,Ya,Kadang,2 Sedang,3 Tinggi,2 Sedang,2 Cukup,Excellent,2,2,1,0.952,Tinggi
+EMP-19B5ABC9A6,3,8,5,4,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,1 Rendah,4 Sangat tinggi,3 Baik,Excellent,19,2,0,0.034,Rendah
+EMP-7E03762656,3,9,4,2,26-30,Q2,Tidak,Kadang,3 Tinggi,2 Sedang,2 Sedang,3 Baik,Outstanding,9,5,0,0.363,Sedang
+EMP-4A478A36D8,1,2,1,1,26-30,Q1 terendah,Tidak,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,1,0,0,0.344,Rendah
+EMP-B31A024D6A,2,4,5,5,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,16,6,0,0.084,Rendah
+EMP-C255222672,2,6,5,5,41-50,Q4 tertinggi,Tidak,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,22,12,0,0.094,Rendah
+EMP-2EA5C944DE,2,7,1,1,26-30,Q1 terendah,Ya,Sering,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,2 Cukup,Outstanding,1,1,1,0.889,Tinggi
+EMP-5D5F44DF46,3,8,4,3,41-50,Q3,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Outstanding,8,0,1,0.05,Rendah
+EMP-BD4A72FF16,2,7,4,1,26-30,Q2,Tidak,Sering,1 Rendah,4 Sangat tinggi,2 Sedang,2 Cukup,Excellent,7,7,0,0.554,Sedang
+EMP-A6F0407C2E,2,7,2,2,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.131,Rendah
+EMP-F1A8F991BD,2,7,3,1,51-60,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,2 Sedang,2 Sedang,4 Sangat baik,Outstanding,5,0,0,0.183,Rendah
+EMP-1F8A6CAF75,3,9,1,1,26-30,Q1 terendah,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,1,0,0,0.344,Rendah
+EMP-BB4966ADD9,3,9,1,1,26-30,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,1,0,1,0.779,Tinggi
+EMP-B0FEC52C35,2,7,1,1,18-25,Q1 terendah,Ya,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,1,0,1,0.833,Tinggi
+EMP-6832CCAABE,3,8,4,2,31-40,Q3,Ya,Kadang,3 Tinggi,2 Sedang,2 Sedang,3 Baik,Excellent,10,1,0,0.634,Sedang
+EMP-C7C8425DA0,2,3,4,2,31-40,Q2,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,10,0,0,0.318,Rendah
+EMP-975026D9CD,3,8,3,3,31-40,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,1,0,0.393,Sedang
+EMP-E12A8ADC52,2,3,2,1,26-30,Q1 terendah,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,3,1,0,0.581,Sedang
+EMP-D754AED8A8,2,7,3,2,31-40,Q2,Ya,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,5,0,0,0.349,Sedang
+EMP-F41149C4F1,2,5,2,2,31-40,Q2,Ya,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,3,0,0,0.572,Sedang
+EMP-7949D045B4,2,5,4,2,41-50,Q3,Tidak,Kadang,4 Sangat tinggi,2 Sedang,2 Sedang,2 Cukup,Excellent,9,3,0,0.06,Rendah
+EMP-E1B9198D99,1,2,4,2,31-40,Q2,Tidak,Sering,4 Sangat tinggi,2 Sedang,2 Sedang,2 Cukup,Outstanding,10,0,0,0.652,Sedang
+EMP-55940409A4,2,4,5,4,31-40,Q4 tertinggi,Tidak,Kadang,1 Rendah,1 Rendah,3 Tinggi,3 Baik,Excellent,19,11,0,0.168,Rendah
+EMP-59D4B26DC4,2,7,1,1,26-30,Q2,Ya,Kadang,3 Tinggi,2 Sedang,2 Sedang,2 Cukup,Excellent,1,1,0,0.709,Tinggi
+EMP-D52DDA91B0,3,8,4,2,26-30,Q3,Tidak,Kadang,3 Tinggi,1 Rendah,4 Sangat tinggi,2 Cukup,Excellent,8,0,0,0.093,Rendah
+EMP-85C8954061,2,4,5,4,41-50,Q4 tertinggi,Tidak,Sering,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,22,4,0,0.025,Rendah
+EMP-6F0B880A1D,2,1,2,2,41-50,Q3,Tidak,Kadang,1 Rendah,2 Sedang,4 Sangat tinggi,3 Baik,Excellent,2,2,0,0.077,Rendah
+EMP-BE33CA0314,2,7,3,1,31-40,Q1 terendah,Ya,Tidak pernah,1 Rendah,4 Sangat tinggi,1 Rendah,3 Baik,Outstanding,5,3,1,0.803,Tinggi
+EMP-68DBFC57E7,2,3,3,1,51-60,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,4,1,1,0.432,Sedang
+EMP-386942413A,3,8,3,2,31-40,Q3,Tidak,Kadang,2 Sedang,3 Tinggi,2 Sedang,1 Buruk,Excellent,4,1,0,0.624,Sedang
+EMP-2B328C5BF8,3,8,3,2,41-50,Q2,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Outstanding,5,1,0,0.191,Rendah
+EMP-C9DD1F348A,2,6,5,3,41-50,Q4 tertinggi,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,13,5,0,0.166,Rendah
+EMP-ED5934748D,3,8,3,2,31-40,Q3,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,1,0,0.273,Rendah
+EMP-3CD8D47D5B,3,8,3,2,31-40,Q3,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,2 Cukup,Excellent,4,0,0,0.454,Sedang
+EMP-22DAB0EC1B,2,3,2,1,31-40,Q2,Tidak,Kadang,3 Tinggi,1 Rendah,4 Sangat tinggi,2 Cukup,Excellent,2,2,0,0.662,Sedang
+EMP-701315A088,2,3,4,1,26-30,Q1 terendah,Tidak,Sering,4 Sangat tinggi,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,7,7,0,0.169,Rendah
+EMP-891DA262E3,2,1,3,2,41-50,Q3,Tidak,Sering,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,4,0,0,0.404,Sedang
+EMP-6123834897,3,8,4,2,31-40,Q3,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,2 Cukup,Excellent,10,0,0,0.502,Sedang
+EMP-1455C4244B,3,8,4,2,26-30,Q3,Ya,Sering,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,7,0,0,0.395,Sedang
+EMP-F5971618D1,3,9,1,1,26-30,Q1 terendah,Tidak,Sering,1 Rendah,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,1,0,1,0.951,Tinggi
+EMP-5F47B2DE5C,3,8,2,2,31-40,Q3,Tidak,Tidak pernah,3 Tinggi,1 Rendah,1 Rendah,3 Baik,Excellent,3,1,0,0.398,Sedang
+EMP-37167A520C,2,7,3,1,26-30,Q1 terendah,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,2 Cukup,Excellent,5,1,0,0.448,Sedang
+EMP-0FF534D178,2,7,5,2,31-40,Q3,Ya,Sering,4 Sangat tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,15,6,0,0.651,Sedang
+EMP-3F0D581736,3,8,2,2,26-30,Q4 tertinggi,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,2,2,1,0.804,Tinggi
+EMP-A246CDDA75,2,7,4,2,41-50,Q3,Tidak,Tidak pernah,2 Sedang,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,8,1,0,0.043,Rendah
+EMP-937BEA8EF4,3,8,1,2,51-60,Q3,Tidak,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,0,0,0,0.434,Sedang
+EMP-F210DD3578,2,5,4,2,31-40,Q3,Tidak,Kadang,1 Rendah,1 Rendah,3 Tinggi,3 Baik,Outstanding,10,7,0,0.541,Sedang
+EMP-FA5C1B7045,2,7,5,2,31-40,Q1 terendah,Ya,Sering,2 Sedang,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,20,0,0,0.303,Rendah
+EMP-A502813F32,3,4,1,4,51-60,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,1,0,0,0.194,Rendah
+EMP-A897C48E2B,2,7,3,1,31-40,Q1 terendah,Ya,Sering,3 Tinggi,1 Rendah,4 Sangat tinggi,3 Baik,Excellent,4,0,1,0.802,Tinggi
+EMP-784696064B,2,7,3,1,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,4 Sangat baik,Excellent,5,0,0,0.035,Rendah
+EMP-4663B9F36C,2,6,3,5,41-50,Q4 tertinggi,Tidak,Sering,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,5,4,0,0.067,Rendah
+EMP-959338385C,3,8,1,2,41-50,Q3,Ya,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,0,0,0,0.494,Sedang
+EMP-AF1763ACBC,1,2,1,1,26-30,Q1 terendah,Tidak,Sering,2 Sedang,1 Rendah,2 Sedang,3 Baik,Excellent,1,0,1,0.946,Tinggi
+EMP-3063A6A4CB,3,8,3,2,31-40,Q3,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,1 Buruk,Excellent,5,0,0,0.473,Sedang
+EMP-AFEC92EC02,2,7,3,1,26-30,Q1 terendah,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,3 Tinggi,2 Cukup,Excellent,5,1,0,0.126,Rendah
+EMP-D89C491141,2,7,3,1,31-40,Q2,Ya,Tidak pernah,1 Rendah,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,4,2,0,0.201,Rendah
+EMP-2755B0CDF6,2,3,3,1,31-40,Q1 terendah,Tidak,Tidak pernah,2 Sedang,1 Rendah,4 Sangat tinggi,3 Baik,Outstanding,5,0,0,0.272,Rendah
+EMP-02806CF16F,3,8,5,3,31-40,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,2 Cukup,Outstanding,14,2,0,0.715,Tinggi
+EMP-1A803E8A99,3,8,4,3,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,8,1,0,0.073,Rendah
+EMP-B7A7DF722B,2,3,4,1,26-30,Q1 terendah,Tidak,Kadang,1 Rendah,3 Tinggi,3 Tinggi,2 Cukup,Excellent,7,7,0,0.384,Sedang
+EMP-A3303BE65E,2,1,3,2,26-30,Q3,Tidak,Kadang,1 Rendah,1 Rendah,3 Tinggi,2 Cukup,Excellent,5,0,0,0.212,Rendah
+EMP-AB0B768FB3,2,1,3,2,31-40,Q3,Tidak,Tidak pernah,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,1,0,0.011,Rendah
+EMP-74B6F5A5A9,2,7,4,2,31-40,Q3,Tidak,Sering,1 Rendah,4 Sangat tinggi,1 Rendah,3 Baik,Outstanding,10,8,0,0.376,Sedang
+EMP-47F5F8F738,2,3,3,1,26-30,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,2 Sedang,2 Cukup,Excellent,4,0,1,0.777,Tinggi
+EMP-91C72D75F0,3,9,1,1,31-40,Q1 terendah,Tidak,Kadang,1 Rendah,1 Rendah,2 Sedang,2 Cukup,Excellent,1,0,0,0.948,Tinggi
+EMP-8B52A48D54,3,8,4,2,31-40,Q3,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,10,0,0,0.138,Rendah
+EMP-37BD93B059,3,8,4,2,26-30,Q2,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,7,0,0,0.101,Rendah
+EMP-18C9E07967,2,5,1,2,31-40,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Outstanding,1,0,0,0.4,Sedang
+EMP-F17DF4965B,3,8,4,2,31-40,Q3,Ya,Sering,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,10,0,1,0.715,Tinggi
+EMP-3438E28158,3,8,2,3,51-60,Q4 tertinggi,Ya,Kadang,1 Rendah,1 Rendah,3 Tinggi,2 Cukup,Excellent,2,2,1,0.955,Tinggi
+EMP-FA8674BE5F,2,7,3,2,51-60,Q1 terendah,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,4,2,0,0.101,Rendah
+EMP-934679D2C8,2,1,4,2,31-40,Q3,Tidak,Sering,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,9,2,0,0.027,Rendah
+EMP-9BFB5CB3EF,2,1,4,3,41-50,Q3,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,10,0,0,0.037,Rendah
+EMP-D5B3BE8F39,1,2,4,1,31-40,Q2,Ya,Sering,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,6,1,0,0.78,Tinggi
+EMP-EEEC8385FF,1,4,4,5,51-60,Q4 tertinggi,Ya,Kadang,2 Sedang,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,10,1,0,0.322,Rendah
+EMP-DF9B5B4A81,2,3,1,1,31-40,Q1 terendah,Ya,Kadang,4 Sangat tinggi,4 Sangat tinggi,1 Rendah,3 Baik,Excellent,1,0,0,0.376,Sedang
+EMP-ED384891EA,3,8,5,4,31-40,Q4 tertinggi,Tidak,Kadang,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Excellent,20,11,0,0.85,Tinggi
+EMP-F3A3968227,2,7,5,2,41-50,Q2,Tidak,Tidak pernah,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,20,3,0,0.16,Rendah
+EMP-CB1B552667,2,6,5,3,31-40,Q4 tertinggi,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Outstanding,11,4,0,0.008,Rendah
+EMP-B57DCDDFDC,2,5,3,2,51-60,Q2,Ya,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,1,0,0.607,Sedang
+EMP-51E479C900,2,1,3,2,18-25,Q2,Tidak,Kadang,3 Tinggi,2 Sedang,2 Sedang,2 Cukup,Excellent,4,1,0,0.539,Sedang
+EMP-7B28C35F25,2,3,3,1,18-25,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,5,1,0,0.244,Rendah
+EMP-58D14E9E3D,2,3,4,2,31-40,Q3,Tidak,Sering,3 Tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,10,9,0,0.676,Sedang
+EMP-6015EA638E,3,8,5,2,31-40,Q3,Tidak,Kadang,2 Sedang,2 Sedang,3 Tinggi,3 Baik,Excellent,11,5,0,0.129,Rendah
+EMP-22B409DCC6,1,2,2,1,18-25,Q1 terendah,Tidak,Kadang,2 Sedang,3 Tinggi,3 Tinggi,3 Baik,Excellent,2,1,0,0.503,Sedang
+EMP-40C69CECB7,2,3,5,1,26-30,Q2,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,12,1,0,0.098,Rendah
+EMP-FA0E09924B,2,3,2,1,18-25,Q2,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,2,0,0,0.557,Sedang
+EMP-87016FDD1D,2,1,5,3,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Outstanding,17,12,0,0.339,Rendah
+EMP-72045ECBA5,2,3,1,1,31-40,Q1 terendah,Tidak,Tidak pernah,3 Tinggi,2 Sedang,2 Sedang,2 Cukup,Excellent,1,0,0,0.163,Rendah
+EMP-0C01B26923,3,8,5,2,31-40,Q2,Tidak,Kadang,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,15,5,0,0.039,Rendah
+EMP-D6CE6530F2,3,9,2,1,31-40,Q2,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,2,1,0,0.469,Sedang
+EMP-B8D5B441FA,2,5,4,2,31-40,Q3,Tidak,Sering,3 Tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,8,7,0,0.645,Sedang
+EMP-72941D8D2D,2,7,3,2,41-50,Q3,Ya,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,4,1,0,0.61,Sedang
+EMP-23A9B7D9C9,2,7,3,1,41-50,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Outstanding,5,1,0,0.064,Rendah
+EMP-47ABFA781A,2,6,5,3,41-50,Q4 tertinggi,Tidak,Tidak pernah,2 Sedang,3 Tinggi,3 Tinggi,1 Buruk,Excellent,13,5,0,0.006,Rendah
+EMP-12552E349D,2,3,2,1,31-40,Q1 terendah,Ya,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,2,2,0,0.824,Tinggi
+EMP-BF7BBB5E23,2,7,2,1,18-25,Q2,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,4 Sangat baik,Excellent,3,1,0,0.15,Rendah
+EMP-534B473F1F,2,7,4,2,31-40,Q3,Tidak,Kadang,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,10,0,0,0.05,Rendah
+EMP-CD6CE6133B,2,1,4,2,31-40,Q2,Ya,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,9,8,0,0.471,Sedang
+EMP-C7A2317A7E,2,3,4,1,31-40,Q1 terendah,Tidak,Kadang,2 Sedang,3 Tinggi,2 Sedang,3 Baik,Excellent,6,4,0,0.862,Tinggi
+EMP-09C081FE3B,2,3,1,1,31-40,Q1 terendah,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,1,0,0,0.488,Sedang
+EMP-2853A74524,3,9,2,1,31-40,Q1 terendah,Tidak,Kadang,2 Sedang,2 Sedang,2 Sedang,3 Baik,Excellent,2,2,0,0.604,Sedang
+EMP-49064F0799,2,7,4,2,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,7,1,0,0.272,Rendah
+EMP-A148CF6BD9,2,6,5,3,31-40,Q4 tertinggi,Tidak,Kadang,3 Tinggi,2 Sedang,1 Rendah,3 Baik,Excellent,18,1,0,0.071,Rendah
+EMP-F6599E195A,3,8,5,3,31-40,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,14,5,0,0.052,Rendah
+EMP-78E6EE8B76,2,6,5,3,31-40,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,3 Tinggi,4 Sangat tinggi,3 Baik,Outstanding,16,6,0,0.049,Rendah
+EMP-411374EF15,3,8,3,2,18-25,Q2,Ya,Kadang,3 Tinggi,1 Rendah,3 Tinggi,2 Cukup,Outstanding,5,0,0,0.593,Sedang
+EMP-10AA276E02,3,9,4,1,51-60,Q2,Tidak,Tidak pernah,4 Sangat tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,9,0,0,0.172,Rendah
+EMP-4A0A45B916,2,7,3,1,41-50,Q1 terendah,Ya,Kadang,4 Sangat tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,4,1,0,0.716,Tinggi
+EMP-B63E9C79CA,3,9,2,1,18-25,Q1 terendah,Ya,Kadang,1 Rendah,3 Tinggi,3 Tinggi,3 Baik,Excellent,2,1,0,0.924,Tinggi
+EMP-0C18CB4FED,2,4,4,5,31-40,Q4 tertinggi,Tidak,Tidak pernah,4 Sangat tinggi,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,6,1,0,0.018,Rendah
+EMP-B515A56386,3,9,1,1,18-25,Q1 terendah,Tidak,Sering,1 Rendah,4 Sangat tinggi,3 Tinggi,2 Cukup,Excellent,1,1,1,0.895,Tinggi
+EMP-84D29D610D,3,8,4,3,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,1 Rendah,2 Sedang,3 Baik,Excellent,9,3,0,0.098,Rendah
+EMP-41FE31D2B2,2,5,3,2,31-40,Q3,Tidak,Sering,2 Sedang,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,4,0,0,0.089,Rendah
+EMP-C4000CBB43,2,1,5,2,51-60,Q3,Tidak,Tidak pernah,3 Tinggi,3 Tinggi,3 Tinggi,2 Cukup,Outstanding,13,1,0,0.006,Rendah
+EMP-A750DAF6D5,2,7,2,1,26-30,Q2,Ya,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,4 Sangat baik,Excellent,2,2,1,0.549,Sedang
+EMP-7C8841F21B,2,4,5,5,41-50,Q4 tertinggi,Tidak,Kadang,3 Tinggi,1 Rendah,3 Tinggi,2 Cukup,Excellent,22,4,0,0.119,Rendah
+EMP-B34D567D3A,2,3,4,1,51-60,Q1 terendah,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,1 Buruk,Excellent,10,9,1,0.336,Rendah
+EMP-909E828F0F,2,5,5,4,41-50,Q4 tertinggi,Tidak,Kadang,2 Sedang,1 Rendah,2 Sedang,3 Baik,Outstanding,20,0,0,0.074,Rendah
+EMP-D16DF85878,3,8,4,2,31-40,Q3,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Outstanding,8,1,0,0.091,Rendah
+EMP-1F38496058,3,8,5,2,31-40,Q3,Tidak,Tidak pernah,4 Sangat tinggi,4 Sangat tinggi,1 Rendah,2 Cukup,Outstanding,15,11,0,0.066,Rendah
+EMP-7EBA9588FF,3,8,3,2,41-50,Q4 tertinggi,Tidak,Kadang,2 Sedang,3 Tinggi,2 Sedang,3 Baik,Excellent,5,0,0,0.049,Rendah
+EMP-EAF3BC03A9,2,7,3,1,31-40,Q1 terendah,Tidak,Kadang,1 Rendah,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,4,1,0,0.466,Sedang
+EMP-B12A5C1FEB,1,2,4,3,31-40,Q4 tertinggi,Ya,Kadang,4 Sangat tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,9,1,0,0.539,Sedang
+EMP-457CEBCA40,3,8,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,1 Rendah,3 Tinggi,3 Baik,Excellent,10,1,0,0.099,Rendah
+EMP-327ED89D42,3,8,4,2,41-50,Q3,Tidak,Sering,3 Tinggi,2 Sedang,3 Tinggi,3 Baik,Excellent,6,0,1,0.238,Rendah
+EMP-2BB75A1DDD,3,8,4,2,31-40,Q3,Tidak,Kadang,4 Sangat tinggi,2 Sedang,2 Sedang,2 Cukup,Excellent,6,0,0,0.491,Sedang
+EMP-1588071736,3,8,3,2,41-50,Q2,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,3 Tinggi,3 Baik,Excellent,5,0,0,0.39,Sedang
+EMP-B994F14B32,2,7,2,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,3 Tinggi,2 Sedang,3 Baik,Excellent,2,2,0,0.224,Rendah
+EMP-33AC973DF5,2,1,4,2,31-40,Q3,Ya,Sering,3 Tinggi,3 Tinggi,3 Tinggi,4 Sangat baik,Excellent,10,0,0,0.471,Sedang
+EMP-334D0CB0FC,2,7,3,1,31-40,Q1 terendah,Tidak,Kadang,3 Tinggi,3 Tinggi,3 Tinggi,3 Baik,Excellent,5,0,0,0.048,Rendah
+EMP-59CA984A4D,2,7,3,1,31-40,Q2,Tidak,Kadang,4 Sangat tinggi,3 Tinggi,1 Rendah,3 Baik,Excellent,4,1,0,0.055,Rendah
+EMP-333541C88C,2,3,3,2,26-30,Q2,Ya,Kadang,2 Sedang,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,4,0,0,0.895,Tinggi
+EMP-CD565EEF64,2,7,3,1,26-30,Q2,Tidak,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,1 Buruk,Excellent,5,0,0,0.708,Tinggi
+EMP-0D73AB6075,3,8,2,3,41-50,Q4 tertinggi,Ya,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,3,2,1,0.789,Tinggi
+EMP-3E8F3B850C,3,8,5,4,31-40,Q4 tertinggi,Tidak,Kadang,4 Sangat tinggi,2 Sedang,2 Sedang,2 Cukup,Excellent,20,9,0,0.574,Sedang
+EMP-A5DCCC4869,2,5,4,2,31-40,Q4 tertinggi,Tidak,Tidak pernah,1 Rendah,2 Sedang,3 Tinggi,3 Baik,Excellent,9,1,0,0.139,Rendah
+EMP-439B034EBD,3,9,3,1,26-30,Q2,Tidak,Kadang,3 Tinggi,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,4,0,0,0.536,Sedang
+EMP-BEE814ECDD,2,3,3,2,31-40,Q1 terendah,Tidak,Sering,4 Sangat tinggi,3 Tinggi,4 Sangat tinggi,3 Baik,Excellent,5,0,0,0.209,Rendah
+EMP-6603F0EEDB,2,1,4,3,31-40,Q4 tertinggi,Tidak,Kadang,1 Rendah,4 Sangat tinggi,2 Sedang,3 Baik,Excellent,7,1,0,0.068,Rendah
+EMP-4A0F75088A,2,5,4,2,26-30,Q3,Ya,Kadang,2 Sedang,2 Sedang,4 Sangat tinggi,3 Baik,Outstanding,6,0,0,0.531,Sedang
+EMP-AA7C667FCD,3,8,4,2,41-50,Q3,Tidak,Sering,2 Sedang,4 Sangat tinggi,2 Sedang,2 Cukup,Excellent,9,0,0,0.116,Rendah
+EMP-3F0256DF59,2,3,3,2,31-40,Q2,Tidak,Kadang,3 Tinggi,2 Sedang,4 Sangat tinggi,4 Sangat baik,Excellent,4,1,0,0.274,Rendah

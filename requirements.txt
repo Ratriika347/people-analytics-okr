@@ -1,0 +1,14 @@
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn==1.10.0  # sama dengan versi yang melatih model
+xgboost>=2.0
+shap>=0.44
+plotly>=5.18
+dash>=2.14
+dash-bootstrap-components>=1.5
+matplotlib>=3.7
+seaborn>=0.13
+joblib
+jupyter
+gunicorn; platform_system != "Windows"

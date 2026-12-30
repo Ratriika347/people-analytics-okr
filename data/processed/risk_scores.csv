@@ -1,0 +1,1471 @@
+emp_id,Department,JobRole,JobLevel,risk_score,risk_level,top_factors,actual_attrition
+EMP-A119A169C8,Sales,Sales Executive,2,0.892,Tinggi,"OverTime_Yes, NumCompaniesWorked, TrainingTimesLastYear",Yes
+EMP-7878499EFF,Research & Development,Research Scientist,2,0.086,Rendah,"BusinessTravel_Travel_Frequently, JobInvolvement, YearsAtCompany",No
+EMP-EC04DDE666,Research & Development,Laboratory Technician,1,0.88,Tinggi,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-0EF0D40471,Research & Development,Research Scientist,1,0.549,Sedang,"OverTime_Yes, BusinessTravel_Travel_Frequently, YearsWithCurrManager",No
+EMP-B084841F33,Research & Development,Laboratory Technician,1,0.565,Sedang,"NumCompaniesWorked, EnvironmentSatisfaction, JobRole_Laboratory Technician",No
+EMP-2D4872983D,Research & Development,Laboratory Technician,1,0.322,Rendah,"BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician, MonthlyIncome",No
+EMP-34AC4440A9,Research & Development,Laboratory Technician,1,0.593,Sedang,"OverTime_Yes, JobSatisfaction, YearsWithCurrManager",No
+EMP-EDF909FCDB,Research & Development,Laboratory Technician,1,0.244,Rendah,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",No
+EMP-9BB0A6C0DF,Research & Development,Manufacturing Director,3,0.259,Rendah,"BusinessTravel_Travel_Frequently, DistanceFromHome, JobInvolvement",No
+EMP-BBC1C5004B,Research & Development,Healthcare Representative,2,0.314,Rendah,"YearsSinceLastPromotion, DistanceFromHome, NumCompaniesWorked",No
+EMP-425C97D992,Research & Development,Laboratory Technician,1,0.231,Rendah,"EnvironmentSatisfaction, JobRole_Laboratory Technician, MonthlyIncome",No
+EMP-13C248072C,Research & Development,Laboratory Technician,2,0.368,Sedang,"OverTime_Yes, JobRole_Laboratory Technician, JobInvolvement",No
+EMP-67756EB3BC,Research & Development,Research Scientist,1,0.512,Sedang,"EnvironmentSatisfaction, DistanceFromHome, TrainingTimesLastYear",No
+EMP-F7D9556FC0,Research & Development,Laboratory Technician,1,0.269,Rendah,"JobRole_Laboratory Technician, TotalWorkingYears, DistanceFromHome",No
+EMP-341C0D0AD3,Research & Development,Laboratory Technician,1,0.942,Tinggi,"OverTime_Yes, JobRole_Laboratory Technician, DistanceFromHome",Yes
+EMP-E883335D29,Research & Development,Manufacturing Director,3,0.107,Rendah,"YearsSinceLastPromotion, JobSatisfaction, DistanceFromHome",No
+EMP-63F95BD4AE,Research & Development,Research Scientist,1,0.36,Sedang,"OverTime_Yes, EnvironmentSatisfaction, YearsInCurrentRole",No
+EMP-BD10072383,Research & Development,Laboratory Technician,1,0.397,Sedang,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-2DFB4DEC78,Sales,Manager,4,0.099,Rendah,"YearsAtCompany, EnvironmentSatisfaction, JobInvolvement",No
+EMP-E747EFAE9E,Research & Development,Research Scientist,1,0.527,Sedang,"OverTime_Yes, NumCompaniesWorked, YearsWithCurrManager",No
+EMP-52D171A9ED,Research & Development,Manufacturing Director,2,0.03,Rendah,"EnvironmentSatisfaction, YearsInCurrentRole, TotalWorkingYears",No
+EMP-899EA88AD9,Sales,Sales Representative,1,0.822,Tinggi,"NumCompaniesWorked, JobRole_Sales Representative, JobSatisfaction",Yes
+EMP-D5478AB081,Research & Development,Research Director,3,0.062,Rendah,"EnvironmentSatisfaction, YearsAtCompany, JobSatisfaction",No
+EMP-0CB4107897,Research & Development,Research Scientist,1,0.256,Rendah,"YearsWithCurrManager, YearsInCurrentRole, TotalWorkingYears",No
+EMP-144AA15D74,Research & Development,Research Scientist,1,0.442,Sedang,"JobSatisfaction, YearsInCurrentRole, EnvironmentSatisfaction",Yes
+EMP-B7E601C21E,Research & Development,Manager,5,0.004,Rendah,"YearsAtCompany, YearsSinceLastPromotion, WorkLifeBalance",No
+EMP-C020A2E35C,Research & Development,Research Scientist,1,0.954,Tinggi,"OverTime_Yes, JobInvolvement, JobSatisfaction",Yes
+EMP-3FC856D0B0,Sales,Sales Executive,2,0.355,Sedang,"YearsWithCurrManager, YearsSinceLastPromotion, JobSatisfaction",No
+EMP-AFE9966558,Research & Development,Healthcare Representative,3,0.032,Rendah,"YearsAtCompany, EnvironmentSatisfaction, YearsSinceLastPromotion",No
+EMP-316073C8E2,Sales,Manager,5,0.314,Rendah,"JobSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-2F50806117,Research & Development,Laboratory Technician,1,0.493,Sedang,"YearsWithCurrManager, JobRole_Laboratory Technician, YearsInCurrentRole",No
+EMP-C08C28F969,Research & Development,Healthcare Representative,2,0.15,Rendah,"OverTime_Yes, YearsInCurrentRole, YearsWithCurrManager",No
+EMP-B7357E6FB3,Research & Development,Laboratory Technician,1,0.542,Sedang,"YearsInCurrentRole, JobRole_Laboratory Technician, RelationshipSatisfaction",No
+EMP-9AAA8329C9,Sales,Sales Representative,2,0.089,Rendah,"JobRole_Sales Representative, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-FC0678C5C3,Research & Development,Research Scientist,1,0.686,Sedang,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-12A1883F7D,Research & Development,Research Scientist,1,0.018,Rendah,"MonthlyIncome, TotalWorkingYears, WorkLifeBalance",No
+EMP-5CB8A3EB8F,Sales,Sales Representative,1,0.929,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, JobRole_Sales Representative",Yes
+EMP-1A1D17C1FA,Sales,Sales Representative,1,0.322,Rendah,"JobRole_Sales Representative, TotalWorkingYears, RelationshipSatisfaction",No
+EMP-43ED17983F,Research & Development,Research Scientist,1,0.714,Tinggi,"OverTime_Yes, NumCompaniesWorked, JobSatisfaction",No
+EMP-B342D01507,Sales,Sales Executive,2,0.317,Rendah,"JobSatisfaction, BusinessTravel_Travel_Frequently, RelationshipSatisfaction",No
+EMP-F59CEA3A6B,Research & Development,Laboratory Technician,1,0.193,Rendah,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",No
+EMP-B470CB5DF0,Research & Development,Laboratory Technician,1,0.117,Rendah,"JobSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-9B7345D14F,Research & Development,Laboratory Technician,1,0.954,Tinggi,"JobInvolvement, EnvironmentSatisfaction, DistanceFromHome",Yes
+EMP-DA3710D89F,Sales,Sales Executive,3,0.199,Rendah,"BusinessTravel_Travel_Frequently, TrainingTimesLastYear, Department_Sales",No
+EMP-FBBB4B4208,Research & Development,Laboratory Technician,2,0.193,Rendah,"BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician, YearsAtCompany",No
+EMP-0CDF2EA556,Research & Development,Research Director,5,0.258,Rendah,"YearsSinceLastPromotion, YearsAtCompany, EducationField_Technical Degree",Yes
+EMP-AF8A64F81C,Sales,Sales Executive,2,0.554,Sedang,"YearsSinceLastPromotion, DistanceFromHome, EnvironmentSatisfaction",No
+EMP-F75EDBA660,Research & Development,Research Scientist,1,0.611,Sedang,"YearsWithCurrManager, YearsInCurrentRole, DistanceFromHome",No
+EMP-BA9B56999A,Sales,Sales Executive,2,0.637,Sedang,"OverTime_Yes, EnvironmentSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-A64AA82142,Research & Development,Laboratory Technician,1,0.074,Rendah,"YearsInCurrentRole, JobRole_Laboratory Technician, TotalWorkingYears",No
+EMP-01F0EEC94E,Research & Development,Laboratory Technician,3,0.826,Tinggi,"OverTime_Yes, NumCompaniesWorked, EnvironmentSatisfaction",Yes
+EMP-1C1F074CC2,Research & Development,Laboratory Technician,1,0.925,Tinggi,"OverTime_Yes, JobRole_Laboratory Technician, EducationField_Technical Degree",Yes
+EMP-3D1E42D746,Sales,Sales Executive,2,0.781,Tinggi,"OverTime_Yes, JobSatisfaction, NumCompaniesWorked",No
+EMP-00A2E7E26E,Research & Development,Healthcare Representative,3,0.389,Sedang,"OverTime_Yes, JobSatisfaction, YearsInCurrentRole",No
+EMP-E7A344EFBA,Sales,Sales Executive,2,0.837,Tinggi,"OverTime_Yes, NumCompaniesWorked, YearsWithCurrManager",No
+EMP-C612FB5234,Research & Development,Research Director,3,0.203,Rendah,"OverTime_Yes, YearsSinceLastPromotion, YearsAtCompany",No
+EMP-A2B7C7A090,Sales,Sales Executive,3,0.258,Rendah,"JobSatisfaction, BusinessTravel_Travel_Frequently, DistanceFromHome",No
+EMP-9F92620798,Research & Development,Laboratory Technician,1,0.812,Tinggi,"OverTime_Yes, JobSatisfaction, JobRole_Laboratory Technician",No
+EMP-6E8E6C21EA,Research & Development,Laboratory Technician,2,0.026,Rendah,"JobRole_Laboratory Technician, WorkLifeBalance, PerformanceRating",No
+EMP-77A25DCC2D,Research & Development,Manufacturing Director,2,0.061,Rendah,"EnvironmentSatisfaction, JobInvolvement, TotalWorkingYears",No
+EMP-27E235EC63,Research & Development,Manufacturing Director,2,0.434,Sedang,"OverTime_Yes, YearsSinceLastPromotion, EnvironmentSatisfaction",No
+EMP-7D7C6E8137,Research & Development,Laboratory Technician,2,0.688,Sedang,"YearsSinceLastPromotion, DistanceFromHome, BusinessTravel_Travel_Frequently",No
+EMP-0FA406749D,Research & Development,Research Director,5,0.832,Tinggi,"YearsAtCompany, YearsSinceLastPromotion, OverTime_Yes",No
+EMP-94F52619D7,Sales,Sales Executive,3,0.53,Sedang,"YearsAtCompany, YearsSinceLastPromotion, NumCompaniesWorked",No
+EMP-3614B49C73,Research & Development,Healthcare Representative,3,0.118,Rendah,"YearsSinceLastPromotion, YearsAtCompany, EducationField_Technical Degree",No
+EMP-0FEF931CF4,Research & Development,Manager,4,0.05,Rendah,"OverTime_Yes, YearsInCurrentRole, YearsWithCurrManager",No
+EMP-D958526FDF,Research & Development,Manufacturing Director,2,0.534,Sedang,"BusinessTravel_Travel_Frequently, JobInvolvement, EnvironmentSatisfaction",No
+EMP-2650DBA1EB,Research & Development,Research Scientist,3,0.066,Rendah,"JobSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-4F854425AA,Research & Development,Research Scientist,1,0.556,Sedang,"JobSatisfaction, BusinessTravel_Travel_Frequently, YearsWithCurrManager",No
+EMP-F556D1A732,Research & Development,Research Scientist,1,0.591,Sedang,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-EE529DCEF3,Sales,Sales Executive,2,0.685,Sedang,"NumCompaniesWorked, EnvironmentSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-F53849F855,Research & Development,Research Scientist,1,0.055,Rendah,"JobSatisfaction, MonthlyIncome, TotalWorkingYears",No
+EMP-6EBA7956EA,Research & Development,Research Scientist,1,0.339,Rendah,"YearsWithCurrManager, TotalWorkingYears, YearsInCurrentRole",No
+EMP-2BAF97667C,Research & Development,Research Scientist,2,0.043,Rendah,"YearsAtCompany, EnvironmentSatisfaction, JobSatisfaction",No
+EMP-3895BF3D14,Research & Development,Laboratory Technician,1,0.242,Rendah,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",No
+EMP-E9D8617BC7,Research & Development,Manufacturing Director,2,0.063,Rendah,"YearsAtCompany, PerformanceRating, TrainingTimesLastYear",No
+EMP-8DEE1E89CC,Sales,Sales Executive,2,0.445,Sedang,"YearsAtCompany, JobSatisfaction, JobInvolvement",No
+EMP-2DCA9C4DB3,Research & Development,Research Director,3,0.222,Rendah,"OverTime_Yes, JobSatisfaction, YearsWithCurrManager",No
+EMP-00B32C61B6,Research & Development,Research Director,3,0.259,Rendah,"EnvironmentSatisfaction, RelationshipSatisfaction, YearsWithCurrManager",No
+EMP-9B5B001908,Human Resources,Human Resources,2,0.639,Sedang,"OverTime_Yes, NumCompaniesWorked, YearsWithCurrManager",No
+EMP-1F7C6C161F,Research & Development,Laboratory Technician,2,0.6,Sedang,"OverTime_Yes, YearsWithCurrManager, JobRole_Laboratory Technician",No
+EMP-28A6441603,Research & Development,Research Scientist,1,0.251,Rendah,"RelationshipSatisfaction, JobInvolvement, EnvironmentSatisfaction",No
+EMP-71DD41D347,Sales,Sales Executive,3,0.046,Rendah,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-FA58414B02,Research & Development,Research Scientist,2,0.069,Rendah,"OverTime_Yes, JobInvolvement, NumCompaniesWorked",No
+EMP-F61792B276,Research & Development,Manufacturing Director,2,0.19,Rendah,"EnvironmentSatisfaction, YearsInCurrentRole, TotalWorkingYears",No
+EMP-8FCCA67E5F,Research & Development,Manufacturing Director,3,0.182,Rendah,"JobInvolvement, RelationshipSatisfaction, YearsWithCurrManager",No
+EMP-0FB86B1AF9,Sales,Sales Representative,1,0.763,Tinggi,"JobRole_Sales Representative, JobSatisfaction, YearsWithCurrManager",No
+EMP-F993419C09,Research & Development,Laboratory Technician,1,0.068,Rendah,"JobRole_Laboratory Technician, YearsInCurrentRole, MonthlyIncome",No
+EMP-DCDD216D02,Research & Development,Healthcare Representative,2,0.07,Rendah,"YearsSinceLastPromotion, YearsAtCompany, RelationshipSatisfaction",No
+EMP-E5E66FB1E9,Sales,Sales Executive,3,0.151,Rendah,"JobInvolvement, YearsSinceLastPromotion, Department_Sales",Yes
+EMP-17FB3B6A4D,Research & Development,Healthcare Representative,4,0.488,Sedang,"YearsAtCompany, YearsSinceLastPromotion, BusinessTravel_Travel_Frequently",No
+EMP-E4C2D8276E,Sales,Sales Executive,2,0.705,Tinggi,"OverTime_Yes, YearsWithCurrManager, WorkLifeBalance",No
+EMP-03CF996504,Sales,Sales Executive,2,0.357,Sedang,"OverTime_Yes, YearsAtCompany, JobInvolvement",No
+EMP-838151E07D,Research & Development,Healthcare Representative,3,0.473,Sedang,"OverTime_Yes, YearsSinceLastPromotion, JobSatisfaction",No
+EMP-9B5F5967A4,Sales,Sales Executive,2,0.391,Sedang,"TrainingTimesLastYear, YearsSinceLastPromotion, YearsAtCompany",No
+EMP-49DD75D287,Research & Development,Research Director,3,0.332,Rendah,"NumCompaniesWorked, EnvironmentSatisfaction, EducationField_Technical Degree",No
+EMP-0302EEEBE6,Sales,Sales Executive,2,0.471,Sedang,"EnvironmentSatisfaction, RelationshipSatisfaction, TotalWorkingYears",No
+EMP-8CBCB3398F,Sales,Sales Executive,2,0.094,Rendah,"TotalWorkingYears, EnvironmentSatisfaction, Department_Sales",No
+EMP-C4F6B9C935,Sales,Sales Executive,4,0.326,Rendah,"YearsAtCompany, TrainingTimesLastYear, Department_Sales",No
+EMP-592EE52AC8,Research & Development,Laboratory Technician,2,0.229,Rendah,"JobRole_Laboratory Technician, DistanceFromHome, YearsWithCurrManager",No
+EMP-DCB8E4C317,Human Resources,Human Resources,1,0.609,Sedang,"OverTime_Yes, JobSatisfaction, YearsWithCurrManager",Yes
+EMP-C94AFDBE21,Research & Development,Research Scientist,1,0.38,Sedang,"JobSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-59823E1D60,Research & Development,Laboratory Technician,1,0.862,Tinggi,"OverTime_Yes, BusinessTravel_Travel_Frequently, YearsWithCurrManager",Yes
+EMP-C1F9EA7DF1,Research & Development,Research Scientist,2,0.089,Rendah,"YearsAtCompany, EnvironmentSatisfaction, EducationField_Life Sciences",No
+EMP-92121E5724,Research & Development,Healthcare Representative,2,0.01,Rendah,"YearsWithCurrManager, YearsInCurrentRole, NumCompaniesWorked",No
+EMP-DFCE51D8B8,Human Resources,Manager,5,0.011,Rendah,"NumCompaniesWorked, JobInvolvement, YearsWithCurrManager",No
+EMP-3D1E45FF99,Research & Development,Research Director,5,0.27,Rendah,"OverTime_Yes, EnvironmentSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-5C0999053E,Sales,Sales Executive,2,0.819,Tinggi,"OverTime_Yes, JobInvolvement, TrainingTimesLastYear",Yes
+EMP-F3DC3BCC69,Research & Development,Research Scientist,1,0.148,Rendah,"YearsWithCurrManager, TotalWorkingYears, JobInvolvement",No
+EMP-804A450481,Research & Development,Laboratory Technician,1,0.439,Sedang,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",No
+EMP-F272CA22C1,Research & Development,Healthcare Representative,3,0.695,Tinggi,"YearsSinceLastPromotion, EnvironmentSatisfaction, YearsAtCompany",No
+EMP-5064A044B2,Research & Development,Laboratory Technician,2,0.836,Tinggi,"OverTime_Yes, JobInvolvement, EnvironmentSatisfaction",Yes
+EMP-89474FC558,Human Resources,Manager,4,0.053,Rendah,"OverTime_Yes, DistanceFromHome, YearsSinceLastPromotion",No
+EMP-39B61BF1C8,Research & Development,Laboratory Technician,1,0.498,Sedang,"JobRole_Laboratory Technician, DistanceFromHome, YearsWithCurrManager",No
+EMP-0A8091D527,Research & Development,Research Scientist,2,0.187,Rendah,"YearsWithCurrManager, YearsInCurrentRole, NumCompaniesWorked",No
+EMP-DCFAEDD128,Sales,Sales Executive,3,0.198,Rendah,"RelationshipSatisfaction, Department_Sales, YearsInCurrentRole",No
+EMP-5A3B14D969,Research & Development,Manager,3,0.143,Rendah,"JobSatisfaction, YearsSinceLastPromotion, YearsAtCompany",No
+EMP-F37150A669,Sales,Sales Executive,3,0.141,Rendah,"BusinessTravel_Travel_Frequently, EducationField_Technical Degree, EnvironmentSatisfaction",No
+EMP-B2FACC5E5C,Research & Development,Laboratory Technician,1,0.31,Rendah,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-C34C2F049E,Sales,Manager,4,0.186,Rendah,"YearsAtCompany, OverTime_Yes, DistanceFromHome",No
+EMP-8644AAA026,Research & Development,Research Scientist,1,0.29,Rendah,"JobInvolvement, EnvironmentSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-F2E44A383C,Sales,Sales Executive,2,0.124,Rendah,"DistanceFromHome, RelationshipSatisfaction, JobSatisfaction",No
+EMP-182AC49013,Research & Development,Research Scientist,1,0.713,Tinggi,"OverTime_Yes, NumCompaniesWorked, RelationshipSatisfaction",Yes
+EMP-C386309549,Research & Development,Research Director,5,0.149,Rendah,"YearsSinceLastPromotion, YearsAtCompany, NumCompaniesWorked",No
+EMP-316188684D,Sales,Sales Executive,2,0.842,Tinggi,"OverTime_Yes, JobInvolvement, YearsSinceLastPromotion",Yes
+EMP-951363E0EF,Research & Development,Research Scientist,1,0.274,Rendah,"JobInvolvement, YearsSinceLastPromotion, TotalWorkingYears",No
+EMP-CBB7321470,Research & Development,Healthcare Representative,3,0.249,Rendah,"YearsAtCompany, YearsSinceLastPromotion, DistanceFromHome",Yes
+EMP-799C1CE27D,Sales,Sales Representative,1,0.946,Tinggi,"OverTime_Yes, JobRole_Sales Representative, YearsWithCurrManager",Yes
+EMP-BD2EBEA3BA,Research & Development,Laboratory Technician,1,0.514,Sedang,"JobRole_Laboratory Technician, EducationField_Technical Degree, YearsWithCurrManager",No
+EMP-6CF3F37D4A,Research & Development,Manufacturing Director,2,0.053,Rendah,"YearsAtCompany, JobSatisfaction, YearsSinceLastPromotion",No
+EMP-88FC5C43B6,Research & Development,Research Scientist,1,0.27,Rendah,"DistanceFromHome, BusinessTravel_Travel_Frequently, YearsWithCurrManager",No
+EMP-3E70686679,Sales,Sales Executive,3,0.357,Sedang,"BusinessTravel_Travel_Frequently, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-238BE0C5FE,Sales,Sales Executive,2,0.904,Tinggi,"OverTime_Yes, JobInvolvement, DistanceFromHome",Yes
+EMP-AAD4BDFFA8,Sales,Sales Executive,3,0.209,Rendah,"OverTime_Yes, Department_Sales, YearsAtCompany",No
+EMP-58C4B8E86A,Human Resources,Human Resources,1,0.149,Rendah,"DistanceFromHome, YearsSinceLastPromotion, JobRole_Human Resources",No
+EMP-88325E489B,Research & Development,Manufacturing Director,2,0.188,Rendah,"NumCompaniesWorked, TrainingTimesLastYear, YearsWithCurrManager",No
+EMP-D25FB6DB06,Research & Development,Manufacturing Director,3,0.326,Rendah,"JobInvolvement, EnvironmentSatisfaction, BusinessTravel_Travel_Frequently",Yes
+EMP-DB90B90906,Sales,Sales Executive,2,0.053,Rendah,"YearsAtCompany, YearsSinceLastPromotion, JobInvolvement",No
+EMP-C85D25DAAD,Sales,Sales Executive,2,0.578,Sedang,"DistanceFromHome, EnvironmentSatisfaction, JobInvolvement",No
+EMP-9BB9C01695,Human Resources,Human Resources,2,0.349,Sedang,"OverTime_Yes, WorkLifeBalance, YearsAtCompany",No
+EMP-31B45DE4CE,Research & Development,Laboratory Technician,1,0.729,Tinggi,"NumCompaniesWorked, EnvironmentSatisfaction, JobSatisfaction",Yes
+EMP-6A9D945627,Research & Development,Research Scientist,1,0.424,Sedang,"DistanceFromHome, NumCompaniesWorked, WorkLifeBalance",No
+EMP-C41AD9F7BF,Research & Development,Research Scientist,2,0.571,Sedang,"OverTime_Yes, EducationField_Technical Degree, YearsWithCurrManager",No
+EMP-5245B67014,Research & Development,Research Scientist,1,0.323,Rendah,"EnvironmentSatisfaction, DistanceFromHome, TotalWorkingYears",No
+EMP-29EE1C6C3B,Sales,Sales Executive,2,0.04,Rendah,"JobInvolvement, BusinessTravel_Travel_Frequently, Department_Sales",No
+EMP-55EDC94BFF,Research & Development,Research Scientist,1,0.242,Rendah,"JobSatisfaction, EducationField_Technical Degree, NumCompaniesWorked",No
+EMP-F1E7676E73,Research & Development,Laboratory Technician,1,0.526,Sedang,"JobRole_Laboratory Technician, JobInvolvement, YearsWithCurrManager",No
+EMP-769D3F56BA,Research & Development,Manager,4,0.197,Rendah,"YearsSinceLastPromotion, JobSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-EB90C30700,Research & Development,Laboratory Technician,1,0.337,Rendah,"JobSatisfaction, YearsInCurrentRole, JobRole_Laboratory Technician",No
+EMP-4B937F766E,Research & Development,Laboratory Technician,1,0.606,Sedang,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",No
+EMP-996B707570,Research & Development,Research Scientist,2,0.213,Rendah,"YearsAtCompany, DistanceFromHome, BusinessTravel_Travel_Frequently",No
+EMP-732FE3C8E9,Sales,Sales Executive,3,0.127,Rendah,"RelationshipSatisfaction, YearsAtCompany, JobSatisfaction",No
+EMP-03C6C2AB6D,Sales,Sales Representative,2,0.851,Tinggi,"OverTime_Yes, JobRole_Sales Representative, WorkLifeBalance",No
+EMP-AEB8DCFDF3,Research & Development,Laboratory Technician,2,0.174,Rendah,"YearsAtCompany, NumCompaniesWorked, JobRole_Laboratory Technician",No
+EMP-FDF3657E41,Sales,Sales Executive,3,0.307,Rendah,"BusinessTravel_Travel_Frequently, EnvironmentSatisfaction, Department_Sales",No
+EMP-3F1844F613,Research & Development,Manufacturing Director,2,0.01,Rendah,"EducationField_Technical Degree, RelationshipSatisfaction, TrainingTimesLastYear",No
+EMP-1A7EA703B9,Research & Development,Manufacturing Director,2,0.238,Rendah,"YearsWithCurrManager, YearsInCurrentRole, JobInvolvement",No
+EMP-1B9F65BF34,Research & Development,Research Scientist,1,0.742,Tinggi,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-FF31B33121,Sales,Sales Executive,3,0.187,Rendah,"NumCompaniesWorked, YearsAtCompany, RelationshipSatisfaction",No
+EMP-22B26E4B8D,Sales,Sales Representative,1,0.553,Sedang,"JobRole_Sales Representative, BusinessTravel_Travel_Frequently, NumCompaniesWorked",No
+EMP-DF01D50AB8,Research & Development,Research Scientist,1,0.112,Rendah,"TotalWorkingYears, DistanceFromHome, RelationshipSatisfaction",No
+EMP-F360545BBB,Research & Development,Research Scientist,1,0.107,Rendah,"NumCompaniesWorked, WorkLifeBalance, TrainingTimesLastYear",No
+EMP-045446ABFB,Research & Development,Research Scientist,1,0.345,Rendah,"WorkLifeBalance, DistanceFromHome, YearsWithCurrManager",No
+EMP-A945004B92,Research & Development,Healthcare Representative,3,0.116,Rendah,"OverTime_Yes, DistanceFromHome, WorkLifeBalance",No
+EMP-BB6246AE50,Research & Development,Research Scientist,1,0.25,Rendah,"OverTime_Yes, TotalWorkingYears, YearsWithCurrManager",No
+EMP-FAC2B24432,Research & Development,Manager,5,0.073,Rendah,"YearsSinceLastPromotion, JobSatisfaction, JobLevel",No
+EMP-9464117C4D,Research & Development,Research Scientist,1,0.152,Rendah,"EnvironmentSatisfaction, RelationshipSatisfaction, MonthlyIncome",No
+EMP-B7E53E1B50,Sales,Sales Executive,3,0.155,Rendah,"YearsSinceLastPromotion, YearsAtCompany, EnvironmentSatisfaction",No
+EMP-9F79A3191A,Sales,Sales Executive,2,0.229,Rendah,"EnvironmentSatisfaction, JobInvolvement, Department_Sales",No
+EMP-2D679C0071,Research & Development,Research Scientist,1,0.328,Rendah,"RelationshipSatisfaction, MonthlyIncome, PerformanceRating",No
+EMP-48F0D3DDE3,Research & Development,Research Scientist,1,0.781,Tinggi,"OverTime_Yes, EducationField_Technical Degree, YearsWithCurrManager",No
+EMP-3B9DD93B84,Sales,Sales Representative,1,0.933,Tinggi,"JobInvolvement, JobRole_Sales Representative, JobSatisfaction",Yes
+EMP-DC54F52D06,Research & Development,Laboratory Technician,1,0.844,Tinggi,"YearsSinceLastPromotion, BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician",No
+EMP-1BECCCD1B1,Research & Development,Laboratory Technician,2,0.072,Rendah,"JobSatisfaction, YearsSinceLastPromotion, JobRole_Laboratory Technician",No
+EMP-F9F1EEE22E,Sales,Sales Executive,2,0.409,Sedang,"OverTime_Yes, JobSatisfaction, RelationshipSatisfaction",No
+EMP-B9CF581717,Research & Development,Research Scientist,1,0.22,Rendah,"OverTime_Yes, JobSatisfaction, YearsWithCurrManager",No
+EMP-3FB1FDEC32,Research & Development,Research Scientist,1,0.216,Rendah,"YearsInCurrentRole, RelationshipSatisfaction, TotalWorkingYears",No
+EMP-4E1FD728E7,Research & Development,Laboratory Technician,1,0.651,Sedang,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",Yes
+EMP-1B14A275B0,Sales,Sales Executive,3,0.175,Rendah,"YearsSinceLastPromotion, YearsAtCompany, JobSatisfaction",No
+EMP-E284F94DED,Research & Development,Laboratory Technician,1,0.288,Rendah,"JobRole_Laboratory Technician, YearsWithCurrManager, TotalWorkingYears",No
+EMP-157DFB9124,Research & Development,Research Scientist,1,0.56,Sedang,"OverTime_Yes, NumCompaniesWorked, TrainingTimesLastYear",No
+EMP-9AD437F32F,Research & Development,Research Scientist,1,0.297,Rendah,"DistanceFromHome, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-E85D58BCB5,Sales,Sales Representative,1,0.83,Tinggi,"OverTime_Yes, JobRole_Sales Representative, DistanceFromHome",Yes
+EMP-8890D85A6B,Research & Development,Laboratory Technician,1,0.273,Rendah,"JobRole_Laboratory Technician, JobInvolvement, YearsWithCurrManager",No
+EMP-C69599F64A,Research & Development,Manufacturing Director,2,0.033,Rendah,"JobSatisfaction, YearsInCurrentRole, TotalWorkingYears",No
+EMP-2ECE4C2181,Research & Development,Research Scientist,1,0.038,Rendah,"JobSatisfaction, MonthlyIncome, DistanceFromHome",No
+EMP-D119E10C93,Research & Development,Manager,5,0.049,Rendah,"YearsAtCompany, YearsSinceLastPromotion, JobLevel",No
+EMP-1CA06A6121,Research & Development,Research Director,5,0.014,Rendah,"YearsAtCompany, NumCompaniesWorked, JobSatisfaction",No
+EMP-4E5312F578,Research & Development,Manufacturing Director,2,0.054,Rendah,"BusinessTravel_Travel_Frequently, JobInvolvement, YearsAtCompany",No
+EMP-8DB5C234B4,Research & Development,Healthcare Representative,4,0.013,Rendah,"YearsWithCurrManager, JobSatisfaction, EducationField_Life Sciences",No
+EMP-7BD53AD938,Research & Development,Manager,5,0.057,Rendah,"YearsAtCompany, YearsSinceLastPromotion, RelationshipSatisfaction",No
+EMP-859F219FEF,Research & Development,Research Scientist,1,0.12,Rendah,"MonthlyIncome, JobSatisfaction, WorkLifeBalance",No
+EMP-92EA6EC88D,Research & Development,Manufacturing Director,2,0.891,Tinggi,"OverTime_Yes, YearsInCurrentRole, DistanceFromHome",Yes
+EMP-EF8A9349A5,Research & Development,Research Scientist,1,0.011,Rendah,"YearsWithCurrManager, MonthlyIncome, NumCompaniesWorked",No
+EMP-04AEDEE91F,Research & Development,Manager,4,0.154,Rendah,"YearsSinceLastPromotion, YearsAtCompany, NumCompaniesWorked",No
+EMP-E66285111C,Research & Development,Research Scientist,1,0.605,Sedang,"OverTime_Yes, JobSatisfaction, DistanceFromHome",No
+EMP-EF2E91BD1C,Research & Development,Laboratory Technician,2,0.743,Tinggi,"BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician, NumCompaniesWorked",No
+EMP-5567B3FA4F,Research & Development,Manufacturing Director,2,0.01,Rendah,"DistanceFromHome, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-5F182AC240,Research & Development,Manufacturing Director,2,0.217,Rendah,"NumCompaniesWorked, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-4C91F96BC3,Research & Development,Manufacturing Director,2,0.084,Rendah,"DistanceFromHome, EducationField_Technical Degree, WorkLifeBalance",No
+EMP-E80D01DF8A,Research & Development,Manufacturing Director,2,0.844,Tinggi,"JobSatisfaction, BusinessTravel_Travel_Frequently, YearsWithCurrManager",No
+EMP-39D176E9D5,Research & Development,Manufacturing Director,2,0.014,Rendah,"OverTime_Yes, TrainingTimesLastYear, RelationshipSatisfaction",No
+EMP-D55CE33183,Research & Development,Research Scientist,1,0.325,Rendah,"OverTime_Yes, BusinessTravel_Travel_Frequently, YearsWithCurrManager",No
+EMP-6B963F22FC,Research & Development,Laboratory Technician,2,0.763,Tinggi,"OverTime_Yes, NumCompaniesWorked, JobRole_Laboratory Technician",No
+EMP-75D6B495FB,Research & Development,Healthcare Representative,2,0.775,Tinggi,"OverTime_Yes, DistanceFromHome, NumCompaniesWorked",Yes
+EMP-D154A53E8B,Sales,Sales Executive,3,0.067,Rendah,"DistanceFromHome, YearsAtCompany, EnvironmentSatisfaction",Yes
+EMP-34A93BA335,Research & Development,Research Scientist,1,0.413,Sedang,"OverTime_Yes, RelationshipSatisfaction, TotalWorkingYears",No
+EMP-556381C41F,Research & Development,Laboratory Technician,1,0.667,Sedang,"BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician, YearsInCurrentRole",No
+EMP-4D12704C6A,Research & Development,Healthcare Representative,2,0.099,Rendah,"NumCompaniesWorked, WorkLifeBalance, JobInvolvement",No
+EMP-9FB8A1EE9C,Research & Development,Healthcare Representative,3,0.034,Rendah,"NumCompaniesWorked, JobSatisfaction, YearsInCurrentRole",No
+EMP-40A867FDA0,Sales,Sales Executive,3,0.221,Rendah,"YearsSinceLastPromotion, JobInvolvement, YearsAtCompany",Yes
+EMP-4487266658,Research & Development,Manufacturing Director,3,0.072,Rendah,"YearsSinceLastPromotion, YearsAtCompany, JobInvolvement",No
+EMP-DFA81611C3,Sales,Sales Executive,2,0.181,Rendah,"BusinessTravel_Travel_Frequently, DistanceFromHome, Department_Sales",No
+EMP-E57B33B252,Research & Development,Research Director,3,0.062,Rendah,"WorkLifeBalance, NumCompaniesWorked, JobInvolvement",No
+EMP-0E73CB16B9,Research & Development,Research Scientist,1,0.643,Sedang,"OverTime_Yes, JobSatisfaction, EducationField_Technical Degree",Yes
+EMP-B4C75033C2,Sales,Manager,3,0.168,Rendah,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-6ED99D267C,Sales,Sales Executive,2,0.918,Tinggi,"DistanceFromHome, JobSatisfaction, BusinessTravel_Travel_Frequently",Yes
+EMP-5094DFCD5F,Research & Development,Research Scientist,1,0.405,Sedang,"EducationField_Technical Degree, TrainingTimesLastYear, YearsInCurrentRole",Yes
+EMP-654858A94F,Sales,Sales Executive,3,0.215,Rendah,"YearsSinceLastPromotion, YearsAtCompany, NumCompaniesWorked",No
+EMP-45E69FB75D,Sales,Sales Executive,2,0.058,Rendah,"JobSatisfaction, YearsInCurrentRole, Department_Sales",No
+EMP-281061A629,Research & Development,Laboratory Technician,2,0.239,Rendah,"NumCompaniesWorked, YearsAtCompany, JobRole_Laboratory Technician",No
+EMP-F6B8D53049,Research & Development,Research Scientist,1,0.269,Rendah,"NumCompaniesWorked, YearsWithCurrManager, JobInvolvement",No
+EMP-A9203B4525,Research & Development,Research Director,3,0.136,Rendah,"OverTime_Yes, BusinessTravel_Travel_Frequently, TrainingTimesLastYear",No
+EMP-AA17CCE19E,Sales,Sales Executive,3,0.03,Rendah,"YearsAtCompany, EnvironmentSatisfaction, YearsSinceLastPromotion",No
+EMP-0900D7C4CA,Research & Development,Manufacturing Director,2,0.021,Rendah,"JobInvolvement, TotalWorkingYears, EducationField_Life Sciences",No
+EMP-3BFEEA6899,Research & Development,Research Scientist,1,0.097,Rendah,"YearsWithCurrManager, YearsInCurrentRole, RelationshipSatisfaction",No
+EMP-58CA920753,Sales,Sales Representative,1,0.315,Rendah,"EnvironmentSatisfaction, JobRole_Sales Representative, BusinessTravel_Travel_Frequently",No
+EMP-313D4C6056,Sales,Sales Executive,3,0.181,Rendah,"BusinessTravel_Travel_Frequently, YearsWithCurrManager, YearsAtCompany",No
+EMP-5E70C0B984,Sales,Sales Executive,3,0.238,Rendah,"BusinessTravel_Travel_Frequently, RelationshipSatisfaction, YearsAtCompany",No
+EMP-43DF229484,Research & Development,Research Scientist,1,0.831,Tinggi,"OverTime_Yes, YearsWithCurrManager, JobInvolvement",Yes
+EMP-0BE3064E70,Research & Development,Laboratory Technician,1,0.528,Sedang,"NumCompaniesWorked, JobRole_Laboratory Technician, JobInvolvement",No
+EMP-4927BEC1F6,Research & Development,Manager,5,0.042,Rendah,"YearsAtCompany, YearsSinceLastPromotion, EducationField_Technical Degree",No
+EMP-EC2D39B6E8,Human Resources,Human Resources,1,0.425,Sedang,"NumCompaniesWorked, YearsWithCurrManager, JobRole_Human Resources",No
+EMP-C5C48B2032,Sales,Manager,5,0.004,Rendah,"YearsInCurrentRole, Department_Sales, WorkLifeBalance",No
+EMP-E416C2378B,Research & Development,Laboratory Technician,1,0.712,Tinggi,"OverTime_Yes, JobRole_Laboratory Technician, WorkLifeBalance",Yes
+EMP-19DCA1B8ED,Sales,Manager,4,0.049,Rendah,"OverTime_Yes, YearsAtCompany, NumCompaniesWorked",No
+EMP-BD8A4BDD98,Research & Development,Laboratory Technician,1,0.383,Sedang,"NumCompaniesWorked, EnvironmentSatisfaction, JobSatisfaction",Yes
+EMP-55862FFB66,Sales,Manager,5,0.713,Tinggi,"YearsAtCompany, YearsSinceLastPromotion, OverTime_Yes",No
+EMP-51D9F2BD42,Sales,Sales Representative,1,0.407,Sedang,"JobRole_Sales Representative, RelationshipSatisfaction, YearsWithCurrManager",No
+EMP-3794DA985C,Research & Development,Laboratory Technician,1,0.765,Tinggi,"OverTime_Yes, JobRole_Laboratory Technician, WorkLifeBalance",Yes
+EMP-3BB5F7A596,Research & Development,Laboratory Technician,1,0.218,Rendah,"NumCompaniesWorked, JobRole_Laboratory Technician, TrainingTimesLastYear",No
+EMP-C8AA269BF1,Sales,Sales Executive,2,0.109,Rendah,"DistanceFromHome, RelationshipSatisfaction, TotalWorkingYears",No
+EMP-0D16912D07,Research & Development,Research Scientist,2,0.245,Rendah,"JobSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-91C5E9A995,Research & Development,Research Scientist,2,0.289,Rendah,"EnvironmentSatisfaction, DistanceFromHome, EducationField_Technical Degree",No
+EMP-9C4315CCB1,Research & Development,Manager,5,0.04,Rendah,"YearsAtCompany, YearsInCurrentRole, PercentSalaryHike",No
+EMP-715FC19E14,Research & Development,Research Director,3,0.279,Rendah,"NumCompaniesWorked, BusinessTravel_Travel_Frequently, RelationshipSatisfaction",No
+EMP-77549B6AAA,Research & Development,Research Scientist,1,0.113,Rendah,"TotalWorkingYears, JobInvolvement, YearsWithCurrManager",No
+EMP-BA1AE45B8A,Research & Development,Manufacturing Director,2,0.237,Rendah,"JobSatisfaction, NumCompaniesWorked, YearsSinceLastPromotion",No
+EMP-2A41D15467,Research & Development,Research Scientist,1,0.272,Rendah,"JobSatisfaction, YearsInCurrentRole, RelationshipSatisfaction",No
+EMP-F9A22D3B54,Research & Development,Manufacturing Director,2,0.291,Rendah,"EnvironmentSatisfaction, BusinessTravel_Travel_Frequently, TrainingTimesLastYear",No
+EMP-6CE4EF1A66,Research & Development,Manufacturing Director,3,0.236,Rendah,"EnvironmentSatisfaction, BusinessTravel_Travel_Frequently, YearsWithCurrManager",Yes
+EMP-124A6EAD5A,Research & Development,Healthcare Representative,3,0.5,Sedang,"YearsSinceLastPromotion, YearsAtCompany, BusinessTravel_Travel_Frequently",No
+EMP-B697692247,Research & Development,Research Scientist,1,0.187,Rendah,"RelationshipSatisfaction, TrainingTimesLastYear, MonthlyIncome",No
+EMP-03D413A567,Research & Development,Research Scientist,2,0.499,Sedang,"OverTime_Yes, JobSatisfaction, TrainingTimesLastYear",No
+EMP-6CFDC82783,Sales,Sales Executive,2,0.092,Rendah,"DistanceFromHome, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-B7618DEDCC,Research & Development,Manufacturing Director,2,0.113,Rendah,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-FED89EBE97,Research & Development,Laboratory Technician,1,0.453,Sedang,"OverTime_Yes, YearsSinceLastPromotion, JobSatisfaction",No
+EMP-AD5E76EF0E,Research & Development,Research Director,5,0.01,Rendah,"YearsAtCompany, EnvironmentSatisfaction, JobLevel",No
+EMP-211A0C0071,Research & Development,Research Scientist,1,0.205,Rendah,"YearsWithCurrManager, YearsInCurrentRole, TrainingTimesLastYear",No
+EMP-A57EAA7C36,Research & Development,Laboratory Technician,1,0.804,Tinggi,"DistanceFromHome, BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician",Yes
+EMP-8164B840A5,Research & Development,Laboratory Technician,1,0.616,Sedang,"BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician, WorkLifeBalance",No
+EMP-878D32E458,Sales,Sales Executive,2,0.048,Rendah,"YearsSinceLastPromotion, TrainingTimesLastYear, JobInvolvement",No
+EMP-B04E7A8678,Research & Development,Laboratory Technician,2,0.631,Sedang,"JobSatisfaction, JobRole_Laboratory Technician, EducationField_Technical Degree",No
+EMP-974D1CEB57,Sales,Manager,4,0.814,Tinggi,"OverTime_Yes, JobInvolvement, YearsSinceLastPromotion",No
+EMP-8E6D105371,Research & Development,Laboratory Technician,1,0.653,Sedang,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-F12003E3E4,Sales,Sales Executive,2,0.501,Sedang,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-688FBBE0BB,Research & Development,Healthcare Representative,2,0.411,Sedang,"YearsSinceLastPromotion, YearsInCurrentRole, DistanceFromHome",No
+EMP-0567305231,Research & Development,Healthcare Representative,2,0.016,Rendah,"JobSatisfaction, EnvironmentSatisfaction, TotalWorkingYears",No
+EMP-0A7952C195,Research & Development,Healthcare Representative,4,0.171,Rendah,"YearsAtCompany, OverTime_Yes, DistanceFromHome",No
+EMP-3DDBA25E40,Research & Development,Laboratory Technician,1,0.065,Rendah,"YearsSinceLastPromotion, YearsAtCompany, JobRole_Laboratory Technician",No
+EMP-88DFFE3DBA,Research & Development,Manager,5,0.283,Rendah,"YearsAtCompany, OverTime_Yes, JobSatisfaction",No
+EMP-64999BC26B,Research & Development,Manager,3,0.393,Sedang,"OverTime_Yes, YearsSinceLastPromotion, DistanceFromHome",Yes
+EMP-68B08CDA93,Research & Development,Research Scientist,1,0.053,Rendah,"YearsInCurrentRole, TotalWorkingYears, MonthlyIncome",No
+EMP-EAFE746D65,Sales,Sales Executive,2,0.087,Rendah,"YearsWithCurrManager, Department_Sales, NumCompaniesWorked",No
+EMP-22C8FE7D91,Research & Development,Research Scientist,1,0.38,Sedang,"YearsWithCurrManager, TotalWorkingYears, RelationshipSatisfaction",No
+EMP-E0EA55914B,Research & Development,Research Director,3,0.042,Rendah,"OverTime_Yes, EnvironmentSatisfaction, RelationshipSatisfaction",No
+EMP-89DAA27387,Research & Development,Manager,3,0.2,Rendah,"NumCompaniesWorked, YearsSinceLastPromotion, DistanceFromHome",No
+EMP-DDE643300F,Sales,Sales Executive,2,0.618,Sedang,"OverTime_Yes, YearsSinceLastPromotion, EnvironmentSatisfaction",No
+EMP-15F78B908F,Research & Development,Manufacturing Director,2,0.072,Rendah,"BusinessTravel_Travel_Frequently, WorkLifeBalance, RelationshipSatisfaction",No
+EMP-E73CA74D07,Research & Development,Research Director,5,0.018,Rendah,"EnvironmentSatisfaction, RelationshipSatisfaction, YearsAtCompany",No
+EMP-79DA0DD6D2,Research & Development,Research Director,4,0.056,Rendah,"OverTime_Yes, WorkLifeBalance, YearsInCurrentRole",No
+EMP-61FC0E1C92,Sales,Sales Executive,2,0.129,Rendah,"YearsSinceLastPromotion, YearsAtCompany, EnvironmentSatisfaction",No
+EMP-E8983F8FB8,Sales,Sales Executive,2,0.19,Rendah,"BusinessTravel_Travel_Frequently, RelationshipSatisfaction, YearsAtCompany",No
+EMP-EA8155FD22,Research & Development,Laboratory Technician,2,0.351,Sedang,"OverTime_Yes, JobRole_Laboratory Technician, EducationField_Technical Degree",No
+EMP-2CB6F315EE,Research & Development,Healthcare Representative,2,0.901,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, JobSatisfaction",No
+EMP-EFF3FE18C5,Research & Development,Research Scientist,1,0.073,Rendah,"YearsAtCompany, YearsSinceLastPromotion, MonthlyIncome",No
+EMP-ADCE39CD59,Research & Development,Laboratory Technician,1,0.699,Tinggi,"OverTime_Yes, BusinessTravel_Travel_Frequently, YearsWithCurrManager",Yes
+EMP-F0782DDC66,Research & Development,Healthcare Representative,2,0.171,Rendah,"NumCompaniesWorked, DistanceFromHome, YearsWithCurrManager",No
+EMP-C5E107173D,Research & Development,Laboratory Technician,1,0.846,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, JobRole_Laboratory Technician",Yes
+EMP-009721BA18,Research & Development,Research Scientist,1,0.074,Rendah,"YearsWithCurrManager, TotalWorkingYears, MonthlyIncome",No
+EMP-2EE7885FE7,Research & Development,Research Director,5,0.744,Tinggi,"OverTime_Yes, NumCompaniesWorked, JobSatisfaction",No
+EMP-229C3D906D,Research & Development,Research Scientist,2,0.806,Tinggi,"YearsSinceLastPromotion, YearsInCurrentRole, EducationField_Technical Degree",No
+EMP-7066D3DA28,Sales,Sales Representative,1,0.462,Sedang,"JobRole_Sales Representative, BusinessTravel_Travel_Frequently, TotalWorkingYears",No
+EMP-8313F80338,Sales,Sales Executive,2,0.926,Tinggi,"OverTime_Yes, YearsSinceLastPromotion, TrainingTimesLastYear",Yes
+EMP-43226E1652,Research & Development,Research Scientist,1,0.664,Sedang,"OverTime_Yes, BusinessTravel_Travel_Frequently, TotalWorkingYears",No
+EMP-4E3D80B303,Sales,Sales Executive,4,0.664,Sedang,"YearsAtCompany, DistanceFromHome, BusinessTravel_Travel_Frequently",No
+EMP-66EEF53558,Research & Development,Laboratory Technician,1,0.519,Sedang,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",Yes
+EMP-C507CDC15C,Sales,Sales Executive,3,0.245,Rendah,"YearsSinceLastPromotion, YearsAtCompany, JobSatisfaction",No
+EMP-CA17C84631,Research & Development,Laboratory Technician,1,0.219,Rendah,"BusinessTravel_Travel_Frequently, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-708CBC8AFD,Research & Development,Manufacturing Director,2,0.135,Rendah,"JobInvolvement, YearsInCurrentRole, NumCompaniesWorked",No
+EMP-7B60F6295C,Sales,Manager,4,0.085,Rendah,"YearsAtCompany, JobSatisfaction, Department_Sales",No
+EMP-DA8ACCA15D,Sales,Sales Representative,1,0.726,Tinggi,"JobRole_Sales Representative, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-06BEAC6894,Research & Development,Healthcare Representative,2,0.186,Rendah,"JobSatisfaction, EnvironmentSatisfaction, DistanceFromHome",No
+EMP-1ED505FE87,Sales,Sales Executive,2,0.43,Sedang,"YearsSinceLastPromotion, EducationField_Technical Degree, EnvironmentSatisfaction",No
+EMP-C78F39AA7D,Research & Development,Healthcare Representative,3,0.006,Rendah,"YearsAtCompany, RelationshipSatisfaction, WorkLifeBalance",No
+EMP-69E9D5EA64,Research & Development,Laboratory Technician,2,0.114,Rendah,"NumCompaniesWorked, JobRole_Laboratory Technician, DistanceFromHome",No
+EMP-4CE82ECFC7,Sales,Sales Executive,2,0.115,Rendah,"YearsAtCompany, JobInvolvement, YearsSinceLastPromotion",No
+EMP-8C730E5352,Research & Development,Research Director,3,0.181,Rendah,"EnvironmentSatisfaction, DistanceFromHome, YearsWithCurrManager",No
+EMP-4A4FCCED4A,Research & Development,Healthcare Representative,2,0.143,Rendah,"OverTime_Yes, JobInvolvement, YearsWithCurrManager",No
+EMP-3434481B31,Research & Development,Research Scientist,1,0.475,Sedang,"OverTime_Yes, EducationField_Technical Degree, YearsInCurrentRole",No
+EMP-F33516ED43,Human Resources,Human Resources,2,0.851,Tinggi,"EnvironmentSatisfaction, JobSatisfaction, YearsWithCurrManager",No
+EMP-90913BBAD6,Research & Development,Laboratory Technician,3,0.602,Sedang,"YearsAtCompany, YearsSinceLastPromotion, EnvironmentSatisfaction",No
+EMP-E8EC5B6479,Research & Development,Research Scientist,1,0.316,Rendah,"OverTime_Yes, WorkLifeBalance, TotalWorkingYears",No
+EMP-C99954E76C,Research & Development,Manager,3,0.225,Rendah,"YearsSinceLastPromotion, BusinessTravel_Travel_Frequently, NumCompaniesWorked",No
+EMP-6DB7D1EED1,Research & Development,Manager,4,0.579,Sedang,"YearsAtCompany, YearsSinceLastPromotion, OverTime_Yes",No
+EMP-E478DD09BC,Research & Development,Laboratory Technician,1,0.122,Rendah,"BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician, RelationshipSatisfaction",No
+EMP-D90C1A7396,Research & Development,Healthcare Representative,4,0.417,Sedang,"OverTime_Yes, NumCompaniesWorked, EducationField_Technical Degree",No
+EMP-60EF916F60,Research & Development,Research Scientist,2,0.46,Sedang,"YearsSinceLastPromotion, RelationshipSatisfaction, JobInvolvement",Yes
+EMP-00E1EFBA52,Research & Development,Research Scientist,1,0.721,Tinggi,"OverTime_Yes, TotalWorkingYears, YearsWithCurrManager",No
+EMP-41D2AA949E,Sales,Sales Executive,2,0.88,Tinggi,"YearsSinceLastPromotion, OverTime_Yes, YearsAtCompany",No
+EMP-72B5E1EE94,Sales,Sales Executive,2,0.623,Sedang,"OverTime_Yes, RelationshipSatisfaction, TotalWorkingYears",No
+EMP-AAB0B83B0B,Sales,Sales Executive,2,0.021,Rendah,"Department_Sales, NumCompaniesWorked, EducationField_Life Sciences",No
+EMP-31B5D48880,Research & Development,Research Scientist,2,0.206,Rendah,"NumCompaniesWorked, EnvironmentSatisfaction, TrainingTimesLastYear",No
+EMP-25588DE8C6,Research & Development,Research Scientist,1,0.847,Tinggi,"OverTime_Yes, JobInvolvement, EnvironmentSatisfaction",Yes
+EMP-6DACCF3563,Research & Development,Research Scientist,2,0.029,Rendah,"DistanceFromHome, YearsAtCompany, EducationField_Life Sciences",No
+EMP-083C0E949F,Research & Development,Manufacturing Director,3,0.108,Rendah,"YearsSinceLastPromotion, BusinessTravel_Travel_Frequently, RelationshipSatisfaction",No
+EMP-72336EAE7F,Research & Development,Manager,5,0.537,Sedang,"YearsSinceLastPromotion, YearsAtCompany, BusinessTravel_Travel_Frequently",No
+EMP-7E3F533A5D,Sales,Sales Executive,2,0.444,Sedang,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-0175B73A72,Sales,Sales Executive,2,0.596,Sedang,"BusinessTravel_Travel_Frequently, YearsWithCurrManager, JobInvolvement",No
+EMP-72ABCFE9CE,Research & Development,Research Director,5,0.032,Rendah,"YearsWithCurrManager, YearsInCurrentRole, NumCompaniesWorked",No
+EMP-DA999E73F5,Research & Development,Laboratory Technician,2,0.228,Rendah,"BusinessTravel_Travel_Frequently, YearsWithCurrManager, JobRole_Laboratory Technician",No
+EMP-86C82837DD,Sales,Sales Executive,2,0.424,Sedang,"OverTime_Yes, TrainingTimesLastYear, JobSatisfaction",No
+EMP-7F19C5B794,Research & Development,Research Scientist,2,0.212,Rendah,"BusinessTravel_Travel_Frequently, DistanceFromHome, WorkLifeBalance",No
+EMP-3A00DC4787,Research & Development,Healthcare Representative,3,0.292,Rendah,"NumCompaniesWorked, JobSatisfaction, YearsWithCurrManager",No
+EMP-043086D60C,Research & Development,Research Scientist,2,0.194,Rendah,"YearsSinceLastPromotion, NumCompaniesWorked, RelationshipSatisfaction",No
+EMP-4E921178C7,Sales,Sales Executive,2,0.579,Sedang,"OverTime_Yes, JobInvolvement, YearsWithCurrManager",No
+EMP-8F8B843933,Research & Development,Laboratory Technician,1,0.828,Tinggi,"OverTime_Yes, JobInvolvement, JobSatisfaction",Yes
+EMP-FEFACB742D,Research & Development,Laboratory Technician,1,0.603,Sedang,"JobRole_Laboratory Technician, JobInvolvement, TotalWorkingYears",No
+EMP-6583B2FDED,Sales,Sales Executive,2,0.099,Rendah,"JobInvolvement, YearsAtCompany, YearsWithCurrManager",No
+EMP-B0B4D38878,Sales,Sales Executive,2,0.216,Rendah,"RelationshipSatisfaction, EnvironmentSatisfaction, JobSatisfaction",No
+EMP-75467702BB,Research & Development,Manufacturing Director,2,0.071,Rendah,"NumCompaniesWorked, YearsInCurrentRole, WorkLifeBalance",No
+EMP-68A6D04FF8,Research & Development,Research Director,3,0.052,Rendah,"OverTime_Yes, YearsAtCompany, JobInvolvement",No
+EMP-DA33507AB8,Research & Development,Manufacturing Director,3,0.289,Rendah,"OverTime_Yes, YearsAtCompany, YearsSinceLastPromotion",No
+EMP-363B45BB92,Sales,Sales Executive,2,0.311,Rendah,"OverTime_Yes, RelationshipSatisfaction, JobInvolvement",No
+EMP-310E376734,Research & Development,Manufacturing Director,3,0.135,Rendah,"YearsAtCompany, EducationField_Technical Degree, JobSatisfaction",No
+EMP-E7664E1B52,Research & Development,Research Scientist,1,0.211,Rendah,"DistanceFromHome, TotalWorkingYears, YearsWithCurrManager",No
+EMP-49002B575A,Research & Development,Manufacturing Director,2,0.704,Tinggi,"OverTime_Yes, NumCompaniesWorked, JobInvolvement",No
+EMP-9D7D0C35EB,Sales,Sales Representative,2,0.783,Tinggi,"JobRole_Sales Representative, BusinessTravel_Travel_Frequently, YearsWithCurrManager",No
+EMP-29EA5268D4,Research & Development,Research Director,4,0.221,Rendah,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-821C3FD933,Sales,Sales Executive,2,0.036,Rendah,"RelationshipSatisfaction, TotalWorkingYears, YearsWithCurrManager",No
+EMP-057D490549,Human Resources,Human Resources,1,0.483,Sedang,"OverTime_Yes, YearsWithCurrManager, EducationField_Technical Degree",No
+EMP-FC2963DF21,Research & Development,Laboratory Technician,1,0.186,Rendah,"YearsInCurrentRole, JobRole_Laboratory Technician, MonthlyIncome",No
+EMP-B3006327F4,Sales,Manager,3,0.504,Sedang,"DistanceFromHome, EnvironmentSatisfaction, YearsWithCurrManager",No
+EMP-6865287750,Research & Development,Research Scientist,2,0.387,Sedang,"OverTime_Yes, JobSatisfaction, YearsSinceLastPromotion",No
+EMP-DFFE5CE5C0,Sales,Sales Executive,2,0.819,Tinggi,"OverTime_Yes, NumCompaniesWorked, DistanceFromHome",No
+EMP-C18213E291,Sales,Sales Executive,2,0.12,Rendah,"YearsSinceLastPromotion, Department_Sales, TotalWorkingYears",No
+EMP-AAC8A11AE6,Research & Development,Healthcare Representative,2,0.149,Rendah,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-2F9D4BAB88,Sales,Sales Representative,1,0.995,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, JobRole_Sales Representative",Yes
+EMP-B78A7B56AD,Sales,Sales Executive,2,0.073,Rendah,"YearsWithCurrManager, YearsInCurrentRole, Department_Sales",No
+EMP-3AF81FE951,Sales,Sales Executive,3,0.268,Rendah,"EnvironmentSatisfaction, YearsAtCompany, BusinessTravel_Travel_Frequently",No
+EMP-639077EBE6,Research & Development,Healthcare Representative,2,0.026,Rendah,"YearsWithCurrManager, YearsInCurrentRole, PercentSalaryHike",No
+EMP-C907BAB514,Research & Development,Laboratory Technician,1,0.128,Rendah,"OverTime_Yes, JobRole_Laboratory Technician, MonthlyIncome",No
+EMP-120EA58E12,Sales,Sales Representative,1,0.621,Sedang,"EnvironmentSatisfaction, JobRole_Sales Representative, TotalWorkingYears",No
+EMP-DC7B5864CE,Sales,Sales Representative,1,0.88,Tinggi,"OverTime_Yes, JobRole_Sales Representative, YearsWithCurrManager",Yes
+EMP-A8AF98D859,Research & Development,Laboratory Technician,1,0.336,Rendah,"JobSatisfaction, JobRole_Laboratory Technician, NumCompaniesWorked",No
+EMP-9141C7C0BB,Research & Development,Manufacturing Director,2,0.057,Rendah,"YearsWithCurrManager, YearsInCurrentRole, TotalWorkingYears",No
+EMP-822739246A,Sales,Sales Executive,2,0.525,Sedang,"YearsSinceLastPromotion, EnvironmentSatisfaction, BusinessTravel_Travel_Frequently",Yes
+EMP-1B1B20DFB8,Research & Development,Healthcare Representative,3,0.294,Rendah,"EducationField_Technical Degree, NumCompaniesWorked, JobInvolvement",No
+EMP-C06FD3C2EB,Sales,Sales Executive,2,0.797,Tinggi,"OverTime_Yes, YearsWithCurrManager, DistanceFromHome",Yes
+EMP-6271D0D5D9,Research & Development,Research Scientist,1,0.659,Sedang,"OverTime_Yes, TotalWorkingYears, JobInvolvement",No
+EMP-14D41369BD,Sales,Sales Representative,1,0.595,Sedang,"JobRole_Sales Representative, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-EF3761A44D,Research & Development,Research Scientist,1,0.462,Sedang,"NumCompaniesWorked, DistanceFromHome, YearsWithCurrManager",No
+EMP-E3621C1B69,Research & Development,Healthcare Representative,2,0.369,Sedang,"NumCompaniesWorked, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-6694D4D259,Research & Development,Laboratory Technician,1,0.18,Rendah,"JobRole_Laboratory Technician, YearsInCurrentRole, TotalWorkingYears",No
+EMP-85D10720E8,Sales,Sales Executive,2,0.157,Rendah,"TrainingTimesLastYear, EnvironmentSatisfaction, Department_Sales",No
+EMP-CEC7478751,Research & Development,Healthcare Representative,3,0.39,Sedang,"NumCompaniesWorked, YearsWithCurrManager, JobInvolvement",No
+EMP-007E15534D,Sales,Sales Executive,2,0.062,Rendah,"Department_Sales, WorkLifeBalance, NumCompaniesWorked",No
+EMP-D8543533B3,Research & Development,Research Scientist,1,0.079,Rendah,"YearsWithCurrManager, YearsInCurrentRole, MonthlyIncome",No
+EMP-633333CBE0,Sales,Sales Executive,2,0.874,Tinggi,"OverTime_Yes, NumCompaniesWorked, EnvironmentSatisfaction",Yes
+EMP-DAE76960D2,Research & Development,Manager,4,0.036,Rendah,"OverTime_Yes, YearsWithCurrManager, TrainingTimesLastYear",No
+EMP-CD15CA9B32,Sales,Sales Executive,2,0.355,Sedang,"OverTime_Yes, YearsInCurrentRole, TotalWorkingYears",No
+EMP-58EB85AB17,Sales,Sales Representative,1,0.751,Tinggi,"JobRole_Sales Representative, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-49EDB7122B,Research & Development,Research Scientist,1,0.575,Sedang,"JobSatisfaction, BusinessTravel_Travel_Frequently, EducationField_Technical Degree",Yes
+EMP-BDFA57DD69,Research & Development,Research Scientist,1,0.389,Sedang,"EnvironmentSatisfaction, YearsInCurrentRole, TotalWorkingYears",No
+EMP-E6DF287BC1,Sales,Sales Executive,3,0.56,Sedang,"YearsSinceLastPromotion, YearsWithCurrManager, JobInvolvement",No
+EMP-A779A36E9F,Research & Development,Research Scientist,1,0.945,Tinggi,"OverTime_Yes, NumCompaniesWorked, BusinessTravel_Travel_Frequently",Yes
+EMP-16F5B19CF3,Research & Development,Laboratory Technician,1,0.226,Rendah,"YearsSinceLastPromotion, YearsAtCompany, JobSatisfaction",No
+EMP-EFE7337AE1,Sales,Sales Executive,2,0.101,Rendah,"NumCompaniesWorked, JobSatisfaction, Department_Sales",No
+EMP-826D52AF26,Research & Development,Laboratory Technician,1,0.249,Rendah,"JobSatisfaction, JobRole_Laboratory Technician, YearsWithCurrManager",No
+EMP-308C82A86C,Research & Development,Manufacturing Director,2,0.638,Sedang,"OverTime_Yes, YearsInCurrentRole, YearsWithCurrManager",No
+EMP-3ED634CA77,Research & Development,Research Director,4,0.091,Rendah,"YearsAtCompany, EnvironmentSatisfaction, JobInvolvement",No
+EMP-2CA47B5907,Research & Development,Laboratory Technician,2,0.303,Rendah,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",No
+EMP-D1320BE6EF,Research & Development,Research Director,5,0.175,Rendah,"EnvironmentSatisfaction, JobSatisfaction, YearsWithCurrManager",No
+EMP-8DB2DC998B,Sales,Sales Executive,2,0.244,Rendah,"NumCompaniesWorked, RelationshipSatisfaction, YearsWithCurrManager",No
+EMP-44F344909A,Research & Development,Manufacturing Director,2,0.109,Rendah,"YearsAtCompany, JobSatisfaction, WorkLifeBalance",No
+EMP-788D32E11E,Research & Development,Laboratory Technician,1,0.627,Sedang,"NumCompaniesWorked, BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician",No
+EMP-197FB161F6,Research & Development,Healthcare Representative,2,0.209,Rendah,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-161D3D3294,Sales,Sales Executive,2,0.763,Tinggi,"OverTime_Yes, JobInvolvement, TotalWorkingYears",No
+EMP-B77465C292,Research & Development,Research Scientist,2,0.515,Sedang,"YearsSinceLastPromotion, OverTime_Yes, YearsAtCompany",No
+EMP-3A1AD9ADA5,Research & Development,Laboratory Technician,1,0.504,Sedang,"JobSatisfaction, JobRole_Laboratory Technician, JobInvolvement",No
+EMP-85D7BC3537,Research & Development,Manager,5,0.136,Rendah,"YearsAtCompany, OverTime_Yes, BusinessTravel_Travel_Frequently",No
+EMP-5B8F318E7E,Sales,Sales Executive,4,0.106,Rendah,"NumCompaniesWorked, YearsSinceLastPromotion, JobSatisfaction",No
+EMP-0527907DDD,Sales,Sales Executive,2,0.614,Sedang,"EducationField_Technical Degree, YearsSinceLastPromotion, EnvironmentSatisfaction",No
+EMP-A659C7117A,Sales,Sales Executive,3,0.143,Rendah,"JobSatisfaction, YearsAtCompany, EnvironmentSatisfaction",No
+EMP-10D8FD6EAA,Research & Development,Laboratory Technician,2,0.31,Rendah,"JobSatisfaction, YearsInCurrentRole, JobRole_Laboratory Technician",No
+EMP-68BCDDB50E,Research & Development,Laboratory Technician,1,0.466,Sedang,"EnvironmentSatisfaction, JobSatisfaction, JobRole_Laboratory Technician",Yes
+EMP-E5DD7DBD3D,Research & Development,Manufacturing Director,3,0.113,Rendah,"OverTime_Yes, JobInvolvement, EducationField_Life Sciences",No
+EMP-B0D1E3FD80,Research & Development,Research Scientist,1,0.091,Rendah,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-8896B68BBE,Research & Development,Manager,4,0.012,Rendah,"WorkLifeBalance, YearsInCurrentRole, TrainingTimesLastYear",No
+EMP-40226F61CA,Research & Development,Research Scientist,2,0.422,Sedang,"DistanceFromHome, EnvironmentSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-852EA52826,Research & Development,Manufacturing Director,2,0.217,Rendah,"JobInvolvement, YearsWithCurrManager, PerformanceRating",No
+EMP-167A3C04BF,Research & Development,Manager,5,0.326,Rendah,"YearsAtCompany, YearsSinceLastPromotion, EnvironmentSatisfaction",No
+EMP-980F8B6A76,Research & Development,Manufacturing Director,2,0.021,Rendah,"DistanceFromHome, YearsAtCompany, WorkLifeBalance",No
+EMP-DE29C19A68,Research & Development,Healthcare Representative,2,0.078,Rendah,"DistanceFromHome, BusinessTravel_Travel_Frequently, EducationField_Technical Degree",No
+EMP-158B5D54E7,Sales,Sales Representative,1,0.961,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, JobRole_Sales Representative",Yes
+EMP-DB74942A0F,Sales,Sales Representative,1,0.385,Sedang,"JobInvolvement, JobRole_Sales Representative, BusinessTravel_Travel_Frequently",Yes
+EMP-556BC67113,Research & Development,Laboratory Technician,1,0.668,Sedang,"OverTime_Yes, BusinessTravel_Travel_Frequently, YearsWithCurrManager",No
+EMP-D065271AC0,Sales,Manager,5,0.005,Rendah,"YearsAtCompany, Department_Sales, JobLevel",No
+EMP-B3149A3F34,Research & Development,Research Scientist,1,0.213,Rendah,"EnvironmentSatisfaction, DistanceFromHome, WorkLifeBalance",No
+EMP-5803BD5D17,Research & Development,Laboratory Technician,1,0.156,Rendah,"JobRole_Laboratory Technician, WorkLifeBalance, MonthlyIncome",No
+EMP-C00176165D,Research & Development,Research Director,3,0.067,Rendah,"JobInvolvement, YearsAtCompany, YearsInCurrentRole",No
+EMP-F62172A294,Research & Development,Research Scientist,1,0.594,Sedang,"DistanceFromHome, EducationField_Technical Degree, YearsWithCurrManager",Yes
+EMP-AC8DB79014,Human Resources,Human Resources,1,0.751,Tinggi,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-E6B1892CC1,Sales,Sales Executive,3,0.178,Rendah,"YearsSinceLastPromotion, JobSatisfaction, DistanceFromHome",No
+EMP-1A85E0D72B,Sales,Manager,4,0.227,Rendah,"DistanceFromHome, EnvironmentSatisfaction, YearsWithCurrManager",No
+EMP-0EFFC4D7EC,Research & Development,Manager,4,0.647,Sedang,"YearsAtCompany, YearsSinceLastPromotion, DistanceFromHome",No
+EMP-0515CE6FAD,Research & Development,Laboratory Technician,1,0.188,Rendah,"YearsSinceLastPromotion, JobRole_Laboratory Technician, YearsAtCompany",No
+EMP-01FA86FFC6,Sales,Sales Executive,3,0.47,Sedang,"YearsSinceLastPromotion, YearsAtCompany, DistanceFromHome",No
+EMP-06B8D02523,Research & Development,Manufacturing Director,2,0.072,Rendah,"EnvironmentSatisfaction, YearsInCurrentRole, NumCompaniesWorked",No
+EMP-EB9EFAEBC3,Research & Development,Research Director,4,0.173,Rendah,"EnvironmentSatisfaction, NumCompaniesWorked, WorkLifeBalance",No
+EMP-02AF9369BF,Research & Development,Laboratory Technician,1,0.593,Sedang,"JobInvolvement, JobRole_Laboratory Technician, DistanceFromHome",No
+EMP-74A93DA3A5,Research & Development,Laboratory Technician,2,0.327,Rendah,"NumCompaniesWorked, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-4D4299FE26,Research & Development,Research Scientist,1,0.104,Rendah,"YearsSinceLastPromotion, JobInvolvement, MonthlyIncome",No
+EMP-C7EE298FF2,Sales,Sales Executive,3,0.265,Rendah,"OverTime_Yes, JobInvolvement, YearsWithCurrManager",No
+EMP-4F3E462273,Research & Development,Manufacturing Director,3,0.008,Rendah,"YearsAtCompany, JobSatisfaction, PerformanceRating",No
+EMP-AE87BD1EEE,Research & Development,Manager,3,0.557,Sedang,"OverTime_Yes, YearsSinceLastPromotion, NumCompaniesWorked",Yes
+EMP-38CB51B717,Research & Development,Laboratory Technician,1,0.572,Sedang,"JobInvolvement, NumCompaniesWorked, EnvironmentSatisfaction",Yes
+EMP-F7518B1264,Sales,Sales Representative,1,0.699,Tinggi,"JobRole_Sales Representative, RelationshipSatisfaction, TotalWorkingYears",No
+EMP-6BC6F21C4C,Research & Development,Healthcare Representative,3,0.377,Sedang,"OverTime_Yes, YearsWithCurrManager, DistanceFromHome",No
+EMP-B7A669C99F,Research & Development,Healthcare Representative,3,0.469,Sedang,"EnvironmentSatisfaction, BusinessTravel_Travel_Frequently, YearsWithCurrManager",Yes
+EMP-07C8D31E6B,Human Resources,Human Resources,3,0.961,Tinggi,"OverTime_Yes, NumCompaniesWorked, JobSatisfaction",Yes
+EMP-E7C7C63F5E,Research & Development,Laboratory Technician,1,0.541,Sedang,"BusinessTravel_Travel_Frequently, YearsWithCurrManager, JobRole_Laboratory Technician",No
+EMP-DEAE6349F1,Sales,Sales Executive,3,0.311,Rendah,"YearsSinceLastPromotion, YearsAtCompany, EnvironmentSatisfaction",No
+EMP-557FF26515,Research & Development,Laboratory Technician,1,0.905,Tinggi,"BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician, EducationField_Technical Degree",Yes
+EMP-60133D7B2B,Sales,Sales Executive,2,0.154,Rendah,"YearsSinceLastPromotion, RelationshipSatisfaction, EnvironmentSatisfaction",No
+EMP-3188BDDCC9,Sales,Manager,4,0.144,Rendah,"YearsSinceLastPromotion, EnvironmentSatisfaction, DistanceFromHome",No
+EMP-90D21D3D3F,Sales,Sales Executive,2,0.069,Rendah,"YearsAtCompany, NumCompaniesWorked, Department_Sales",No
+EMP-77CBF4F179,Sales,Sales Executive,2,0.475,Sedang,"NumCompaniesWorked, YearsSinceLastPromotion, YearsAtCompany",No
+EMP-02A1C75356,Research & Development,Manufacturing Director,4,0.243,Rendah,"YearsAtCompany, NumCompaniesWorked, YearsSinceLastPromotion",No
+EMP-1CD79DDB25,Research & Development,Laboratory Technician,1,0.239,Rendah,"BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician, RelationshipSatisfaction",No
+EMP-E2372F6364,Sales,Sales Executive,2,0.565,Sedang,"OverTime_Yes, EnvironmentSatisfaction, Department_Sales",No
+EMP-DFB1B949DB,Research & Development,Manufacturing Director,3,0.304,Rendah,"OverTime_Yes, JobSatisfaction, DistanceFromHome",No
+EMP-955E700361,Sales,Sales Executive,2,0.036,Rendah,"JobSatisfaction, Department_Sales, EducationField_Life Sciences",No
+EMP-145A5E05B8,Human Resources,Human Resources,1,0.804,Tinggi,"OverTime_Yes, BusinessTravel_Travel_Frequently, YearsWithCurrManager",Yes
+EMP-EDDD206DDB,Research & Development,Manufacturing Director,2,0.205,Rendah,"EducationField_Technical Degree, DistanceFromHome, YearsWithCurrManager",No
+EMP-7A13678742,Research & Development,Research Director,4,0.026,Rendah,"EnvironmentSatisfaction, YearsInCurrentRole, NumCompaniesWorked",No
+EMP-D8A0032192,Sales,Manager,3,0.215,Rendah,"NumCompaniesWorked, YearsWithCurrManager, JobInvolvement",No
+EMP-D04230CEA4,Sales,Sales Representative,1,0.979,Tinggi,"OverTime_Yes, JobRole_Sales Representative, BusinessTravel_Travel_Frequently",Yes
+EMP-B552F98B66,Sales,Sales Executive,3,0.264,Rendah,"JobInvolvement, DistanceFromHome, JobSatisfaction",No
+EMP-547B376ECF,Research & Development,Healthcare Representative,2,0.28,Rendah,"OverTime_Yes, EnvironmentSatisfaction, RelationshipSatisfaction",No
+EMP-0947A3CFEF,Sales,Sales Executive,2,0.626,Sedang,"DistanceFromHome, EnvironmentSatisfaction, YearsWithCurrManager",No
+EMP-7703F7A0BC,Sales,Sales Executive,2,0.238,Rendah,"EnvironmentSatisfaction, TotalWorkingYears, Department_Sales",No
+EMP-12728352E1,Sales,Sales Executive,2,0.167,Rendah,"YearsSinceLastPromotion, DistanceFromHome, YearsAtCompany",No
+EMP-BCED1C4122,Research & Development,Laboratory Technician,1,0.991,Tinggi,"OverTime_Yes, JobInvolvement, YearsWithCurrManager",Yes
+EMP-B922095369,Research & Development,Manufacturing Director,3,0.223,Rendah,"EducationField_Technical Degree, YearsWithCurrManager, EnvironmentSatisfaction",No
+EMP-16AE602B50,Research & Development,Healthcare Representative,3,0.117,Rendah,"EnvironmentSatisfaction, BusinessTravel_Travel_Frequently, NumCompaniesWorked",No
+EMP-BDE71C5AF2,Sales,Manager,4,0.169,Rendah,"YearsSinceLastPromotion, YearsAtCompany, NumCompaniesWorked",No
+EMP-10B6A6C390,Sales,Sales Executive,3,0.08,Rendah,"YearsSinceLastPromotion, EnvironmentSatisfaction, JobSatisfaction",No
+EMP-0E91385B81,Research & Development,Research Scientist,2,0.386,Sedang,"OverTime_Yes, JobSatisfaction, YearsSinceLastPromotion",No
+EMP-EAC33EB116,Sales,Sales Executive,2,0.075,Rendah,"NumCompaniesWorked, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-1BD1375539,Sales,Sales Representative,1,0.586,Sedang,"JobRole_Sales Representative, BusinessTravel_Travel_Frequently, DistanceFromHome",No
+EMP-618D72CB29,Research & Development,Healthcare Representative,2,0.024,Rendah,"YearsWithCurrManager, YearsInCurrentRole, EducationField_Life Sciences",No
+EMP-FE2BACFB3F,Research & Development,Manufacturing Director,2,0.463,Sedang,"NumCompaniesWorked, YearsSinceLastPromotion, EnvironmentSatisfaction",No
+EMP-C56EAFEE1A,Research & Development,Research Director,5,0.044,Rendah,"YearsAtCompany, OverTime_Yes, JobInvolvement",No
+EMP-09EB210112,Research & Development,Research Scientist,1,0.43,Sedang,"OverTime_Yes, DistanceFromHome, EnvironmentSatisfaction",No
+EMP-ACE341DF50,Sales,Sales Executive,2,0.378,Sedang,"DistanceFromHome, EnvironmentSatisfaction, JobSatisfaction",No
+EMP-14109FA93E,Research & Development,Laboratory Technician,1,0.567,Sedang,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",No
+EMP-ACDE2FF5C5,Human Resources,Manager,5,0.718,Tinggi,"YearsAtCompany, YearsSinceLastPromotion, EnvironmentSatisfaction",No
+EMP-810A043EF7,Sales,Sales Representative,1,0.546,Sedang,"JobRole_Sales Representative, TrainingTimesLastYear, MonthlyIncome",No
+EMP-60FCD22137,Research & Development,Laboratory Technician,1,0.707,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, BusinessTravel_Travel_Frequently",Yes
+EMP-DA55551711,Sales,Sales Representative,1,0.861,Tinggi,"JobRole_Sales Representative, JobSatisfaction, BusinessTravel_Travel_Frequently",Yes
+EMP-304808C275,Research & Development,Research Scientist,1,0.298,Rendah,"OverTime_Yes, JobInvolvement, EnvironmentSatisfaction",No
+EMP-2014018941,Sales,Sales Executive,2,0.562,Sedang,"JobSatisfaction, WorkLifeBalance, YearsInCurrentRole",Yes
+EMP-0494650C89,Research & Development,Laboratory Technician,2,0.824,Tinggi,"EnvironmentSatisfaction, DistanceFromHome, JobRole_Laboratory Technician",No
+EMP-40255E6C40,Sales,Sales Executive,2,0.047,Rendah,"EnvironmentSatisfaction, YearsSinceLastPromotion, Department_Sales",No
+EMP-1929F79564,Research & Development,Research Scientist,1,0.073,Rendah,"EnvironmentSatisfaction, JobInvolvement, MonthlyIncome",No
+EMP-0C1FF7D51A,Sales,Sales Executive,2,0.566,Sedang,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-E587D23450,Research & Development,Research Scientist,1,0.411,Sedang,"YearsWithCurrManager, YearsInCurrentRole, TrainingTimesLastYear",No
+EMP-4CE9FC1531,Research & Development,Healthcare Representative,2,0.07,Rendah,"YearsAtCompany, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-C30F5A7D67,Research & Development,Research Director,4,0.269,Rendah,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-CF4C694EF4,Research & Development,Research Scientist,1,0.421,Sedang,"JobSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-FCC95763CD,Research & Development,Laboratory Technician,2,0.503,Sedang,"OverTime_Yes, BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician",No
+EMP-A7113D7E0E,Research & Development,Manager,4,0.094,Rendah,"NumCompaniesWorked, JobSatisfaction, WorkLifeBalance",No
+EMP-9DE1EA3135,Human Resources,Human Resources,2,0.568,Sedang,"EnvironmentSatisfaction, JobInvolvement, TrainingTimesLastYear",No
+EMP-919D6A727B,Sales,Sales Representative,1,0.678,Sedang,"OverTime_Yes, JobRole_Sales Representative, EducationField_Technical Degree",No
+EMP-3B2FC98A68,Sales,Sales Representative,1,0.488,Sedang,"JobRole_Sales Representative, JobSatisfaction, YearsWithCurrManager",Yes
+EMP-30B9AB7A11,Sales,Sales Representative,1,0.898,Tinggi,"JobRole_Sales Representative, EducationField_Technical Degree, DistanceFromHome",No
+EMP-331CAA216B,Research & Development,Manager,5,0.091,Rendah,"OverTime_Yes, YearsWithCurrManager, RelationshipSatisfaction",No
+EMP-5353CC3ED5,Research & Development,Research Scientist,1,0.192,Rendah,"EnvironmentSatisfaction, TotalWorkingYears, YearsWithCurrManager",No
+EMP-63CF982EB0,Sales,Sales Executive,2,0.21,Rendah,"YearsInCurrentRole, YearsWithCurrManager, TotalWorkingYears",No
+EMP-1952F4A3FC,Research & Development,Research Scientist,2,0.337,Rendah,"OverTime_Yes, EnvironmentSatisfaction, TotalWorkingYears",No
+EMP-9ECA2B825F,Research & Development,Research Scientist,1,0.186,Rendah,"BusinessTravel_Travel_Frequently, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-F207C82BDD,Sales,Sales Executive,2,0.367,Sedang,"YearsSinceLastPromotion, YearsAtCompany, NumCompaniesWorked",No
+EMP-D96EA7CAD8,Research & Development,Research Scientist,1,0.069,Rendah,"YearsSinceLastPromotion, YearsAtCompany, EnvironmentSatisfaction",No
+EMP-F511D9C821,Sales,Sales Executive,2,0.455,Sedang,"EnvironmentSatisfaction, DistanceFromHome, JobSatisfaction",Yes
+EMP-23F749CF97,Research & Development,Laboratory Technician,1,0.474,Sedang,"OverTime_Yes, JobRole_Laboratory Technician, TotalWorkingYears",No
+EMP-07833462C1,Research & Development,Manufacturing Director,3,0.038,Rendah,"YearsSinceLastPromotion, YearsAtCompany, EducationField_Life Sciences",No
+EMP-435B8C683D,Sales,Sales Executive,2,0.346,Rendah,"YearsInCurrentRole, RelationshipSatisfaction, YearsWithCurrManager",No
+EMP-8D50D56CF3,Research & Development,Research Scientist,2,0.477,Sedang,"YearsSinceLastPromotion, YearsAtCompany, JobInvolvement",No
+EMP-AA6502A2A0,Research & Development,Healthcare Representative,2,0.035,Rendah,"YearsAtCompany, BusinessTravel_Travel_Frequently, WorkLifeBalance",No
+EMP-4CCB7E3E07,Human Resources,Human Resources,3,0.339,Rendah,"YearsSinceLastPromotion, YearsWithCurrManager, DistanceFromHome",No
+EMP-BBA972B503,Research & Development,Manufacturing Director,2,0.439,Sedang,"OverTime_Yes, JobInvolvement, YearsWithCurrManager",No
+EMP-0EA3410C35,Research & Development,Research Scientist,1,0.565,Sedang,"EnvironmentSatisfaction, TrainingTimesLastYear, YearsWithCurrManager",No
+EMP-8937AEFE71,Research & Development,Research Scientist,1,0.527,Sedang,"OverTime_Yes, YearsInCurrentRole, TotalWorkingYears",Yes
+EMP-B79C2A8C8B,Research & Development,Research Scientist,1,0.946,Tinggi,"OverTime_Yes, YearsSinceLastPromotion, EnvironmentSatisfaction",Yes
+EMP-FE76AD19AD,Research & Development,Laboratory Technician,1,0.102,Rendah,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",No
+EMP-E9A9258BC2,Research & Development,Research Scientist,1,0.247,Rendah,"EnvironmentSatisfaction, JobSatisfaction, RelationshipSatisfaction",No
+EMP-768812C673,Sales,Sales Executive,2,0.07,Rendah,"TotalWorkingYears, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-2430A8E464,Sales,Sales Executive,2,0.096,Rendah,"RelationshipSatisfaction, JobInvolvement, Department_Sales",No
+EMP-2787820827,Research & Development,Research Scientist,1,0.058,Rendah,"JobInvolvement, BusinessTravel_Travel_Frequently, YearsAtCompany",No
+EMP-1B82D7BC69,Sales,Sales Executive,2,0.234,Rendah,"YearsWithCurrManager, YearsInCurrentRole, EnvironmentSatisfaction",No
+EMP-603E0F2CA1,Sales,Sales Executive,2,0.113,Rendah,"OverTime_Yes, BusinessTravel_Travel_Frequently, TotalWorkingYears",No
+EMP-1DA092B112,Research & Development,Research Scientist,1,0.163,Rendah,"YearsWithCurrManager, YearsInCurrentRole, RelationshipSatisfaction",No
+EMP-81B584AF69,Research & Development,Laboratory Technician,1,0.416,Sedang,"YearsAtCompany, OverTime_Yes, DistanceFromHome",No
+EMP-201294DFB9,Research & Development,Healthcare Representative,3,0.168,Rendah,"YearsSinceLastPromotion, JobInvolvement, JobSatisfaction",No
+EMP-FC9D201220,Sales,Sales Executive,2,0.846,Tinggi,"NumCompaniesWorked, EnvironmentSatisfaction, YearsWithCurrManager",Yes
+EMP-4092FB7285,Research & Development,Healthcare Representative,2,0.348,Sedang,"YearsSinceLastPromotion, YearsAtCompany, EducationField_Technical Degree",No
+EMP-E236F61E03,Sales,Sales Executive,2,0.145,Rendah,"YearsAtCompany, Department_Sales, WorkLifeBalance",No
+EMP-5A82D4B9C0,Sales,Sales Executive,2,0.819,Tinggi,"OverTime_Yes, BusinessTravel_Travel_Frequently, EducationField_Technical Degree",Yes
+EMP-4A25B3539F,Research & Development,Healthcare Representative,2,0.021,Rendah,"EnvironmentSatisfaction, WorkLifeBalance, YearsAtCompany",No
+EMP-437DF303C8,Research & Development,Manufacturing Director,3,0.031,Rendah,"JobSatisfaction, YearsAtCompany, PercentSalaryHike",No
+EMP-E2499B6E9D,Research & Development,Research Director,3,0.02,Rendah,"YearsSinceLastPromotion, StockOptionLevel, EducationField_Medical",No
+EMP-5E71091A91,Sales,Sales Executive,2,0.152,Rendah,"JobSatisfaction, Department_Sales, DistanceFromHome",No
+EMP-8054856B63,Sales,Sales Executive,3,0.369,Sedang,"YearsAtCompany, OverTime_Yes, JobSatisfaction",No
+EMP-0F57BBF78F,Research & Development,Research Director,4,0.008,Rendah,"YearsInCurrentRole, YearsWithCurrManager, StockOptionLevel",No
+EMP-42C48FA68E,Human Resources,Manager,5,0.518,Sedang,"YearsSinceLastPromotion, YearsAtCompany, JobInvolvement",No
+EMP-8B25C13607,Sales,Sales Executive,2,0.885,Tinggi,"NumCompaniesWorked, EnvironmentSatisfaction, JobSatisfaction",No
+EMP-BF292FDC3D,Research & Development,Manufacturing Director,3,0.11,Rendah,"JobSatisfaction, BusinessTravel_Travel_Frequently, WorkLifeBalance",No
+EMP-97F481BED7,Human Resources,Manager,5,0.099,Rendah,"YearsAtCompany, JobInvolvement, EducationField_Human Resources",No
+EMP-4F89FEE4E0,Sales,Sales Representative,1,0.604,Sedang,"NumCompaniesWorked, JobRole_Sales Representative, TotalWorkingYears",No
+EMP-E41ED67D68,Research & Development,Research Scientist,1,0.803,Tinggi,"OverTime_Yes, JobInvolvement, NumCompaniesWorked",Yes
+EMP-282A7A7C0E,Research & Development,Research Director,3,0.081,Rendah,"NumCompaniesWorked, EnvironmentSatisfaction, JobSatisfaction",No
+EMP-538DD24F43,Research & Development,Manufacturing Director,3,0.28,Rendah,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-CC9A9ADFEC,Research & Development,Laboratory Technician,1,0.693,Sedang,"JobInvolvement, EnvironmentSatisfaction, JobRole_Laboratory Technician",No
+EMP-29C6ABFC6F,Sales,Sales Executive,4,0.761,Tinggi,"YearsAtCompany, YearsSinceLastPromotion, OverTime_Yes",No
+EMP-15BD0EC887,Sales,Sales Executive,2,0.333,Rendah,"YearsSinceLastPromotion, NumCompaniesWorked, DistanceFromHome",No
+EMP-AAF4CEF4D2,Sales,Sales Representative,1,0.562,Sedang,"JobRole_Sales Representative, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-601726FE66,Research & Development,Research Scientist,1,0.608,Sedang,"OverTime_Yes, BusinessTravel_Travel_Frequently, NumCompaniesWorked",Yes
+EMP-101D0A9E2F,Sales,Sales Executive,2,0.195,Rendah,"BusinessTravel_Travel_Frequently, JobInvolvement, YearsWithCurrManager",No
+EMP-43199A9CDE,Research & Development,Healthcare Representative,2,0.501,Sedang,"YearsInCurrentRole, YearsSinceLastPromotion, EnvironmentSatisfaction",No
+EMP-6BB69D8DD8,Research & Development,Laboratory Technician,1,0.452,Sedang,"JobSatisfaction, JobRole_Laboratory Technician, YearsWithCurrManager",No
+EMP-1A058FE429,Human Resources,Human Resources,2,0.333,Rendah,"NumCompaniesWorked, WorkLifeBalance, JobRole_Human Resources",No
+EMP-8FC6A0827E,Research & Development,Healthcare Representative,4,0.097,Rendah,"NumCompaniesWorked, YearsWithCurrManager, TrainingTimesLastYear",No
+EMP-EA9DC6BBEE,Research & Development,Research Scientist,1,0.506,Sedang,"OverTime_Yes, JobInvolvement, YearsInCurrentRole",No
+EMP-265BC79785,Research & Development,Healthcare Representative,2,0.455,Sedang,"NumCompaniesWorked, JobSatisfaction, WorkLifeBalance",No
+EMP-A5DFA9BCE6,Sales,Sales Representative,1,0.388,Sedang,"JobRole_Sales Representative, TotalWorkingYears, YearsWithCurrManager",No
+EMP-042C771085,Research & Development,Laboratory Technician,2,0.064,Rendah,"JobRole_Laboratory Technician, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-7C085E4DF7,Research & Development,Healthcare Representative,2,0.023,Rendah,"JobSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-26D370D092,Research & Development,Laboratory Technician,2,0.411,Sedang,"EnvironmentSatisfaction, BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician",No
+EMP-1B642749DD,Research & Development,Research Scientist,1,0.688,Sedang,"OverTime_Yes, YearsInCurrentRole, NumCompaniesWorked",No
+EMP-7CB6A14E20,Research & Development,Manufacturing Director,2,0.124,Rendah,"JobSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-FE347145FB,Sales,Manager,4,0.212,Rendah,"YearsAtCompany, JobSatisfaction, RelationshipSatisfaction",No
+EMP-3A9C1F5829,Research & Development,Research Scientist,1,0.381,Sedang,"OverTime_Yes, YearsSinceLastPromotion, YearsAtCompany",Yes
+EMP-3727CB7442,Sales,Sales Executive,2,0.246,Rendah,"DistanceFromHome, TotalWorkingYears, Department_Sales",No
+EMP-BD3E9D7C6C,Sales,Sales Representative,2,0.933,Tinggi,"JobInvolvement, JobRole_Sales Representative, EducationField_Technical Degree",No
+EMP-62A99EFCE1,Research & Development,Research Scientist,1,0.272,Rendah,"EnvironmentSatisfaction, TotalWorkingYears, YearsWithCurrManager",No
+EMP-198245BEF6,Sales,Sales Executive,2,0.831,Tinggi,"OverTime_Yes, DistanceFromHome, BusinessTravel_Travel_Frequently",Yes
+EMP-16BC29F12C,Sales,Sales Executive,2,0.074,Rendah,"TotalWorkingYears, Department_Sales, EducationField_Life Sciences",No
+EMP-1F9F2DE50D,Research & Development,Manager,5,0.064,Rendah,"OverTime_Yes, JobSatisfaction, NumCompaniesWorked",Yes
+EMP-823CB5C681,Sales,Sales Executive,3,0.306,Rendah,"EnvironmentSatisfaction, JobSatisfaction, JobInvolvement",No
+EMP-B4F6C37390,Research & Development,Research Scientist,1,0.027,Rendah,"DistanceFromHome, RelationshipSatisfaction, YearsWithCurrManager",No
+EMP-A73288BF37,Research & Development,Laboratory Technician,1,0.793,Tinggi,"JobInvolvement, EnvironmentSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-CD59951B70,Research & Development,Healthcare Representative,2,0.342,Rendah,"DistanceFromHome, YearsWithCurrManager, RelationshipSatisfaction",No
+EMP-3CB940F50D,Sales,Sales Executive,2,0.911,Tinggi,"JobSatisfaction, EducationField_Technical Degree, NumCompaniesWorked",Yes
+EMP-C8FA056054,Research & Development,Research Scientist,1,0.095,Rendah,"YearsInCurrentRole, EnvironmentSatisfaction, MonthlyIncome",No
+EMP-99AD1D1E68,Research & Development,Manufacturing Director,2,0.577,Sedang,"OverTime_Yes, NumCompaniesWorked, JobSatisfaction",No
+EMP-6B8E175FAB,Sales,Sales Executive,2,0.322,Rendah,"BusinessTravel_Travel_Frequently, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-35B907E9EF,Research & Development,Research Scientist,1,0.364,Sedang,"OverTime_Yes, JobSatisfaction, YearsSinceLastPromotion",No
+EMP-1CE5FDD763,Research & Development,Manufacturing Director,2,0.718,Tinggi,"OverTime_Yes, YearsAtCompany, EnvironmentSatisfaction",No
+EMP-15FBDBF442,Research & Development,Research Scientist,1,0.384,Sedang,"JobSatisfaction, JobInvolvement, TotalWorkingYears",No
+EMP-C5EAE3C0E1,Sales,Sales Representative,1,0.391,Sedang,"EnvironmentSatisfaction, JobRole_Sales Representative, TotalWorkingYears",No
+EMP-692D1D9A11,Research & Development,Laboratory Technician,1,0.238,Rendah,"JobInvolvement, JobRole_Laboratory Technician, YearsWithCurrManager",No
+EMP-767EE013B3,Research & Development,Healthcare Representative,2,0.027,Rendah,"BusinessTravel_Travel_Frequently, JobSatisfaction, EducationField_Life Sciences",No
+EMP-84995FC1D8,Sales,Sales Executive,2,0.512,Sedang,"JobSatisfaction, NumCompaniesWorked, TrainingTimesLastYear",No
+EMP-E9415B38C8,Research & Development,Manager,5,0.25,Rendah,"YearsSinceLastPromotion, YearsAtCompany, BusinessTravel_Travel_Frequently",No
+EMP-4B4161CCFF,Research & Development,Laboratory Technician,1,0.607,Sedang,"OverTime_Yes, JobSatisfaction, YearsWithCurrManager",Yes
+EMP-16D002CE77,Research & Development,Laboratory Technician,1,0.203,Rendah,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",No
+EMP-6FAC9C3F03,Research & Development,Laboratory Technician,2,0.198,Rendah,"NumCompaniesWorked, JobRole_Laboratory Technician, YearsInCurrentRole",No
+EMP-D0239823DE,Research & Development,Research Director,4,0.015,Rendah,"NumCompaniesWorked, YearsInCurrentRole, YearsWithCurrManager",No
+EMP-F4C9C4398F,Research & Development,Laboratory Technician,1,0.855,Tinggi,"OverTime_Yes, JobSatisfaction, YearsWithCurrManager",Yes
+EMP-94086022C4,Research & Development,Research Director,3,0.021,Rendah,"YearsAtCompany, PercentSalaryHike, EducationField_Life Sciences",No
+EMP-9512657B35,Sales,Sales Executive,2,0.776,Tinggi,"EnvironmentSatisfaction, JobSatisfaction, NumCompaniesWorked",Yes
+EMP-2295A4FA57,Research & Development,Manager,4,0.171,Rendah,"YearsAtCompany, OverTime_Yes, YearsWithCurrManager",No
+EMP-3C04703889,Research & Development,Manufacturing Director,2,0.083,Rendah,"RelationshipSatisfaction, JobSatisfaction, YearsAtCompany",No
+EMP-8E2476C85B,Research & Development,Research Scientist,1,0.039,Rendah,"DistanceFromHome, YearsAtCompany, MonthlyIncome",No
+EMP-CAF7EFC48C,Research & Development,Research Director,5,0.436,Sedang,"YearsAtCompany, YearsSinceLastPromotion, OverTime_Yes",Yes
+EMP-3593399F1F,Research & Development,Research Scientist,1,0.128,Rendah,"TrainingTimesLastYear, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-3A623B8090,Research & Development,Manufacturing Director,2,0.3,Rendah,"OverTime_Yes, NumCompaniesWorked, JobInvolvement",No
+EMP-19158CDC7A,Research & Development,Research Scientist,1,0.347,Rendah,"NumCompaniesWorked, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-7CB72F5846,Human Resources,Human Resources,1,0.604,Sedang,"JobRole_Human Resources, YearsInCurrentRole, MonthlyIncome",No
+EMP-96497082D5,Research & Development,Manufacturing Director,2,0.049,Rendah,"YearsAtCompany, YearsSinceLastPromotion, JobInvolvement",No
+EMP-ED0853DC42,Research & Development,Laboratory Technician,2,0.854,Tinggi,"EnvironmentSatisfaction, BusinessTravel_Travel_Frequently, YearsWithCurrManager",No
+EMP-2C7182D514,Research & Development,Manufacturing Director,2,0.454,Sedang,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-4E96571873,Research & Development,Research Scientist,1,0.237,Rendah,"YearsWithCurrManager, YearsInCurrentRole, TotalWorkingYears",No
+EMP-A9CE51D199,Research & Development,Manufacturing Director,2,0.288,Rendah,"YearsSinceLastPromotion, DistanceFromHome, EnvironmentSatisfaction",No
+EMP-67D75D77D0,Research & Development,Healthcare Representative,2,0.6,Sedang,"EnvironmentSatisfaction, JobSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-5603FFA5D0,Research & Development,Research Scientist,1,0.418,Sedang,"BusinessTravel_Travel_Frequently, JobInvolvement, YearsInCurrentRole",No
+EMP-D1A9D298A8,Sales,Sales Executive,3,0.052,Rendah,"YearsSinceLastPromotion, RelationshipSatisfaction, Department_Sales",Yes
+EMP-400B67091A,Sales,Sales Executive,2,0.258,Rendah,"YearsSinceLastPromotion, Department_Sales, WorkLifeBalance",Yes
+EMP-850D09D18C,Research & Development,Research Director,4,0.118,Rendah,"JobSatisfaction, YearsWithCurrManager, NumCompaniesWorked",No
+EMP-AA61039E98,Research & Development,Research Director,3,0.106,Rendah,"OverTime_Yes, EducationField_Technical Degree, JobInvolvement",No
+EMP-FB6DD879E0,Research & Development,Manufacturing Director,3,0.097,Rendah,"EducationField_Life Sciences, PerformanceRating, RelationshipSatisfaction",No
+EMP-CE6CC443E9,Sales,Sales Executive,2,0.864,Tinggi,"OverTime_Yes, YearsSinceLastPromotion, RelationshipSatisfaction",No
+EMP-7429A46E04,Human Resources,Human Resources,1,0.207,Rendah,"WorkLifeBalance, TotalWorkingYears, TrainingTimesLastYear",No
+EMP-2250FEAA96,Research & Development,Research Scientist,1,0.442,Sedang,"OverTime_Yes, BusinessTravel_Travel_Frequently, RelationshipSatisfaction",Yes
+EMP-9F3CD1C7B4,Research & Development,Research Scientist,1,0.023,Rendah,"YearsWithCurrManager, YearsInCurrentRole, TotalWorkingYears",No
+EMP-4EF306F648,Sales,Manager,4,0.065,Rendah,"YearsAtCompany, EnvironmentSatisfaction, DistanceFromHome",No
+EMP-A810280EEB,Research & Development,Healthcare Representative,2,0.369,Sedang,"NumCompaniesWorked, YearsInCurrentRole, JobSatisfaction",No
+EMP-97A12D8911,Research & Development,Research Scientist,1,0.744,Tinggi,"NumCompaniesWorked, EnvironmentSatisfaction, JobSatisfaction",No
+EMP-ECA34E22C8,Sales,Sales Executive,2,0.06,Rendah,"EnvironmentSatisfaction, JobSatisfaction, RelationshipSatisfaction",No
+EMP-FD82EA5F4D,Research & Development,Research Scientist,1,0.695,Tinggi,"DistanceFromHome, JobSatisfaction, YearsWithCurrManager",No
+EMP-AA8504986D,Sales,Sales Executive,2,0.218,Rendah,"YearsAtCompany, OverTime_Yes, TrainingTimesLastYear",No
+EMP-C674C56BF6,Sales,Sales Executive,2,0.194,Rendah,"YearsInCurrentRole, EnvironmentSatisfaction, Department_Sales",No
+EMP-52B22DF0ED,Research & Development,Research Scientist,1,0.464,Sedang,"NumCompaniesWorked, BusinessTravel_Travel_Frequently, JobInvolvement",No
+EMP-D7D597310F,Sales,Sales Executive,3,0.497,Sedang,"OverTime_Yes, NumCompaniesWorked, EnvironmentSatisfaction",No
+EMP-C41E86E6BC,Sales,Sales Executive,3,0.469,Sedang,"OverTime_Yes, JobSatisfaction, YearsWithCurrManager",No
+EMP-C5638174A0,Research & Development,Research Scientist,2,0.119,Rendah,"NumCompaniesWorked, WorkLifeBalance, YearsInCurrentRole",No
+EMP-E59C2921B5,Research & Development,Manufacturing Director,4,0.065,Rendah,"BusinessTravel_Travel_Frequently, YearsWithCurrManager, DistanceFromHome",No
+EMP-B0DFAFF7DE,Sales,Sales Executive,2,0.215,Rendah,"YearsWithCurrManager, YearsInCurrentRole, JobInvolvement",No
+EMP-D38804BDA1,Human Resources,Human Resources,1,0.13,Rendah,"YearsInCurrentRole, JobInvolvement, JobRole_Human Resources",No
+EMP-08B280E1FF,Research & Development,Manufacturing Director,2,0.345,Rendah,"NumCompaniesWorked, WorkLifeBalance, RelationshipSatisfaction",No
+EMP-3B2E1122AC,Research & Development,Laboratory Technician,1,0.572,Sedang,"OverTime_Yes, EnvironmentSatisfaction, JobRole_Laboratory Technician",No
+EMP-65FE1D5AAB,Research & Development,Research Scientist,1,0.767,Tinggi,"OverTime_Yes, BusinessTravel_Travel_Frequently, YearsInCurrentRole",No
+EMP-DFA6D8388A,Human Resources,Human Resources,1,0.429,Sedang,"EnvironmentSatisfaction, JobSatisfaction, JobInvolvement",No
+EMP-CD94036F8C,Sales,Sales Executive,2,0.679,Sedang,"OverTime_Yes, JobSatisfaction, TotalWorkingYears",No
+EMP-69C7B4B496,Research & Development,Manufacturing Director,3,0.126,Rendah,"OverTime_Yes, YearsAtCompany, YearsSinceLastPromotion",No
+EMP-D536E59C99,Research & Development,Research Scientist,1,0.783,Tinggi,"OverTime_Yes, YearsSinceLastPromotion, BusinessTravel_Travel_Frequently",Yes
+EMP-F6849C762A,Research & Development,Laboratory Technician,1,0.054,Rendah,"YearsInCurrentRole, JobRole_Laboratory Technician, TotalWorkingYears",No
+EMP-6D22DF3CC4,Sales,Sales Executive,2,0.746,Tinggi,"JobSatisfaction, RelationshipSatisfaction, JobInvolvement",No
+EMP-6EA26AD9B6,Research & Development,Research Scientist,1,0.241,Rendah,"JobSatisfaction, EducationField_Technical Degree, YearsWithCurrManager",No
+EMP-30478E10C8,Research & Development,Laboratory Technician,1,0.297,Rendah,"EnvironmentSatisfaction, JobRole_Laboratory Technician, JobInvolvement",No
+EMP-1696E4C6EE,Sales,Sales Executive,2,0.494,Sedang,"BusinessTravel_Travel_Frequently, YearsSinceLastPromotion, YearsAtCompany",No
+EMP-B9AB2DF295,Sales,Sales Representative,1,0.593,Sedang,"JobRole_Sales Representative, TotalWorkingYears, JobInvolvement",No
+EMP-7C696477F3,Research & Development,Laboratory Technician,2,0.316,Rendah,"OverTime_Yes, JobRole_Laboratory Technician, TrainingTimesLastYear",No
+EMP-1ADB7B90B4,Research & Development,Research Scientist,1,0.243,Rendah,"OverTime_Yes, YearsWithCurrManager, MonthlyIncome",No
+EMP-7911E5C2B6,Sales,Sales Representative,1,0.679,Sedang,"OverTime_Yes, JobRole_Sales Representative, NumCompaniesWorked",Yes
+EMP-450050710C,Sales,Sales Executive,4,0.168,Rendah,"EnvironmentSatisfaction, YearsInCurrentRole, NumCompaniesWorked",No
+EMP-9C936A408A,Research & Development,Manufacturing Director,3,0.584,Sedang,"YearsAtCompany, DistanceFromHome, EducationField_Technical Degree",No
+EMP-FF4FED3976,Sales,Sales Representative,1,0.62,Sedang,"JobRole_Sales Representative, BusinessTravel_Travel_Frequently, YearsWithCurrManager",No
+EMP-33BB0AF45F,Research & Development,Research Director,4,0.018,Rendah,"YearsAtCompany, NumCompaniesWorked, DistanceFromHome",No
+EMP-8ACDE97EC5,Research & Development,Healthcare Representative,2,0.103,Rendah,"BusinessTravel_Travel_Frequently, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-16F83D61B0,Sales,Sales Executive,2,0.298,Rendah,"OverTime_Yes, YearsSinceLastPromotion, RelationshipSatisfaction",No
+EMP-24953B3D08,Sales,Sales Executive,3,0.802,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, YearsInCurrentRole",No
+EMP-AB52B6F491,Research & Development,Manager,4,0.375,Sedang,"YearsAtCompany, YearsSinceLastPromotion, EnvironmentSatisfaction",No
+EMP-9320FA263C,Human Resources,Human Resources,2,0.11,Rendah,"NumCompaniesWorked, JobInvolvement, JobRole_Human Resources",No
+EMP-2E03F7A7F1,Human Resources,Human Resources,1,0.461,Sedang,"OverTime_Yes, JobRole_Human Resources, EducationField_Human Resources",No
+EMP-E19FE0DAC8,Research & Development,Laboratory Technician,1,0.937,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, DistanceFromHome",Yes
+EMP-80D99C6024,Research & Development,Laboratory Technician,1,0.241,Rendah,"EnvironmentSatisfaction, JobRole_Laboratory Technician, NumCompaniesWorked",No
+EMP-42F6E89C8D,Research & Development,Research Scientist,1,0.88,Tinggi,"OverTime_Yes, YearsSinceLastPromotion, JobSatisfaction",No
+EMP-033ABC8873,Sales,Sales Executive,2,0.506,Sedang,"EnvironmentSatisfaction, TotalWorkingYears, YearsWithCurrManager",No
+EMP-49FA9881EE,Research & Development,Laboratory Technician,1,0.642,Sedang,"OverTime_Yes, NumCompaniesWorked, BusinessTravel_Travel_Frequently",Yes
+EMP-955EF63437,Research & Development,Manufacturing Director,2,0.266,Rendah,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-4DF24650DD,Sales,Sales Representative,1,0.485,Sedang,"JobRole_Sales Representative, TotalWorkingYears, JobInvolvement",Yes
+EMP-0BC4384993,Research & Development,Research Scientist,1,0.287,Rendah,"YearsWithCurrManager, YearsInCurrentRole, TotalWorkingYears",Yes
+EMP-C41BB75016,Research & Development,Healthcare Representative,2,0.211,Rendah,"OverTime_Yes, YearsAtCompany, RelationshipSatisfaction",No
+EMP-3E41208A15,Sales,Sales Representative,1,0.862,Tinggi,"OverTime_Yes, JobRole_Sales Representative, TotalWorkingYears",No
+EMP-EF2E558662,Research & Development,Manufacturing Director,2,0.264,Rendah,"OverTime_Yes, RelationshipSatisfaction, TotalWorkingYears",Yes
+EMP-EA8271A26E,Research & Development,Laboratory Technician,1,0.769,Tinggi,"OverTime_Yes, JobInvolvement, YearsWithCurrManager",Yes
+EMP-EAE4052838,Research & Development,Research Scientist,1,0.154,Rendah,"NumCompaniesWorked, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-4818DA4806,Research & Development,Laboratory Technician,1,0.893,Tinggi,"OverTime_Yes, NumCompaniesWorked, JobSatisfaction",Yes
+EMP-9D5D50EB11,Research & Development,Research Scientist,1,0.264,Rendah,"YearsWithCurrManager, TotalWorkingYears, YearsInCurrentRole",No
+EMP-AF32199892,Research & Development,Laboratory Technician,1,0.45,Sedang,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",No
+EMP-F1BD10C8B8,Sales,Sales Executive,2,0.416,Sedang,"NumCompaniesWorked, RelationshipSatisfaction, JobInvolvement",No
+EMP-F53249D41C,Research & Development,Research Scientist,1,0.881,Tinggi,"OverTime_Yes, JobSatisfaction, JobInvolvement",No
+EMP-6D2F73A961,Research & Development,Healthcare Representative,3,0.302,Rendah,"OverTime_Yes, YearsInCurrentRole, EducationField_Technical Degree",No
+EMP-4517E49301,Sales,Sales Representative,1,0.646,Sedang,"JobRole_Sales Representative, YearsSinceLastPromotion, JobInvolvement",No
+EMP-1EC5694D50,Research & Development,Healthcare Representative,2,0.109,Rendah,"OverTime_Yes, WorkLifeBalance, DistanceFromHome",No
+EMP-7B8080D163,Research & Development,Laboratory Technician,3,0.504,Sedang,"YearsAtCompany, EnvironmentSatisfaction, JobRole_Laboratory Technician",No
+EMP-49A402629A,Research & Development,Research Scientist,1,0.218,Rendah,"YearsWithCurrManager, YearsInCurrentRole, DistanceFromHome",No
+EMP-8ECA72DEC4,Sales,Sales Executive,2,0.107,Rendah,"YearsWithCurrManager, DistanceFromHome, Department_Sales",No
+EMP-2DA0022B20,Research & Development,Research Scientist,1,0.176,Rendah,"YearsWithCurrManager, YearsInCurrentRole, EnvironmentSatisfaction",No
+EMP-3A534F6F72,Research & Development,Research Director,3,0.029,Rendah,"YearsAtCompany, JobSatisfaction, EducationField_Technical Degree",No
+EMP-9E11AC30C5,Research & Development,Laboratory Technician,1,0.342,Rendah,"YearsInCurrentRole, JobRole_Laboratory Technician, NumCompaniesWorked",No
+EMP-5BEEA3E092,Sales,Sales Representative,1,0.937,Tinggi,"OverTime_Yes, JobRole_Sales Representative, YearsWithCurrManager",Yes
+EMP-F355EBB3FB,Sales,Sales Executive,3,0.638,Sedang,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-50DF6A30D2,Sales,Sales Executive,2,0.529,Sedang,"JobSatisfaction, BusinessTravel_Travel_Frequently, JobInvolvement",No
+EMP-0F5302B093,Research & Development,Laboratory Technician,1,0.337,Rendah,"YearsAtCompany, OverTime_Yes, JobSatisfaction",No
+EMP-FF96D959C0,Research & Development,Laboratory Technician,1,0.12,Rendah,"JobRole_Laboratory Technician, YearsAtCompany, MonthlyIncome",No
+EMP-424C353D77,Sales,Sales Representative,1,0.95,Tinggi,"OverTime_Yes, JobRole_Sales Representative, YearsWithCurrManager",Yes
+EMP-352BC56915,Research & Development,Laboratory Technician,1,0.931,Tinggi,"EnvironmentSatisfaction, JobSatisfaction, YearsWithCurrManager",Yes
+EMP-583EE5A1ED,Research & Development,Healthcare Representative,2,0.335,Rendah,"OverTime_Yes, YearsSinceLastPromotion, WorkLifeBalance",No
+EMP-26834F6890,Research & Development,Research Scientist,1,0.683,Sedang,"OverTime_Yes, NumCompaniesWorked, BusinessTravel_Travel_Frequently",No
+EMP-A291B03361,Research & Development,Manufacturing Director,2,0.219,Rendah,"JobSatisfaction, YearsSinceLastPromotion, YearsWithCurrManager",No
+EMP-8CA59E1253,Sales,Sales Executive,3,0.312,Rendah,"OverTime_Yes, YearsAtCompany, RelationshipSatisfaction",Yes
+EMP-0E238C5341,Research & Development,Healthcare Representative,2,0.231,Rendah,"YearsInCurrentRole, RelationshipSatisfaction, JobInvolvement",No
+EMP-E6F921F9FB,Sales,Sales Executive,3,0.883,Tinggi,"YearsSinceLastPromotion, YearsAtCompany, EnvironmentSatisfaction",Yes
+EMP-A9112ACD27,Research & Development,Laboratory Technician,2,0.046,Rendah,"JobRole_Laboratory Technician, JobSatisfaction, WorkLifeBalance",No
+EMP-3532CC70F5,Sales,Sales Representative,1,0.759,Tinggi,"JobRole_Sales Representative, BusinessTravel_Travel_Frequently, EducationField_Technical Degree",No
+EMP-69E7335E5E,Sales,Sales Executive,2,0.374,Sedang,"YearsWithCurrManager, DistanceFromHome, YearsInCurrentRole",No
+EMP-06D5DA1579,Research & Development,Manager,4,0.013,Rendah,"YearsSinceLastPromotion, WorkLifeBalance, YearsAtCompany",No
+EMP-A137C4C8F5,Research & Development,Research Scientist,1,0.343,Rendah,"YearsWithCurrManager, YearsInCurrentRole, EducationField_Technical Degree",Yes
+EMP-8CE7C9BFFB,Sales,Manager,4,0.164,Rendah,"YearsSinceLastPromotion, YearsAtCompany, NumCompaniesWorked",No
+EMP-4E1AB6E8A8,Sales,Sales Executive,3,0.27,Rendah,"YearsSinceLastPromotion, NumCompaniesWorked, RelationshipSatisfaction",No
+EMP-4B1B66B0E8,Sales,Sales Executive,2,0.673,Sedang,"OverTime_Yes, EducationField_Technical Degree, TrainingTimesLastYear",No
+EMP-256614B1B0,Sales,Sales Executive,3,0.02,Rendah,"NumCompaniesWorked, YearsAtCompany, Department_Sales",No
+EMP-57FDA71DFE,Sales,Sales Executive,3,0.051,Rendah,"EnvironmentSatisfaction, Department_Sales, StockOptionLevel",No
+EMP-9D2949547F,Sales,Sales Executive,4,0.376,Sedang,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-D751441747,Research & Development,Manufacturing Director,2,0.172,Rendah,"YearsAtCompany, OverTime_Yes, BusinessTravel_Travel_Frequently",No
+EMP-D55B34CDF9,Sales,Sales Executive,2,0.077,Rendah,"EnvironmentSatisfaction, EducationField_Technical Degree, Department_Sales",No
+EMP-378D8DA479,Research & Development,Research Scientist,1,0.729,Tinggi,"OverTime_Yes, JobSatisfaction, TrainingTimesLastYear",Yes
+EMP-0770301C5C,Sales,Manager,4,0.155,Rendah,"YearsSinceLastPromotion, YearsWithCurrManager, YearsAtCompany",No
+EMP-CD479FCB8E,Research & Development,Research Scientist,1,0.846,Tinggi,"OverTime_Yes, JobSatisfaction, YearsWithCurrManager",Yes
+EMP-99AB73BC52,Research & Development,Research Scientist,1,0.213,Rendah,"RelationshipSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-59DCB42C5E,Research & Development,Laboratory Technician,1,0.035,Rendah,"JobRole_Laboratory Technician, YearsWithCurrManager, MonthlyIncome",No
+EMP-323320BA27,Research & Development,Research Director,4,0.012,Rendah,"NumCompaniesWorked, TrainingTimesLastYear, WorkLifeBalance",No
+EMP-D2A5D13059,Research & Development,Healthcare Representative,2,0.418,Sedang,"OverTime_Yes, BusinessTravel_Travel_Frequently, RelationshipSatisfaction",No
+EMP-4E039193BD,Research & Development,Research Director,5,0.011,Rendah,"YearsAtCompany, EnvironmentSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-5718D1CD77,Research & Development,Laboratory Technician,1,0.885,Tinggi,"NumCompaniesWorked, JobRole_Laboratory Technician, EducationField_Technical Degree",No
+EMP-3D30D1DF77,Research & Development,Laboratory Technician,2,0.211,Rendah,"OverTime_Yes, JobSatisfaction, JobRole_Laboratory Technician",No
+EMP-8E4D35C4AE,Sales,Sales Executive,2,0.425,Sedang,"OverTime_Yes, YearsInCurrentRole, TrainingTimesLastYear",No
+EMP-7626068590,Research & Development,Research Scientist,1,0.896,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, DistanceFromHome",Yes
+EMP-76426F5997,Research & Development,Manufacturing Director,4,0.066,Rendah,"OverTime_Yes, DistanceFromHome, YearsAtCompany",No
+EMP-E7C202F075,Research & Development,Research Scientist,1,0.364,Sedang,"BusinessTravel_Travel_Frequently, TrainingTimesLastYear, YearsInCurrentRole",No
+EMP-7F09E9BABE,Research & Development,Manufacturing Director,3,0.028,Rendah,"NumCompaniesWorked, EducationField_Life Sciences, RelationshipSatisfaction",No
+EMP-C7752CAA86,Research & Development,Manufacturing Director,2,0.094,Rendah,"JobInvolvement, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-DA33F15B15,Research & Development,Laboratory Technician,1,0.726,Tinggi,"OverTime_Yes, JobRole_Laboratory Technician, WorkLifeBalance",Yes
+EMP-96305EA822,Research & Development,Manufacturing Director,2,0.352,Sedang,"JobSatisfaction, BusinessTravel_Travel_Frequently, TotalWorkingYears",No
+EMP-66B61B7F11,Research & Development,Research Scientist,1,0.194,Rendah,"YearsWithCurrManager, YearsInCurrentRole, TotalWorkingYears",No
+EMP-24B8C977B5,Research & Development,Manufacturing Director,3,0.085,Rendah,"NumCompaniesWorked, EducationField_Technical Degree, YearsAtCompany",No
+EMP-064F6F634B,Research & Development,Healthcare Representative,3,0.528,Sedang,"YearsSinceLastPromotion, OverTime_Yes, YearsAtCompany",No
+EMP-3D553CF767,Research & Development,Research Director,3,0.05,Rendah,"OverTime_Yes, JobSatisfaction, EnvironmentSatisfaction",No
+EMP-2C9BE9B3C9,Research & Development,Research Scientist,1,0.892,Tinggi,"OverTime_Yes, JobSatisfaction, YearsWithCurrManager",Yes
+EMP-D3E7A4D97C,Research & Development,Laboratory Technician,1,0.727,Tinggi,"BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician, RelationshipSatisfaction",Yes
+EMP-69C1651D22,Research & Development,Manufacturing Director,2,0.063,Rendah,"YearsWithCurrManager, EducationField_Life Sciences, TotalWorkingYears",No
+EMP-3AD7E7DBD3,Research & Development,Laboratory Technician,1,0.885,Tinggi,"JobInvolvement, JobSatisfaction, JobRole_Laboratory Technician",No
+EMP-436A2A2F45,Research & Development,Healthcare Representative,2,0.274,Rendah,"EnvironmentSatisfaction, TrainingTimesLastYear, JobInvolvement",No
+EMP-57429A2F57,Research & Development,Healthcare Representative,3,0.074,Rendah,"YearsAtCompany, NumCompaniesWorked, JobInvolvement",No
+EMP-35F90066BA,Research & Development,Manufacturing Director,2,0.107,Rendah,"NumCompaniesWorked, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-5A35489DFA,Research & Development,Manufacturing Director,4,0.089,Rendah,"YearsAtCompany, YearsSinceLastPromotion, JobInvolvement",No
+EMP-63E5B6D53F,Research & Development,Manufacturing Director,2,0.185,Rendah,"EnvironmentSatisfaction, TotalWorkingYears, YearsWithCurrManager",No
+EMP-065A008B84,Research & Development,Laboratory Technician,1,0.274,Rendah,"JobRole_Laboratory Technician, TotalWorkingYears, RelationshipSatisfaction",No
+EMP-2B7962CE95,Sales,Manager,5,0.103,Rendah,"YearsWithCurrManager, YearsInCurrentRole, NumCompaniesWorked",No
+EMP-2CAFE2E29D,Research & Development,Laboratory Technician,1,0.355,Sedang,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-41898F850D,Research & Development,Manufacturing Director,4,0.15,Rendah,"OverTime_Yes, RelationshipSatisfaction, JobInvolvement",No
+EMP-7438F12F6C,Research & Development,Healthcare Representative,2,0.696,Tinggi,"JobInvolvement, EnvironmentSatisfaction, YearsWithCurrManager",Yes
+EMP-D47D3682FF,Research & Development,Healthcare Representative,2,0.299,Rendah,"OverTime_Yes, BusinessTravel_Travel_Frequently, YearsSinceLastPromotion",No
+EMP-FA0433E97C,Research & Development,Research Director,5,0.003,Rendah,"YearsAtCompany, JobInvolvement, YearsSinceLastPromotion",No
+EMP-349414D348,Sales,Sales Executive,2,0.774,Tinggi,"OverTime_Yes, NumCompaniesWorked, YearsWithCurrManager",No
+EMP-6759C26585,Sales,Sales Executive,2,0.74,Tinggi,"NumCompaniesWorked, JobInvolvement, DistanceFromHome",Yes
+EMP-C7E6A7759F,Sales,Manager,5,0.061,Rendah,"YearsAtCompany, JobInvolvement, EnvironmentSatisfaction",Yes
+EMP-569F93C8BD,Sales,Sales Executive,4,0.141,Rendah,"YearsSinceLastPromotion, OverTime_Yes, DistanceFromHome",No
+EMP-1D13C3581F,Sales,Sales Executive,2,0.006,Rendah,"YearsAtCompany, RelationshipSatisfaction, Department_Sales",No
+EMP-51B7989326,Research & Development,Laboratory Technician,1,0.568,Sedang,"YearsSinceLastPromotion, YearsAtCompany, JobSatisfaction",Yes
+EMP-0766CF1641,Research & Development,Manufacturing Director,3,0.837,Tinggi,"YearsAtCompany, OverTime_Yes, JobSatisfaction",No
+EMP-C324B365D5,Sales,Sales Representative,1,0.397,Sedang,"JobRole_Sales Representative, TotalWorkingYears, JobInvolvement",No
+EMP-0590F788EC,Sales,Manager,4,0.024,Rendah,"YearsWithCurrManager, Department_Sales, YearsAtCompany",No
+EMP-E6D6CC31E1,Research & Development,Laboratory Technician,1,0.598,Sedang,"NumCompaniesWorked, YearsSinceLastPromotion, DistanceFromHome",No
+EMP-56D271B7E9,Sales,Sales Executive,2,0.081,Rendah,"YearsAtCompany, YearsInCurrentRole, EnvironmentSatisfaction",No
+EMP-F732844FB8,Sales,Manager,3,0.581,Sedang,"OverTime_Yes, EducationField_Technical Degree, WorkLifeBalance",No
+EMP-22046A41A3,Human Resources,Human Resources,1,0.739,Tinggi,"DistanceFromHome, RelationshipSatisfaction, JobRole_Human Resources",No
+EMP-0E414ECCE3,Sales,Sales Executive,3,0.256,Rendah,"YearsAtCompany, BusinessTravel_Travel_Frequently, YearsSinceLastPromotion",No
+EMP-4DA01CBF06,Research & Development,Laboratory Technician,2,0.571,Sedang,"NumCompaniesWorked, EnvironmentSatisfaction, YearsWithCurrManager",Yes
+EMP-F1EB846023,Research & Development,Research Scientist,1,0.925,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, JobSatisfaction",Yes
+EMP-0D90A4685D,Sales,Sales Representative,1,0.65,Sedang,"OverTime_Yes, JobRole_Sales Representative, YearsWithCurrManager",No
+EMP-B7FF31E2BC,Sales,Sales Representative,1,0.424,Sedang,"JobRole_Sales Representative, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-A88E7F4460,Research & Development,Research Scientist,1,0.326,Rendah,"BusinessTravel_Travel_Frequently, RelationshipSatisfaction, YearsWithCurrManager",No
+EMP-75F6195281,Research & Development,Research Director,5,0.259,Rendah,"OverTime_Yes, YearsSinceLastPromotion, YearsInCurrentRole",No
+EMP-283A25DE52,Research & Development,Healthcare Representative,2,0.209,Rendah,"YearsWithCurrManager, RelationshipSatisfaction, JobSatisfaction",No
+EMP-7E65499A13,Sales,Sales Executive,2,0.53,Sedang,"YearsSinceLastPromotion, DistanceFromHome, JobSatisfaction",No
+EMP-CAD5854E39,Research & Development,Research Scientist,1,0.157,Rendah,"EnvironmentSatisfaction, BusinessTravel_Travel_Frequently, JobInvolvement",No
+EMP-428114482F,Research & Development,Research Director,5,0.012,Rendah,"NumCompaniesWorked, TrainingTimesLastYear, YearsWithCurrManager",No
+EMP-A00B9B6C09,Sales,Sales Executive,3,0.407,Sedang,"YearsSinceLastPromotion, YearsWithCurrManager, NumCompaniesWorked",No
+EMP-11B220FB02,Research & Development,Research Scientist,1,0.115,Rendah,"EnvironmentSatisfaction, BusinessTravel_Travel_Frequently, MonthlyIncome",No
+EMP-94BD14B3C4,Research & Development,Manufacturing Director,3,0.385,Sedang,"YearsSinceLastPromotion, YearsAtCompany, JobInvolvement",No
+EMP-5343929CFD,Research & Development,Manager,4,0.062,Rendah,"NumCompaniesWorked, JobSatisfaction, YearsSinceLastPromotion",No
+EMP-AD118CEFC3,Sales,Sales Executive,3,0.181,Rendah,"YearsWithCurrManager, DistanceFromHome, YearsInCurrentRole",No
+EMP-1F2951276F,Sales,Sales Representative,1,0.85,Tinggi,"OverTime_Yes, JobRole_Sales Representative, BusinessTravel_Travel_Frequently",Yes
+EMP-ACA2D925CD,Research & Development,Laboratory Technician,1,0.821,Tinggi,"JobSatisfaction, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-81302B0A73,Research & Development,Research Scientist,2,0.271,Rendah,"OverTime_Yes, YearsAtCompany, NumCompaniesWorked",No
+EMP-04ABC8343E,Research & Development,Research Scientist,1,0.47,Sedang,"OverTime_Yes, NumCompaniesWorked, EnvironmentSatisfaction",Yes
+EMP-70DA0FDD11,Research & Development,Healthcare Representative,3,0.454,Sedang,"JobSatisfaction, DistanceFromHome, EducationField_Technical Degree",Yes
+EMP-92873014D1,Research & Development,Laboratory Technician,1,0.653,Sedang,"EnvironmentSatisfaction, JobSatisfaction, JobRole_Laboratory Technician",No
+EMP-BB0CB95559,Research & Development,Manufacturing Director,2,0.339,Rendah,"JobSatisfaction, DistanceFromHome, TrainingTimesLastYear",No
+EMP-A7AD7931C4,Research & Development,Research Scientist,1,0.049,Rendah,"EducationField_Technical Degree, YearsAtCompany, EnvironmentSatisfaction",No
+EMP-93F286825E,Research & Development,Healthcare Representative,3,0.041,Rendah,"YearsAtCompany, RelationshipSatisfaction, JobInvolvement",No
+EMP-C7AA8254A5,Research & Development,Healthcare Representative,3,0.534,Sedang,"YearsSinceLastPromotion, EnvironmentSatisfaction, EducationField_Technical Degree",No
+EMP-4468A8C66C,Research & Development,Laboratory Technician,1,0.245,Rendah,"JobInvolvement, EnvironmentSatisfaction, JobRole_Laboratory Technician",No
+EMP-28AE8703E0,Research & Development,Manufacturing Director,3,0.039,Rendah,"BusinessTravel_Travel_Frequently, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-927BF09AF8,Research & Development,Research Scientist,2,0.095,Rendah,"MonthlyIncome, EducationField_Life Sciences, StockOptionLevel",No
+EMP-4BC733B78C,Human Resources,Human Resources,3,0.62,Sedang,"YearsAtCompany, NumCompaniesWorked, JobSatisfaction",Yes
+EMP-22F2F1CF2E,Research & Development,Healthcare Representative,3,0.037,Rendah,"JobInvolvement, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-147A61A179,Sales,Sales Executive,3,0.711,Tinggi,"OverTime_Yes, JobSatisfaction, EducationField_Technical Degree",Yes
+EMP-BA9ED91E1F,Research & Development,Research Scientist,2,0.513,Sedang,"DistanceFromHome, EnvironmentSatisfaction, YearsAtCompany",Yes
+EMP-EC72DBEB60,Research & Development,Laboratory Technician,1,0.311,Rendah,"EnvironmentSatisfaction, JobRole_Laboratory Technician, TotalWorkingYears",No
+EMP-BAB2B38EAB,Research & Development,Healthcare Representative,2,0.245,Rendah,"EnvironmentSatisfaction, BusinessTravel_Travel_Frequently, TrainingTimesLastYear",No
+EMP-0FB8C01B47,Sales,Sales Executive,2,0.142,Rendah,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-EDB2B65F98,Research & Development,Laboratory Technician,1,0.568,Sedang,"OverTime_Yes, JobRole_Laboratory Technician, EducationField_Technical Degree",Yes
+EMP-7982A8E9C5,Research & Development,Laboratory Technician,1,0.754,Tinggi,"EnvironmentSatisfaction, YearsWithCurrManager, JobRole_Laboratory Technician",Yes
+EMP-19614707A3,Research & Development,Research Scientist,1,0.983,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, DistanceFromHome",Yes
+EMP-3298B7E4B7,Research & Development,Manager,4,0.171,Rendah,"YearsSinceLastPromotion, YearsAtCompany, JobSatisfaction",No
+EMP-E3131BA4EE,Research & Development,Laboratory Technician,1,0.752,Tinggi,"EnvironmentSatisfaction, BusinessTravel_Travel_Frequently, YearsWithCurrManager",Yes
+EMP-239C60CFF1,Sales,Sales Executive,2,0.612,Sedang,"OverTime_Yes, BusinessTravel_Travel_Frequently, YearsWithCurrManager",Yes
+EMP-6A6BE27A86,Sales,Sales Executive,2,0.215,Rendah,"BusinessTravel_Travel_Frequently, TotalWorkingYears, YearsWithCurrManager",No
+EMP-11B58BEDD3,Research & Development,Research Scientist,1,0.032,Rendah,"YearsWithCurrManager, YearsInCurrentRole, JobInvolvement",No
+EMP-70B59C9F3D,Research & Development,Manager,4,0.019,Rendah,"EnvironmentSatisfaction, YearsWithCurrManager, WorkLifeBalance",No
+EMP-F30B485696,Sales,Sales Executive,2,0.032,Rendah,"YearsAtCompany, JobInvolvement, YearsSinceLastPromotion",No
+EMP-8CDE024979,Research & Development,Healthcare Representative,3,0.304,Rendah,"NumCompaniesWorked, YearsWithCurrManager, YearsSinceLastPromotion",No
+EMP-0F5457DBF8,Sales,Sales Executive,3,0.369,Sedang,"OverTime_Yes, JobInvolvement, Department_Sales",No
+EMP-FE4D031A85,Research & Development,Research Scientist,1,0.136,Rendah,"DistanceFromHome, RelationshipSatisfaction, TrainingTimesLastYear",No
+EMP-D2772EBB7F,Research & Development,Manufacturing Director,3,0.012,Rendah,"JobSatisfaction, WorkLifeBalance, YearsAtCompany",No
+EMP-E8DCF0B7C1,Sales,Manager,4,0.097,Rendah,"EnvironmentSatisfaction, YearsAtCompany, YearsSinceLastPromotion",No
+EMP-2C5E52368C,Sales,Sales Executive,3,0.54,Sedang,"NumCompaniesWorked, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-9AD1EA0514,Research & Development,Manufacturing Director,3,0.447,Sedang,"NumCompaniesWorked, DistanceFromHome, JobSatisfaction",No
+EMP-1318FFB552,Research & Development,Healthcare Representative,4,0.114,Rendah,"YearsSinceLastPromotion, YearsAtCompany, NumCompaniesWorked",Yes
+EMP-FEA3F79331,Research & Development,Research Director,5,0.127,Rendah,"YearsAtCompany, RelationshipSatisfaction, JobInvolvement",No
+EMP-B96E5E4461,Research & Development,Research Scientist,1,0.608,Sedang,"OverTime_Yes, EducationField_Technical Degree, TotalWorkingYears",No
+EMP-360A10A923,Research & Development,Laboratory Technician,2,0.501,Sedang,"NumCompaniesWorked, JobRole_Laboratory Technician, JobSatisfaction",No
+EMP-7892C0EC78,Research & Development,Manufacturing Director,2,0.102,Rendah,"EnvironmentSatisfaction, TrainingTimesLastYear, YearsAtCompany",No
+EMP-84F4B3187C,Sales,Sales Representative,1,0.465,Sedang,"JobRole_Sales Representative, BusinessTravel_Travel_Frequently, DistanceFromHome",No
+EMP-AE48D79B7E,Research & Development,Research Scientist,1,0.523,Sedang,"EnvironmentSatisfaction, WorkLifeBalance, RelationshipSatisfaction",No
+EMP-D8C36D177F,Sales,Sales Executive,2,0.149,Rendah,"BusinessTravel_Travel_Frequently, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-EEAED70724,Sales,Sales Executive,4,0.225,Rendah,"EducationField_Technical Degree, NumCompaniesWorked, JobInvolvement",No
+EMP-326593A98F,Research & Development,Manufacturing Director,2,0.312,Rendah,"BusinessTravel_Travel_Frequently, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-6531059215,Research & Development,Research Scientist,1,0.127,Rendah,"BusinessTravel_Travel_Frequently, YearsWithCurrManager, JobSatisfaction",No
+EMP-499AE11614,Research & Development,Laboratory Technician,2,0.78,Tinggi,"JobInvolvement, DistanceFromHome, YearsWithCurrManager",No
+EMP-39EC0B4B49,Research & Development,Manufacturing Director,2,0.604,Sedang,"OverTime_Yes, JobInvolvement, YearsAtCompany",No
+EMP-02D4600CA1,Human Resources,Human Resources,1,0.185,Rendah,"YearsWithCurrManager, YearsSinceLastPromotion, JobRole_Human Resources",No
+EMP-3D6E470A14,Research & Development,Research Scientist,1,0.509,Sedang,"OverTime_Yes, BusinessTravel_Travel_Frequently, YearsInCurrentRole",No
+EMP-A4F4B993A9,Research & Development,Laboratory Technician,1,0.37,Sedang,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",Yes
+EMP-1AB29B4B88,Sales,Sales Executive,2,0.855,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, JobSatisfaction",Yes
+EMP-146B3BC264,Research & Development,Laboratory Technician,1,0.761,Tinggi,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-4CEA32F217,Research & Development,Laboratory Technician,1,0.523,Sedang,"BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician, TotalWorkingYears",Yes
+EMP-9C245CC10C,Research & Development,Healthcare Representative,2,0.14,Rendah,"NumCompaniesWorked, DistanceFromHome, JobInvolvement",No
+EMP-69E855807D,Research & Development,Research Scientist,1,0.286,Rendah,"TrainingTimesLastYear, JobInvolvement, TotalWorkingYears",No
+EMP-B8787A3751,Sales,Sales Executive,2,0.205,Rendah,"RelationshipSatisfaction, EnvironmentSatisfaction, TotalWorkingYears",No
+EMP-353FB17F91,Human Resources,Human Resources,1,0.623,Sedang,"EducationField_Technical Degree, WorkLifeBalance, JobRole_Human Resources",No
+EMP-E3C2033032,Sales,Sales Executive,3,0.225,Rendah,"JobSatisfaction, DistanceFromHome, WorkLifeBalance",Yes
+EMP-1B5EBED59F,Research & Development,Research Director,3,0.228,Rendah,"YearsAtCompany, NumCompaniesWorked, BusinessTravel_Travel_Frequently",No
+EMP-A462689D61,Sales,Sales Executive,4,0.932,Tinggi,"YearsSinceLastPromotion, YearsAtCompany, OverTime_Yes",Yes
+EMP-7248E30CFF,Sales,Sales Executive,2,0.627,Sedang,"NumCompaniesWorked, JobSatisfaction, EnvironmentSatisfaction",No
+EMP-80D6FA0275,Research & Development,Laboratory Technician,1,0.492,Sedang,"YearsInCurrentRole, JobRole_Laboratory Technician, NumCompaniesWorked",No
+EMP-1D06A6F570,Research & Development,Laboratory Technician,1,0.794,Tinggi,"NumCompaniesWorked, JobRole_Laboratory Technician, DistanceFromHome",No
+EMP-0223CC2F11,Research & Development,Laboratory Technician,1,0.589,Sedang,"OverTime_Yes, YearsWithCurrManager, JobRole_Laboratory Technician",Yes
+EMP-821A0423CA,Research & Development,Laboratory Technician,1,0.101,Rendah,"EnvironmentSatisfaction, JobRole_Laboratory Technician, EducationField_Life Sciences",No
+EMP-EA87148FE0,Sales,Sales Executive,2,0.51,Sedang,"RelationshipSatisfaction, JobInvolvement, YearsAtCompany",No
+EMP-DBA66B42AE,Research & Development,Research Scientist,2,0.824,Tinggi,"OverTime_Yes, DistanceFromHome, BusinessTravel_Travel_Frequently",No
+EMP-9DB165F8AF,Research & Development,Manufacturing Director,3,0.056,Rendah,"YearsSinceLastPromotion, JobInvolvement, JobSatisfaction",No
+EMP-0BC17DC008,Research & Development,Healthcare Representative,2,0.157,Rendah,"YearsAtCompany, JobSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-8C71DCAD19,Research & Development,Laboratory Technician,1,0.407,Sedang,"BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician, TotalWorkingYears",No
+EMP-82135B4333,Sales,Sales Executive,2,0.917,Tinggi,"NumCompaniesWorked, JobInvolvement, EnvironmentSatisfaction",Yes
+EMP-F96FAAA886,Sales,Sales Representative,1,0.164,Rendah,"JobRole_Sales Representative, JobSatisfaction, YearsWithCurrManager",No
+EMP-4D11DB8948,Research & Development,Manager,5,0.058,Rendah,"JobSatisfaction, EducationField_Technical Degree, YearsWithCurrManager",No
+EMP-9FB568EBD4,Research & Development,Laboratory Technician,1,0.07,Rendah,"JobRole_Laboratory Technician, RelationshipSatisfaction, YearsAtCompany",No
+EMP-8C0A0A671D,Research & Development,Research Scientist,1,0.453,Sedang,"JobSatisfaction, YearsWithCurrManager, TotalWorkingYears",No
+EMP-133C222033,Research & Development,Research Scientist,1,0.567,Sedang,"OverTime_Yes, EnvironmentSatisfaction, YearsWithCurrManager",No
+EMP-0D3FFAEA6C,Research & Development,Manufacturing Director,2,0.067,Rendah,"YearsAtCompany, JobInvolvement, WorkLifeBalance",No
+EMP-02D5E2F52F,Research & Development,Laboratory Technician,1,0.859,Tinggi,"EnvironmentSatisfaction, JobRole_Laboratory Technician, TotalWorkingYears",No
+EMP-05F3D48938,Research & Development,Research Scientist,1,0.374,Sedang,"OverTime_Yes, YearsWithCurrManager, TotalWorkingYears",Yes
+EMP-7188EE9900,Research & Development,Manager,5,0.003,Rendah,"YearsSinceLastPromotion, JobLevel, EducationField_Life Sciences",No
+EMP-6D20898E65,Research & Development,Research Scientist,1,0.723,Tinggi,"OverTime_Yes, JobInvolvement, RelationshipSatisfaction",No
+EMP-975F922709,Research & Development,Research Scientist,1,0.604,Sedang,"OverTime_Yes, BusinessTravel_Travel_Frequently, YearsWithCurrManager",Yes
+EMP-A6D1A88EFA,Sales,Manager,4,0.749,Tinggi,"YearsSinceLastPromotion, YearsAtCompany, NumCompaniesWorked",No
+EMP-C6CD2278DF,Research & Development,Research Scientist,1,0.16,Rendah,"JobInvolvement, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-EA0C8B2D30,Human Resources,Human Resources,1,0.22,Rendah,"JobRole_Human Resources, TotalWorkingYears, EnvironmentSatisfaction",No
+EMP-664A68CBC4,Research & Development,Research Scientist,1,0.65,Sedang,"EnvironmentSatisfaction, JobSatisfaction, YearsWithCurrManager",Yes
+EMP-9E12EC89FF,Sales,Sales Executive,2,0.44,Sedang,"NumCompaniesWorked, DistanceFromHome, JobSatisfaction",No
+EMP-C3E3C84F6A,Sales,Sales Executive,2,0.528,Sedang,"BusinessTravel_Travel_Frequently, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-AF8744DBA5,Research & Development,Manager,4,0.009,Rendah,"JobSatisfaction, BusinessTravel_Travel_Frequently, YearsWithCurrManager",No
+EMP-38BC2DB5B9,Research & Development,Laboratory Technician,1,0.557,Sedang,"JobSatisfaction, JobRole_Laboratory Technician, DistanceFromHome",No
+EMP-97DB05AD02,Research & Development,Research Director,5,0.048,Rendah,"NumCompaniesWorked, RelationshipSatisfaction, YearsInCurrentRole",No
+EMP-CEE5B4EDEA,Sales,Sales Executive,2,0.275,Rendah,"OverTime_Yes, JobSatisfaction, DistanceFromHome",No
+EMP-52DC91CC68,Research & Development,Laboratory Technician,1,0.442,Sedang,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",Yes
+EMP-F8A3DCD9A8,Sales,Sales Executive,2,0.573,Sedang,"BusinessTravel_Travel_Frequently, DistanceFromHome, YearsWithCurrManager",No
+EMP-965E88B593,Research & Development,Laboratory Technician,1,0.118,Rendah,"JobInvolvement, JobRole_Laboratory Technician, MonthlyIncome",No
+EMP-BC73A46B9B,Research & Development,Laboratory Technician,2,0.13,Rendah,"YearsSinceLastPromotion, JobRole_Laboratory Technician, RelationshipSatisfaction",No
+EMP-776110DA2D,Research & Development,Research Scientist,2,0.146,Rendah,"YearsSinceLastPromotion, YearsAtCompany, DistanceFromHome",No
+EMP-D08B6C7526,Sales,Sales Representative,1,0.675,Sedang,"JobRole_Sales Representative, DistanceFromHome, YearsInCurrentRole",No
+EMP-098718FF96,Research & Development,Manufacturing Director,2,0.025,Rendah,"EducationField_Technical Degree, WorkLifeBalance, PercentSalaryHike",No
+EMP-7C9CA74723,Human Resources,Human Resources,2,0.062,Rendah,"NumCompaniesWorked, JobSatisfaction, RelationshipSatisfaction",No
+EMP-3FBCA327DA,Sales,Sales Executive,2,0.069,Rendah,"OverTime_Yes, YearsAtCompany, EnvironmentSatisfaction",No
+EMP-CE3C8851D8,Research & Development,Laboratory Technician,1,0.586,Sedang,"BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician, TotalWorkingYears",No
+EMP-1153FF377F,Research & Development,Research Scientist,2,0.269,Rendah,"OverTime_Yes, BusinessTravel_Travel_Frequently, NumCompaniesWorked",No
+EMP-4AB2AA2090,Research & Development,Manufacturing Director,3,0.681,Sedang,"OverTime_Yes, JobInvolvement, YearsSinceLastPromotion",No
+EMP-AEBC46FE6A,Research & Development,Research Scientist,1,0.054,Rendah,"YearsAtCompany, EnvironmentSatisfaction, YearsSinceLastPromotion",No
+EMP-916D136723,Sales,Sales Executive,2,0.667,Sedang,"NumCompaniesWorked, EducationField_Technical Degree, YearsInCurrentRole",No
+EMP-E9DDA31741,Sales,Sales Executive,2,0.303,Rendah,"YearsWithCurrManager, TotalWorkingYears, Department_Sales",No
+EMP-259BA668CF,Research & Development,Research Scientist,1,0.316,Rendah,"OverTime_Yes, YearsSinceLastPromotion, YearsAtCompany",No
+EMP-F079296CA4,Research & Development,Research Director,3,0.468,Sedang,"OverTime_Yes, EnvironmentSatisfaction, DistanceFromHome",No
+EMP-48E4917760,Sales,Sales Executive,3,0.186,Rendah,"OverTime_Yes, YearsAtCompany, JobInvolvement",No
+EMP-56A093B47E,Research & Development,Research Scientist,1,0.734,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, JobSatisfaction",No
+EMP-2D34DE3A62,Research & Development,Manufacturing Director,3,0.026,Rendah,"NumCompaniesWorked, BusinessTravel_Travel_Frequently, WorkLifeBalance",No
+EMP-E834617321,Research & Development,Research Scientist,1,0.057,Rendah,"YearsSinceLastPromotion, EnvironmentSatisfaction, YearsAtCompany",No
+EMP-356D101A98,Research & Development,Research Scientist,1,0.798,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, YearsWithCurrManager",Yes
+EMP-0E1C2E2C54,Research & Development,Research Scientist,1,0.044,Rendah,"EnvironmentSatisfaction, TotalWorkingYears, RelationshipSatisfaction",No
+EMP-263733FB5F,Research & Development,Research Director,4,0.001,Rendah,"RelationshipSatisfaction, YearsAtCompany, TrainingTimesLastYear",No
+EMP-B1D2CE3C90,Research & Development,Healthcare Representative,2,0.479,Sedang,"OverTime_Yes, JobSatisfaction, YearsWithCurrManager",No
+EMP-A1AA5AA8AF,Research & Development,Healthcare Representative,2,0.243,Rendah,"JobSatisfaction, DistanceFromHome, JobInvolvement",No
+EMP-6EB1016E90,Sales,Sales Executive,2,0.163,Rendah,"YearsInCurrentRole, NumCompaniesWorked, JobInvolvement",No
+EMP-06CEFD2517,Research & Development,Research Director,5,0.01,Rendah,"JobInvolvement, JobLevel, TrainingTimesLastYear",No
+EMP-A5F51E0B2C,Research & Development,Manager,5,0.033,Rendah,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-EABA5747B9,Research & Development,Research Scientist,1,0.244,Rendah,"BusinessTravel_Travel_Frequently, EducationField_Technical Degree, YearsAtCompany",No
+EMP-14C2F4AB88,Research & Development,Laboratory Technician,1,0.69,Sedang,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",No
+EMP-649295B8E3,Research & Development,Research Scientist,1,0.117,Rendah,"EnvironmentSatisfaction, TotalWorkingYears, MonthlyIncome",No
+EMP-397D75BD82,Research & Development,Healthcare Representative,2,0.37,Sedang,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-456C0FD119,Research & Development,Research Director,5,0.022,Rendah,"YearsWithCurrManager, YearsInCurrentRole, NumCompaniesWorked",No
+EMP-24383DC3ED,Research & Development,Research Director,4,0.01,Rendah,"JobInvolvement, WorkLifeBalance, TrainingTimesLastYear",No
+EMP-BFA70AB1A0,Research & Development,Research Scientist,1,0.187,Rendah,"YearsWithCurrManager, YearsInCurrentRole, EducationField_Technical Degree",No
+EMP-D704687CCD,Sales,Manager,5,0.108,Rendah,"YearsAtCompany, NumCompaniesWorked, EnvironmentSatisfaction",No
+EMP-3B456ACD19,Sales,Sales Executive,3,0.041,Rendah,"OverTime_Yes, Department_Sales, YearsAtCompany",No
+EMP-EA61A06BCE,Research & Development,Research Scientist,1,0.75,Tinggi,"OverTime_Yes, DistanceFromHome, YearsInCurrentRole",No
+EMP-E5F356FB26,Research & Development,Research Scientist,1,0.107,Rendah,"YearsInCurrentRole, TotalWorkingYears, YearsWithCurrManager",No
+EMP-202A277643,Sales,Sales Representative,1,0.979,Tinggi,"OverTime_Yes, JobInvolvement, JobRole_Sales Representative",Yes
+EMP-CC4441E6DC,Research & Development,Research Scientist,1,0.698,Tinggi,"OverTime_Yes, YearsWithCurrManager, MonthlyIncome",No
+EMP-8416A70738,Sales,Manager,5,0.649,Sedang,"YearsAtCompany, OverTime_Yes, JobInvolvement",Yes
+EMP-812102233C,Research & Development,Healthcare Representative,4,0.536,Sedang,"YearsAtCompany, YearsSinceLastPromotion, OverTime_Yes",No
+EMP-9DEBAD7F49,Research & Development,Laboratory Technician,1,0.94,Tinggi,"EnvironmentSatisfaction, BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician",Yes
+EMP-7623E4F557,Sales,Manager,5,0.057,Rendah,"YearsAtCompany, JobInvolvement, JobSatisfaction",No
+EMP-11F6DCAAE8,Sales,Sales Executive,2,0.744,Tinggi,"OverTime_Yes, JobSatisfaction, TotalWorkingYears",No
+EMP-D49324242E,Sales,Manager,5,0.523,Sedang,"YearsAtCompany, YearsSinceLastPromotion, OverTime_Yes",No
+EMP-E4C0AA598D,Research & Development,Manufacturing Director,3,0.046,Rendah,"NumCompaniesWorked, YearsSinceLastPromotion, DistanceFromHome",No
+EMP-FA446EADE7,Research & Development,Laboratory Technician,2,0.222,Rendah,"BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician, YearsSinceLastPromotion",No
+EMP-A05AFD02EA,Research & Development,Laboratory Technician,1,0.827,Tinggi,"OverTime_Yes, BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician",No
+EMP-C94B0C88C1,Research & Development,Manager,5,0.037,Rendah,"YearsAtCompany, YearsSinceLastPromotion, JobSatisfaction",No
+EMP-79457E5CC9,Human Resources,Human Resources,2,0.126,Rendah,"BusinessTravel_Travel_Frequently, JobInvolvement, YearsAtCompany",No
+EMP-B5515D234D,Research & Development,Research Scientist,1,0.381,Sedang,"OverTime_Yes, TotalWorkingYears, YearsWithCurrManager",No
+EMP-F8D07ABDE9,Research & Development,Research Scientist,2,0.518,Sedang,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-EC19577200,Sales,Sales Executive,3,0.308,Rendah,"YearsSinceLastPromotion, YearsAtCompany, JobInvolvement",No
+EMP-75071AEF05,Research & Development,Manufacturing Director,2,0.399,Sedang,"OverTime_Yes, NumCompaniesWorked, YearsAtCompany",No
+EMP-86D68ED8B9,Research & Development,Healthcare Representative,3,0.028,Rendah,"EnvironmentSatisfaction, YearsAtCompany, DistanceFromHome",Yes
+EMP-511FA1856A,Research & Development,Laboratory Technician,1,0.801,Tinggi,"OverTime_Yes, BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician",No
+EMP-B70943C7E6,Research & Development,Laboratory Technician,1,0.773,Tinggi,"YearsSinceLastPromotion, BusinessTravel_Travel_Frequently, YearsInCurrentRole",No
+EMP-0FB4C9F981,Research & Development,Manufacturing Director,2,0.166,Rendah,"OverTime_Yes, NumCompaniesWorked, EducationField_Life Sciences",No
+EMP-B137F17BBB,Research & Development,Laboratory Technician,1,0.708,Tinggi,"OverTime_Yes, YearsSinceLastPromotion, JobRole_Laboratory Technician",Yes
+EMP-6AFFF942DB,Research & Development,Research Scientist,1,0.741,Tinggi,"JobSatisfaction, EducationField_Technical Degree, YearsWithCurrManager",No
+EMP-8926EF5B99,Research & Development,Research Scientist,1,0.213,Rendah,"YearsWithCurrManager, TotalWorkingYears, YearsInCurrentRole",No
+EMP-E5FB72AC4D,Sales,Sales Executive,2,0.018,Rendah,"YearsAtCompany, Department_Sales, EducationField_Life Sciences",No
+EMP-75662519DE,Research & Development,Manager,5,0.225,Rendah,"BusinessTravel_Travel_Frequently, YearsWithCurrManager, DistanceFromHome",No
+EMP-327063A7BD,Research & Development,Manager,4,0.803,Tinggi,"YearsSinceLastPromotion, YearsAtCompany, OverTime_Yes",No
+EMP-3D38F22CA0,Research & Development,Research Scientist,1,0.095,Rendah,"EnvironmentSatisfaction, DistanceFromHome, TotalWorkingYears",No
+EMP-9F5DCCCBD1,Research & Development,Laboratory Technician,2,0.154,Rendah,"JobRole_Laboratory Technician, YearsWithCurrManager, RelationshipSatisfaction",Yes
+EMP-A3BDF003AF,Research & Development,Research Scientist,1,0.47,Sedang,"JobSatisfaction, DistanceFromHome, RelationshipSatisfaction",Yes
+EMP-8114DFE4B5,Research & Development,Laboratory Technician,2,0.697,Tinggi,"EnvironmentSatisfaction, YearsSinceLastPromotion, JobRole_Laboratory Technician",No
+EMP-B8D3E518A3,Research & Development,Healthcare Representative,3,0.06,Rendah,"EducationField_Technical Degree, TrainingTimesLastYear, RelationshipSatisfaction",No
+EMP-C85A0B60F8,Human Resources,Human Resources,1,0.292,Rendah,"JobSatisfaction, NumCompaniesWorked, YearsSinceLastPromotion",No
+EMP-434845B5BA,Research & Development,Laboratory Technician,2,0.07,Rendah,"JobInvolvement, YearsSinceLastPromotion, JobRole_Laboratory Technician",No
+EMP-B6BB2E372F,Research & Development,Research Director,4,0.227,Rendah,"OverTime_Yes, DistanceFromHome, JobSatisfaction",No
+EMP-5857470E06,Sales,Sales Executive,3,0.904,Tinggi,"OverTime_Yes, YearsWithCurrManager, DistanceFromHome",Yes
+EMP-698CA5BD92,Sales,Sales Executive,3,0.89,Tinggi,"OverTime_Yes, NumCompaniesWorked, YearsSinceLastPromotion",Yes
+EMP-16C4DF1521,Research & Development,Manager,3,0.27,Rendah,"OverTime_Yes, JobSatisfaction, YearsInCurrentRole",No
+EMP-60935888E6,Research & Development,Manufacturing Director,2,0.163,Rendah,"EnvironmentSatisfaction, RelationshipSatisfaction, DistanceFromHome",No
+EMP-6ED8D041B0,Sales,Sales Executive,3,0.09,Rendah,"OverTime_Yes, YearsSinceLastPromotion, RelationshipSatisfaction",No
+EMP-29CC2B0F27,Sales,Sales Executive,2,0.828,Tinggi,"YearsSinceLastPromotion, YearsAtCompany, JobInvolvement",No
+EMP-BF9F775CC5,Sales,Sales Representative,1,0.906,Tinggi,"OverTime_Yes, JobRole_Sales Representative, BusinessTravel_Travel_Frequently",Yes
+EMP-44315FFEBC,Research & Development,Laboratory Technician,1,0.393,Sedang,"EnvironmentSatisfaction, JobSatisfaction, JobRole_Laboratory Technician",Yes
+EMP-9EC0BEF71E,Research & Development,Manager,4,0.027,Rendah,"YearsAtCompany, OverTime_Yes, WorkLifeBalance",No
+EMP-C4FC7AA186,Research & Development,Manager,5,0.016,Rendah,"YearsAtCompany, YearsSinceLastPromotion, JobInvolvement",No
+EMP-EB0ABBD7E2,Human Resources,Manager,5,0.094,Rendah,"YearsSinceLastPromotion, NumCompaniesWorked, RelationshipSatisfaction",No
+EMP-E3F490F6D2,Research & Development,Research Scientist,1,0.264,Rendah,"NumCompaniesWorked, YearsWithCurrManager, TrainingTimesLastYear",No
+EMP-3C207A0F86,Research & Development,Healthcare Representative,3,0.015,Rendah,"TrainingTimesLastYear, WorkLifeBalance, YearsAtCompany",No
+EMP-9B9306EAC8,Research & Development,Research Scientist,2,0.11,Rendah,"YearsSinceLastPromotion, YearsAtCompany, StockOptionLevel",No
+EMP-FCCCCAEB39,Sales,Sales Executive,2,0.16,Rendah,"JobSatisfaction, BusinessTravel_Travel_Frequently, Department_Sales",No
+EMP-2F5FB34FD7,Research & Development,Research Scientist,2,0.785,Tinggi,"OverTime_Yes, BusinessTravel_Travel_Frequently, YearsWithCurrManager",No
+EMP-4D85591D7D,Human Resources,Manager,4,0.22,Rendah,"YearsAtCompany, OverTime_Yes, JobSatisfaction",No
+EMP-5D60ECBB17,Sales,Sales Executive,2,0.078,Rendah,"JobSatisfaction, EnvironmentSatisfaction, Department_Sales",No
+EMP-65B0D516E7,Sales,Sales Executive,2,0.298,Rendah,"YearsSinceLastPromotion, JobSatisfaction, YearsAtCompany",No
+EMP-D2223B58ED,Research & Development,Laboratory Technician,1,0.189,Rendah,"JobRole_Laboratory Technician, DistanceFromHome, YearsWithCurrManager",No
+EMP-FFB8791584,Research & Development,Manufacturing Director,3,0.254,Rendah,"OverTime_Yes, NumCompaniesWorked, JobSatisfaction",Yes
+EMP-3239C5A5B6,Research & Development,Laboratory Technician,1,0.236,Rendah,"JobRole_Laboratory Technician, YearsInCurrentRole, EnvironmentSatisfaction",No
+EMP-D8DEF263F6,Sales,Sales Executive,2,0.542,Sedang,"YearsAtCompany, EnvironmentSatisfaction, JobSatisfaction",No
+EMP-9FD85D32B7,Research & Development,Manufacturing Director,3,0.035,Rendah,"YearsAtCompany, PercentSalaryHike, TrainingTimesLastYear",No
+EMP-3D5E5B01B2,Sales,Sales Representative,1,0.373,Sedang,"NumCompaniesWorked, JobRole_Sales Representative, YearsWithCurrManager",No
+EMP-FF068ED9C6,Research & Development,Manufacturing Director,4,0.309,Rendah,"EducationField_Technical Degree, JobInvolvement, TrainingTimesLastYear",No
+EMP-00A50DC788,Research & Development,Laboratory Technician,1,0.041,Rendah,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",No
+EMP-D5248A25D9,Research & Development,Laboratory Technician,2,0.18,Rendah,"YearsWithCurrManager, JobRole_Laboratory Technician, TrainingTimesLastYear",No
+EMP-0DF50E1992,Sales,Sales Executive,2,0.732,Tinggi,"JobInvolvement, BusinessTravel_Travel_Frequently, YearsWithCurrManager",No
+EMP-7E53049E05,Sales,Sales Executive,4,0.781,Tinggi,"YearsAtCompany, OverTime_Yes, EnvironmentSatisfaction",Yes
+EMP-D97B71FC1A,Research & Development,Manufacturing Director,4,0.63,Sedang,"YearsSinceLastPromotion, YearsAtCompany, OverTime_Yes",No
+EMP-EF8E38DCFB,Research & Development,Research Scientist,1,0.3,Rendah,"EnvironmentSatisfaction, DistanceFromHome, YearsWithCurrManager",No
+EMP-401F3E45A6,Research & Development,Healthcare Representative,2,0.096,Rendah,"YearsSinceLastPromotion, YearsAtCompany, TrainingTimesLastYear",No
+EMP-2AC76D717D,Research & Development,Laboratory Technician,2,0.67,Sedang,"YearsSinceLastPromotion, DistanceFromHome, JobRole_Laboratory Technician",No
+EMP-E1325FB553,Sales,Sales Representative,1,0.805,Tinggi,"NumCompaniesWorked, JobRole_Sales Representative, BusinessTravel_Travel_Frequently",Yes
+EMP-2AD28AA9F8,Sales,Sales Executive,2,0.703,Tinggi,"OverTime_Yes, BusinessTravel_Travel_Frequently, TrainingTimesLastYear",Yes
+EMP-11E86B0719,Research & Development,Research Scientist,1,0.038,Rendah,"BusinessTravel_Travel_Frequently, TotalWorkingYears, YearsInCurrentRole",No
+EMP-321E324026,Research & Development,Healthcare Representative,2,0.095,Rendah,"YearsAtCompany, EducationField_Technical Degree, YearsSinceLastPromotion",No
+EMP-7116BB21F3,Sales,Sales Executive,2,0.655,Sedang,"DistanceFromHome, JobSatisfaction, TrainingTimesLastYear",No
+EMP-B0D2DA47A4,Research & Development,Manufacturing Director,2,0.323,Rendah,"OverTime_Yes, YearsSinceLastPromotion, DistanceFromHome",Yes
+EMP-9334C63A34,Sales,Sales Executive,2,0.563,Sedang,"OverTime_Yes, EnvironmentSatisfaction, DistanceFromHome",No
+EMP-87D798B7DE,Sales,Sales Executive,3,0.479,Sedang,"BusinessTravel_Travel_Frequently, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-5D233B23F7,Research & Development,Research Scientist,2,0.402,Sedang,"OverTime_Yes, BusinessTravel_Travel_Frequently, DistanceFromHome",No
+EMP-8A5D0E04BA,Research & Development,Research Scientist,1,0.58,Sedang,"OverTime_Yes, NumCompaniesWorked, MonthlyIncome",No
+EMP-DC8C264383,Sales,Sales Executive,2,0.415,Sedang,"BusinessTravel_Travel_Frequently, NumCompaniesWorked, RelationshipSatisfaction",No
+EMP-607F63E6C4,Sales,Sales Executive,2,0.706,Tinggi,"OverTime_Yes, RelationshipSatisfaction, TotalWorkingYears",No
+EMP-C11C036CD3,Research & Development,Healthcare Representative,3,0.023,Rendah,"DistanceFromHome, PerformanceRating, TrainingTimesLastYear",No
+EMP-2627958832,Sales,Sales Executive,2,0.542,Sedang,"EnvironmentSatisfaction, DistanceFromHome, YearsWithCurrManager",No
+EMP-96E6BFD6E5,Research & Development,Manufacturing Director,4,0.235,Rendah,"OverTime_Yes, DistanceFromHome, BusinessTravel_Travel_Frequently",No
+EMP-AE7D4BC3C6,Research & Development,Research Scientist,2,0.72,Tinggi,"YearsAtCompany, OverTime_Yes, EnvironmentSatisfaction",No
+EMP-4F246FE7CA,Sales,Sales Executive,2,0.533,Sedang,"OverTime_Yes, JobInvolvement, YearsInCurrentRole",No
+EMP-0A2335831D,Research & Development,Research Scientist,1,0.713,Tinggi,"OverTime_Yes, YearsSinceLastPromotion, YearsInCurrentRole",Yes
+EMP-F081C8CC1C,Research & Development,Research Scientist,1,0.529,Sedang,"EnvironmentSatisfaction, YearsWithCurrManager, JobInvolvement",No
+EMP-94EF80657C,Human Resources,Manager,4,0.043,Rendah,"YearsAtCompany, JobSatisfaction, EducationField_Human Resources",No
+EMP-BE90860237,Research & Development,Laboratory Technician,1,0.538,Sedang,"NumCompaniesWorked, JobSatisfaction, JobRole_Laboratory Technician",No
+EMP-03C5945D39,Research & Development,Laboratory Technician,1,0.507,Sedang,"EnvironmentSatisfaction, JobRole_Laboratory Technician, RelationshipSatisfaction",No
+EMP-CDE98C5099,Research & Development,Manufacturing Director,3,0.324,Rendah,"BusinessTravel_Travel_Frequently, DistanceFromHome, YearsWithCurrManager",No
+EMP-152F2CAA7E,Research & Development,Laboratory Technician,1,0.746,Tinggi,"EnvironmentSatisfaction, JobRole_Laboratory Technician, EducationField_Technical Degree",No
+EMP-06FD314045,Research & Development,Laboratory Technician,1,0.242,Rendah,"JobSatisfaction, JobRole_Laboratory Technician, MonthlyIncome",No
+EMP-364AA1E1A5,Human Resources,Human Resources,3,0.591,Sedang,"JobSatisfaction, RelationshipSatisfaction, JobInvolvement",No
+EMP-C4EE76A7D2,Research & Development,Laboratory Technician,2,0.905,Tinggi,"DistanceFromHome, EnvironmentSatisfaction, JobSatisfaction",Yes
+EMP-3036741AC7,Research & Development,Healthcare Representative,3,0.682,Sedang,"OverTime_Yes, YearsSinceLastPromotion, BusinessTravel_Travel_Frequently",Yes
+EMP-4EB32D17F9,Research & Development,Research Director,4,0.051,Rendah,"YearsSinceLastPromotion, YearsAtCompany, NumCompaniesWorked",No
+EMP-79D8D08AFA,Research & Development,Research Director,5,0.013,Rendah,"OverTime_Yes, JobSatisfaction, YearsAtCompany",No
+EMP-9586176DA6,Research & Development,Research Director,4,0.001,Rendah,"YearsWithCurrManager, EnvironmentSatisfaction, EducationField_Life Sciences",No
+EMP-3A3C09B51A,Sales,Sales Executive,2,0.738,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, YearsWithCurrManager",No
+EMP-A84AD02594,Sales,Sales Representative,1,0.872,Tinggi,"JobInvolvement, JobRole_Sales Representative, BusinessTravel_Travel_Frequently",Yes
+EMP-550FDEC433,Sales,Sales Executive,2,0.35,Sedang,"NumCompaniesWorked, JobSatisfaction, YearsWithCurrManager",No
+EMP-49D712481F,Research & Development,Research Director,4,0.233,Rendah,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-4ED677F6C6,Research & Development,Research Scientist,1,0.158,Rendah,"JobSatisfaction, BusinessTravel_Travel_Frequently, NumCompaniesWorked",No
+EMP-6535E393FD,Research & Development,Research Scientist,1,0.478,Sedang,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-E423C68C2E,Research & Development,Laboratory Technician,1,0.579,Sedang,"JobSatisfaction, YearsInCurrentRole, JobRole_Laboratory Technician",No
+EMP-9331074177,Research & Development,Laboratory Technician,2,0.5,Sedang,"EnvironmentSatisfaction, JobRole_Laboratory Technician, JobInvolvement",No
+EMP-7A2313076D,Sales,Sales Executive,2,0.63,Sedang,"JobSatisfaction, RelationshipSatisfaction, JobInvolvement",No
+EMP-19B2A55230,Research & Development,Research Scientist,1,0.441,Sedang,"NumCompaniesWorked, EnvironmentSatisfaction, EducationField_Technical Degree",No
+EMP-E23E6D70BE,Sales,Sales Representative,1,0.935,Tinggi,"EnvironmentSatisfaction, JobRole_Sales Representative, JobSatisfaction",Yes
+EMP-1A0F3C4B3F,Research & Development,Laboratory Technician,1,0.425,Sedang,"JobRole_Laboratory Technician, EducationField_Technical Degree, WorkLifeBalance",No
+EMP-85105DF760,Research & Development,Research Scientist,1,0.148,Rendah,"EnvironmentSatisfaction, JobSatisfaction, YearsWithCurrManager",No
+EMP-C8B2F2B348,Research & Development,Research Director,4,0.011,Rendah,"YearsAtCompany, EnvironmentSatisfaction, YearsSinceLastPromotion",No
+EMP-2170374964,Sales,Sales Executive,2,0.252,Rendah,"OverTime_Yes, TotalWorkingYears, Department_Sales",No
+EMP-7052B3AB5C,Sales,Sales Executive,2,0.084,Rendah,"Department_Sales, WorkLifeBalance, NumCompaniesWorked",No
+EMP-0F1982EA78,Research & Development,Laboratory Technician,1,0.436,Sedang,"JobRole_Laboratory Technician, NumCompaniesWorked, RelationshipSatisfaction",No
+EMP-F960481200,Research & Development,Research Scientist,1,0.495,Sedang,"OverTime_Yes, RelationshipSatisfaction, YearsInCurrentRole",No
+EMP-FFB5E2174A,Research & Development,Laboratory Technician,2,0.021,Rendah,"JobRole_Laboratory Technician, PercentSalaryHike, MonthlyIncome",No
+EMP-D2DBEF8E3F,Sales,Sales Executive,3,0.213,Rendah,"YearsSinceLastPromotion, EnvironmentSatisfaction, YearsAtCompany",No
+EMP-6C648A6BE3,Sales,Sales Executive,3,0.103,Rendah,"EnvironmentSatisfaction, RelationshipSatisfaction, TrainingTimesLastYear",Yes
+EMP-A9517ED48A,Research & Development,Laboratory Technician,1,0.763,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, JobSatisfaction",Yes
+EMP-C63AC90695,Research & Development,Manufacturing Director,3,0.113,Rendah,"BusinessTravel_Travel_Frequently, RelationshipSatisfaction, YearsAtCompany",Yes
+EMP-693C0638A3,Research & Development,Healthcare Representative,3,0.185,Rendah,"OverTime_Yes, JobInvolvement, JobSatisfaction",No
+EMP-2AE9721CAB,Human Resources,Human Resources,1,0.345,Rendah,"NumCompaniesWorked, YearsWithCurrManager, JobRole_Human Resources",No
+EMP-C86318D935,Research & Development,Laboratory Technician,1,0.926,Tinggi,"OverTime_Yes, BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician",Yes
+EMP-DCCE35E3E5,Research & Development,Manufacturing Director,3,0.559,Sedang,"OverTime_Yes, DistanceFromHome, EducationField_Technical Degree",No
+EMP-4E579354E1,Sales,Sales Executive,2,0.219,Rendah,"JobSatisfaction, RelationshipSatisfaction, YearsWithCurrManager",No
+EMP-AF8522E628,Human Resources,Human Resources,1,0.508,Sedang,"EnvironmentSatisfaction, EducationField_Technical Degree, TrainingTimesLastYear",Yes
+EMP-402815A2FF,Research & Development,Research Director,3,0.004,Rendah,"JobInvolvement, YearsSinceLastPromotion, JobSatisfaction",No
+EMP-09F17184F7,Sales,Sales Executive,2,0.203,Rendah,"JobSatisfaction, TotalWorkingYears, Department_Sales",No
+EMP-1F70323D44,Research & Development,Laboratory Technician,1,0.22,Rendah,"JobRole_Laboratory Technician, JobInvolvement, YearsInCurrentRole",No
+EMP-668BE8AF5D,Research & Development,Research Director,4,0.027,Rendah,"YearsSinceLastPromotion, JobSatisfaction, WorkLifeBalance",No
+EMP-BAB0BF3E60,Research & Development,Healthcare Representative,2,0.201,Rendah,"EnvironmentSatisfaction, EducationField_Technical Degree, TrainingTimesLastYear",No
+EMP-A03614DC82,Research & Development,Research Scientist,1,0.053,Rendah,"YearsInCurrentRole, YearsWithCurrManager, MonthlyIncome",No
+EMP-239C7F80B6,Research & Development,Research Scientist,1,0.331,Rendah,"DistanceFromHome, YearsInCurrentRole, JobSatisfaction",No
+EMP-BED7B607BC,Sales,Sales Executive,2,0.394,Sedang,"JobSatisfaction, BusinessTravel_Travel_Frequently, RelationshipSatisfaction",No
+EMP-29CBBCE44F,Sales,Sales Executive,2,0.253,Rendah,"JobInvolvement, YearsAtCompany, JobSatisfaction",No
+EMP-D8F0E57CAB,Sales,Sales Executive,2,0.381,Sedang,"NumCompaniesWorked, YearsInCurrentRole, TotalWorkingYears",No
+EMP-6614D9F3FB,Research & Development,Laboratory Technician,1,0.501,Sedang,"EnvironmentSatisfaction, BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician",No
+EMP-D9031EFF35,Sales,Sales Executive,2,0.575,Sedang,"NumCompaniesWorked, EnvironmentSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-8EBA425AB5,Research & Development,Research Scientist,1,0.209,Rendah,"YearsWithCurrManager, YearsInCurrentRole, EducationField_Technical Degree",No
+EMP-B98160BDEC,Research & Development,Research Scientist,2,0.033,Rendah,"YearsAtCompany, RelationshipSatisfaction, EnvironmentSatisfaction",No
+EMP-D0E2F23E96,Research & Development,Healthcare Representative,3,0.007,Rendah,"JobSatisfaction, RelationshipSatisfaction, YearsAtCompany",No
+EMP-4BB0B55479,Research & Development,Research Director,4,0.209,Rendah,"YearsAtCompany, NumCompaniesWorked, JobSatisfaction",No
+EMP-975D589081,Sales,Sales Representative,1,0.745,Tinggi,"EnvironmentSatisfaction, JobRole_Sales Representative, BusinessTravel_Travel_Frequently",Yes
+EMP-42CEFA0E97,Sales,Sales Executive,2,0.973,Tinggi,"EnvironmentSatisfaction, BusinessTravel_Travel_Frequently, YearsWithCurrManager",Yes
+EMP-74EB0B6CAB,Sales,Sales Executive,2,0.882,Tinggi,"YearsSinceLastPromotion, OverTime_Yes, YearsAtCompany",Yes
+EMP-B9A3AC50F6,Sales,Sales Representative,1,0.475,Sedang,"JobRole_Sales Representative, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-EE1A7954C8,Research & Development,Laboratory Technician,1,0.986,Tinggi,"OverTime_Yes, JobSatisfaction, BusinessTravel_Travel_Frequently",Yes
+EMP-2500FBE6EC,Sales,Sales Representative,1,0.285,Rendah,"JobRole_Sales Representative, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-623FA785E6,Research & Development,Manufacturing Director,3,0.845,Tinggi,"OverTime_Yes, BusinessTravel_Travel_Frequently, NumCompaniesWorked",No
+EMP-2F48F1AD1A,Sales,Sales Executive,2,0.117,Rendah,"DistanceFromHome, JobInvolvement, YearsAtCompany",No
+EMP-598214B6F1,Human Resources,Human Resources,1,0.101,Rendah,"RelationshipSatisfaction, JobRole_Human Resources, MonthlyIncome",No
+EMP-CFBB713C09,Research & Development,Healthcare Representative,2,0.21,Rendah,"OverTime_Yes, TotalWorkingYears, YearsWithCurrManager",No
+EMP-718B5E64D5,Research & Development,Laboratory Technician,1,0.7,Tinggi,"NumCompaniesWorked, EnvironmentSatisfaction, JobRole_Laboratory Technician",No
+EMP-60FE6AEC2B,Sales,Sales Executive,2,0.442,Sedang,"OverTime_Yes, YearsWithCurrManager, Department_Sales",No
+EMP-4022C9805D,Research & Development,Laboratory Technician,1,0.916,Tinggi,"NumCompaniesWorked, JobSatisfaction, BusinessTravel_Travel_Frequently",Yes
+EMP-A8A929F7E7,Research & Development,Research Scientist,1,0.397,Sedang,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-BABF764B66,Sales,Sales Executive,2,0.556,Sedang,"JobSatisfaction, BusinessTravel_Travel_Frequently, YearsInCurrentRole",No
+EMP-15A0781EC7,Research & Development,Laboratory Technician,2,0.374,Sedang,"JobSatisfaction, JobRole_Laboratory Technician, RelationshipSatisfaction",No
+EMP-EB38FE557E,Research & Development,Laboratory Technician,1,0.188,Rendah,"BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician, TotalWorkingYears",No
+EMP-5403627674,Research & Development,Manufacturing Director,2,0.509,Sedang,"JobInvolvement, DistanceFromHome, JobSatisfaction",No
+EMP-13DDF37534,Research & Development,Healthcare Representative,2,0.279,Rendah,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-694C2848D4,Research & Development,Manager,3,0.063,Rendah,"YearsWithCurrManager, YearsInCurrentRole, EducationField_Life Sciences",No
+EMP-89D3C29EC3,Research & Development,Manager,4,0.006,Rendah,"YearsAtCompany, BusinessTravel_Travel_Frequently, RelationshipSatisfaction",No
+EMP-9B1BD9DECC,Research & Development,Research Scientist,1,0.801,Tinggi,"EnvironmentSatisfaction, JobSatisfaction, EducationField_Technical Degree",Yes
+EMP-E5B10186BA,Research & Development,Research Director,4,0.19,Rendah,"YearsSinceLastPromotion, YearsAtCompany, DistanceFromHome",No
+EMP-E7F16C15A8,Research & Development,Manufacturing Director,3,0.234,Rendah,"YearsInCurrentRole, YearsWithCurrManager, EnvironmentSatisfaction",No
+EMP-FEAD3D3941,Sales,Manager,4,0.078,Rendah,"NumCompaniesWorked, YearsAtCompany, YearsWithCurrManager",No
+EMP-B488932051,Research & Development,Healthcare Representative,3,0.174,Rendah,"WorkLifeBalance, YearsAtCompany, JobInvolvement",No
+EMP-7B27FE7494,Research & Development,Laboratory Technician,2,0.708,Tinggi,"EnvironmentSatisfaction, JobRole_Laboratory Technician, DistanceFromHome",No
+EMP-82F7B4FDD6,Research & Development,Laboratory Technician,1,0.615,Sedang,"JobSatisfaction, YearsWithCurrManager, JobRole_Laboratory Technician",Yes
+EMP-26A6D9082D,Sales,Sales Executive,3,0.704,Tinggi,"OverTime_Yes, YearsSinceLastPromotion, EducationField_Technical Degree",No
+EMP-81E8E1D9B0,Research & Development,Research Scientist,1,0.571,Sedang,"YearsSinceLastPromotion, BusinessTravel_Travel_Frequently, WorkLifeBalance",Yes
+EMP-129848C874,Research & Development,Research Director,4,0.958,Tinggi,"YearsAtCompany, YearsSinceLastPromotion, OverTime_Yes",No
+EMP-2B0C637D3C,Sales,Sales Representative,1,0.809,Tinggi,"OverTime_Yes, JobRole_Sales Representative, EducationField_Technical Degree",No
+EMP-5C510299C7,Research & Development,Laboratory Technician,1,0.499,Sedang,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",No
+EMP-D486484F0A,Research & Development,Research Scientist,2,0.139,Rendah,"EnvironmentSatisfaction, RelationshipSatisfaction, YearsAtCompany",No
+EMP-3330B6C523,Research & Development,Healthcare Representative,2,0.08,Rendah,"JobInvolvement, JobSatisfaction, EducationField_Life Sciences",No
+EMP-EF0B3F1E01,Research & Development,Manufacturing Director,2,0.324,Rendah,"DistanceFromHome, JobInvolvement, YearsWithCurrManager",No
+EMP-3CBF938C5D,Research & Development,Research Scientist,1,0.133,Rendah,"DistanceFromHome, EducationField_Technical Degree, MonthlyIncome",No
+EMP-38921E7634,Research & Development,Healthcare Representative,3,0.562,Sedang,"YearsSinceLastPromotion, YearsAtCompany, OverTime_Yes",No
+EMP-D59BA73D73,Sales,Sales Executive,2,0.606,Sedang,"YearsSinceLastPromotion, EnvironmentSatisfaction, JobSatisfaction",No
+EMP-EFF80350F6,Research & Development,Laboratory Technician,2,0.632,Sedang,"OverTime_Yes, YearsAtCompany, DistanceFromHome",No
+EMP-DFF394E368,Human Resources,Manager,4,0.427,Sedang,"YearsAtCompany, OverTime_Yes, YearsSinceLastPromotion",No
+EMP-9649930070,Research & Development,Laboratory Technician,1,0.739,Tinggi,"JobSatisfaction, YearsWithCurrManager, JobRole_Laboratory Technician",No
+EMP-CF46C5904D,Research & Development,Healthcare Representative,2,0.1,Rendah,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-251CAF7611,Research & Development,Healthcare Representative,3,0.182,Rendah,"YearsSinceLastPromotion, EnvironmentSatisfaction, EducationField_Technical Degree",No
+EMP-B8BF44002E,Sales,Sales Representative,1,0.479,Sedang,"DistanceFromHome, JobRole_Sales Representative, RelationshipSatisfaction",No
+EMP-A14A7C2A3A,Research & Development,Research Scientist,2,0.189,Rendah,"YearsInCurrentRole, RelationshipSatisfaction, JobInvolvement",No
+EMP-79EE20ADF4,Sales,Sales Representative,1,0.773,Tinggi,"OverTime_Yes, JobRole_Sales Representative, YearsWithCurrManager",No
+EMP-E0CB24976F,Sales,Sales Executive,2,0.114,Rendah,"NumCompaniesWorked, YearsSinceLastPromotion, DistanceFromHome",No
+EMP-34C5181CB0,Research & Development,Research Scientist,1,0.435,Sedang,"YearsWithCurrManager, YearsInCurrentRole, NumCompaniesWorked",No
+EMP-B036F74AF4,Sales,Sales Executive,2,0.374,Sedang,"EnvironmentSatisfaction, JobSatisfaction, WorkLifeBalance",No
+EMP-F3AA9C0A7C,Sales,Sales Executive,2,0.295,Rendah,"JobSatisfaction, YearsSinceLastPromotion, JobInvolvement",Yes
+EMP-56A33A192C,Human Resources,Human Resources,2,0.575,Sedang,"BusinessTravel_Travel_Frequently, YearsWithCurrManager, JobRole_Human Resources",No
+EMP-342C3F759E,Research & Development,Laboratory Technician,1,0.599,Sedang,"JobSatisfaction, YearsInCurrentRole, JobRole_Laboratory Technician",No
+EMP-78C143CF0C,Sales,Sales Executive,3,0.627,Sedang,"DistanceFromHome, EducationField_Technical Degree, YearsInCurrentRole",No
+EMP-F3A8E1C031,Research & Development,Laboratory Technician,1,0.7,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, JobSatisfaction",Yes
+EMP-22BAC67B93,Research & Development,Manufacturing Director,3,0.024,Rendah,"YearsAtCompany, EducationField_Technical Degree, JobInvolvement",Yes
+EMP-BADA7FBF8B,Research & Development,Manufacturing Director,2,0.103,Rendah,"RelationshipSatisfaction, YearsInCurrentRole, JobSatisfaction",Yes
+EMP-94709DCEC0,Research & Development,Research Scientist,2,0.218,Rendah,"JobSatisfaction, EducationField_Technical Degree, YearsWithCurrManager",No
+EMP-04A876B500,Research & Development,Research Scientist,1,0.639,Sedang,"NumCompaniesWorked, YearsSinceLastPromotion, JobSatisfaction",No
+EMP-1315A9A69B,Research & Development,Research Scientist,1,0.509,Sedang,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-37A03FBC3A,Sales,Manager,5,0.158,Rendah,"YearsAtCompany, DistanceFromHome, JobInvolvement",No
+EMP-A7E9E5A151,Research & Development,Research Scientist,2,0.243,Rendah,"NumCompaniesWorked, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-B08683D108,Research & Development,Research Scientist,1,0.16,Rendah,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-1F89A9F38B,Sales,Sales Executive,2,0.159,Rendah,"YearsSinceLastPromotion, JobSatisfaction, Department_Sales",No
+EMP-16C48D0490,Sales,Sales Executive,2,0.447,Sedang,"YearsWithCurrManager, YearsInCurrentRole, EnvironmentSatisfaction",No
+EMP-AEAA4CDB9D,Sales,Sales Executive,2,0.367,Sedang,"YearsWithCurrManager, YearsInCurrentRole, NumCompaniesWorked",No
+EMP-C4E67D4B4C,Research & Development,Laboratory Technician,1,0.626,Sedang,"OverTime_Yes, JobSatisfaction, JobRole_Laboratory Technician",No
+EMP-D10FC55044,Research & Development,Healthcare Representative,2,0.616,Sedang,"OverTime_Yes, EnvironmentSatisfaction, YearsInCurrentRole",No
+EMP-72BBABE6DA,Sales,Sales Executive,3,0.153,Rendah,"YearsSinceLastPromotion, RelationshipSatisfaction, Department_Sales",No
+EMP-5D007F9F2F,Research & Development,Healthcare Representative,2,0.055,Rendah,"EnvironmentSatisfaction, BusinessTravel_Travel_Frequently, TrainingTimesLastYear",No
+EMP-6234162B17,Sales,Manager,5,0.195,Rendah,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-ADB2D44515,Research & Development,Research Scientist,1,0.188,Rendah,"EducationField_Technical Degree, TotalWorkingYears, YearsWithCurrManager",No
+EMP-DDCACF547C,Research & Development,Laboratory Technician,2,0.82,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, JobSatisfaction",No
+EMP-E3B6176788,Research & Development,Manager,5,0.058,Rendah,"NumCompaniesWorked, YearsInCurrentRole, YearsWithCurrManager",No
+EMP-872ED06502,Research & Development,Laboratory Technician,2,0.213,Rendah,"DistanceFromHome, YearsSinceLastPromotion, JobRole_Laboratory Technician",No
+EMP-9730AD1E72,Research & Development,Healthcare Representative,2,0.66,Sedang,"YearsSinceLastPromotion, BusinessTravel_Travel_Frequently, EducationField_Technical Degree",No
+EMP-AC5946A4AB,Sales,Sales Executive,2,0.239,Rendah,"JobSatisfaction, YearsWithCurrManager, TotalWorkingYears",No
+EMP-DC78A10248,Research & Development,Laboratory Technician,1,0.557,Sedang,"DistanceFromHome, JobRole_Laboratory Technician, EducationField_Technical Degree",No
+EMP-A1E5A7124D,Research & Development,Laboratory Technician,1,0.175,Rendah,"YearsInCurrentRole, JobRole_Laboratory Technician, TotalWorkingYears",No
+EMP-814CDF43D8,Sales,Manager,4,0.094,Rendah,"YearsAtCompany, JobSatisfaction, YearsInCurrentRole",No
+EMP-4D1E05B670,Research & Development,Laboratory Technician,1,0.828,Tinggi,"OverTime_Yes, YearsWithCurrManager, JobRole_Laboratory Technician",Yes
+EMP-9F15C7CE9B,Research & Development,Research Scientist,1,0.792,Tinggi,"OverTime_Yes, DistanceFromHome, JobInvolvement",No
+EMP-D2F7FDFAD3,Research & Development,Healthcare Representative,4,0.751,Tinggi,"YearsAtCompany, YearsSinceLastPromotion, OverTime_Yes",No
+EMP-DB43D5C9FE,Research & Development,Research Scientist,1,0.039,Rendah,"YearsWithCurrManager, YearsInCurrentRole, EnvironmentSatisfaction",No
+EMP-5354369B70,Research & Development,Research Director,5,0.032,Rendah,"YearsAtCompany, OverTime_Yes, EnvironmentSatisfaction",No
+EMP-CDAB86D235,Research & Development,Research Scientist,1,0.435,Sedang,"YearsWithCurrManager, JobInvolvement, MonthlyIncome",No
+EMP-5709456614,Research & Development,Laboratory Technician,2,0.841,Tinggi,"OverTime_Yes, JobInvolvement, JobSatisfaction",No
+EMP-B43C349BD3,Sales,Sales Executive,2,0.671,Sedang,"EnvironmentSatisfaction, DistanceFromHome, JobSatisfaction",No
+EMP-886C757231,Sales,Sales Executive,2,0.63,Sedang,"NumCompaniesWorked, JobSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-E5E440B76B,Research & Development,Manufacturing Director,2,0.712,Tinggi,"OverTime_Yes, NumCompaniesWorked, YearsWithCurrManager",No
+EMP-55F374F5FF,Research & Development,Manufacturing Director,2,0.106,Rendah,"YearsSinceLastPromotion, BusinessTravel_Travel_Frequently, RelationshipSatisfaction",No
+EMP-A5326E61F9,Research & Development,Laboratory Technician,1,0.269,Rendah,"JobSatisfaction, DistanceFromHome, JobRole_Laboratory Technician",No
+EMP-762A1A3088,Research & Development,Manufacturing Director,2,0.155,Rendah,"YearsSinceLastPromotion, JobSatisfaction, EnvironmentSatisfaction",No
+EMP-92CD935870,Research & Development,Laboratory Technician,1,0.192,Rendah,"JobSatisfaction, JobRole_Laboratory Technician, DistanceFromHome",No
+EMP-6E05C48B64,Research & Development,Research Scientist,2,0.054,Rendah,"YearsAtCompany, JobSatisfaction, DistanceFromHome",No
+EMP-19273B9235,Research & Development,Manufacturing Director,2,0.432,Sedang,"JobInvolvement, DistanceFromHome, JobSatisfaction",No
+EMP-2D6650D034,Research & Development,Research Scientist,1,0.255,Rendah,"TotalWorkingYears, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-5D7FDC7CF8,Sales,Sales Representative,1,0.941,Tinggi,"OverTime_Yes, JobRole_Sales Representative, BusinessTravel_Travel_Frequently",Yes
+EMP-7B4E797D46,Human Resources,Manager,5,0.021,Rendah,"DistanceFromHome, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-F1A591ABEF,Research & Development,Laboratory Technician,2,0.046,Rendah,"JobRole_Laboratory Technician, JobInvolvement, YearsAtCompany",No
+EMP-130427BD4B,Research & Development,Manufacturing Director,3,0.198,Rendah,"YearsSinceLastPromotion, YearsAtCompany, EnvironmentSatisfaction",No
+EMP-549A9A04C3,Research & Development,Healthcare Representative,2,0.004,Rendah,"YearsAtCompany, MonthlyIncome, PercentSalaryHike",No
+EMP-C15CDA4608,Research & Development,Manufacturing Director,2,0.23,Rendah,"DistanceFromHome, RelationshipSatisfaction, YearsWithCurrManager",No
+EMP-670F51B88C,Research & Development,Manufacturing Director,2,0.525,Sedang,"EnvironmentSatisfaction, BusinessTravel_Travel_Frequently, WorkLifeBalance",No
+EMP-841CE7C6D5,Research & Development,Manufacturing Director,2,0.027,Rendah,"RelationshipSatisfaction, JobInvolvement, YearsAtCompany",No
+EMP-CE2937682E,Research & Development,Manufacturing Director,3,0.052,Rendah,"OverTime_Yes, JobInvolvement, YearsWithCurrManager",No
+EMP-28BF79BF90,Sales,Sales Executive,3,0.53,Sedang,"NumCompaniesWorked, YearsAtCompany, JobSatisfaction",Yes
+EMP-81EE376ECD,Research & Development,Research Scientist,1,0.611,Sedang,"YearsSinceLastPromotion, WorkLifeBalance, RelationshipSatisfaction",No
+EMP-2C9D9186BE,Research & Development,Manufacturing Director,3,0.563,Sedang,"OverTime_Yes, NumCompaniesWorked, YearsInCurrentRole",No
+EMP-842AB2FFE7,Human Resources,Human Resources,2,0.76,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-E260223361,Research & Development,Manager,4,0.045,Rendah,"BusinessTravel_Travel_Frequently, JobInvolvement, YearsWithCurrManager",No
+EMP-023441F261,Sales,Sales Executive,2,0.83,Tinggi,"OverTime_Yes, JobInvolvement, EnvironmentSatisfaction",Yes
+EMP-58EB07EB6F,Research & Development,Research Scientist,1,0.884,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-E038939AC5,Research & Development,Research Scientist,1,0.37,Sedang,"NumCompaniesWorked, TrainingTimesLastYear, RelationshipSatisfaction",No
+EMP-D9FCD5041E,Research & Development,Research Scientist,1,0.493,Sedang,"BusinessTravel_Travel_Frequently, TrainingTimesLastYear, YearsWithCurrManager",No
+EMP-7B3C5FF3FC,Research & Development,Laboratory Technician,1,0.972,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, JobSatisfaction",Yes
+EMP-8E3BE2D924,Sales,Sales Executive,2,0.747,Tinggi,"NumCompaniesWorked, JobInvolvement, YearsInCurrentRole",No
+EMP-8E103A389A,Research & Development,Healthcare Representative,3,0.082,Rendah,"JobSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-729841FF6B,Research & Development,Manufacturing Director,2,0.011,Rendah,"BusinessTravel_Travel_Frequently, TotalWorkingYears, EducationField_Medical",No
+EMP-8C2474EE7A,Research & Development,Manufacturing Director,2,0.203,Rendah,"YearsWithCurrManager, JobSatisfaction, NumCompaniesWorked",No
+EMP-71F29FC5F6,Research & Development,Research Director,4,0.061,Rendah,"EnvironmentSatisfaction, DistanceFromHome, YearsWithCurrManager",No
+EMP-043998EC20,Research & Development,Research Director,3,0.007,Rendah,"YearsAtCompany, JobSatisfaction, NumCompaniesWorked",No
+EMP-715B7558FD,Sales,Sales Representative,1,0.596,Sedang,"JobRole_Sales Representative, TotalWorkingYears, RelationshipSatisfaction",No
+EMP-39B5819728,Research & Development,Research Scientist,2,0.036,Rendah,"YearsSinceLastPromotion, YearsAtCompany, JobSatisfaction",No
+EMP-584FDE0B23,Research & Development,Laboratory Technician,1,0.478,Sedang,"EnvironmentSatisfaction, JobRole_Laboratory Technician, MonthlyIncome",No
+EMP-ACA1CD9A9F,Research & Development,Healthcare Representative,4,0.035,Rendah,"OverTime_Yes, YearsAtCompany, JobInvolvement",No
+EMP-B1DE0E18A3,Research & Development,Manufacturing Director,2,0.031,Rendah,"JobInvolvement, TotalWorkingYears, YearsWithCurrManager",No
+EMP-D11AAAEFF0,Research & Development,Healthcare Representative,2,0.053,Rendah,"JobSatisfaction, NumCompaniesWorked, RelationshipSatisfaction",No
+EMP-CB0AE0960C,Research & Development,Manager,4,0.004,Rendah,"DistanceFromHome, YearsAtCompany, YearsSinceLastPromotion",No
+EMP-4A902A8F16,Research & Development,Research Director,4,0.03,Rendah,"YearsAtCompany, YearsSinceLastPromotion, RelationshipSatisfaction",No
+EMP-BF40CFF88E,Sales,Sales Executive,2,0.697,Tinggi,"OverTime_Yes, BusinessTravel_Travel_Frequently, YearsSinceLastPromotion",Yes
+EMP-BF6624CC3D,Research & Development,Research Scientist,2,0.012,Rendah,"NumCompaniesWorked, YearsAtCompany, BusinessTravel_Travel_Frequently",No
+EMP-4450DC8757,Sales,Sales Executive,2,0.761,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, YearsInCurrentRole",No
+EMP-96229BA3E5,Sales,Sales Executive,2,0.037,Rendah,"YearsInCurrentRole, TotalWorkingYears, Department_Sales",No
+EMP-B1132DE7DB,Research & Development,Research Scientist,2,0.03,Rendah,"JobSatisfaction, WorkLifeBalance, YearsAtCompany",No
+EMP-1525FA6D81,Sales,Sales Executive,2,0.303,Rendah,"EnvironmentSatisfaction, YearsInCurrentRole, RelationshipSatisfaction",No
+EMP-9EA73C277F,Research & Development,Laboratory Technician,1,0.634,Sedang,"OverTime_Yes, JobSatisfaction, JobRole_Laboratory Technician",No
+EMP-0B0F7177A5,Research & Development,Laboratory Technician,1,0.628,Sedang,"BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician, JobInvolvement",No
+EMP-D492102D4A,Sales,Manager,4,0.024,Rendah,"NumCompaniesWorked, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-B54EFA0DFA,Research & Development,Manager,4,0.064,Rendah,"YearsWithCurrManager, RelationshipSatisfaction, NumCompaniesWorked",No
+EMP-283098F84B,Sales,Sales Executive,3,0.529,Sedang,"OverTime_Yes, YearsInCurrentRole, DistanceFromHome",No
+EMP-11C1A68BBB,Sales,Sales Representative,1,0.754,Tinggi,"JobRole_Sales Representative, JobSatisfaction, TotalWorkingYears",No
+EMP-31842167D3,Sales,Sales Executive,2,0.203,Rendah,"OverTime_Yes, YearsWithCurrManager, DistanceFromHome",No
+EMP-D34CEA54E5,Research & Development,Healthcare Representative,2,0.438,Sedang,"EnvironmentSatisfaction, DistanceFromHome, NumCompaniesWorked",No
+EMP-0CEEDBFCFB,Human Resources,Human Resources,1,0.295,Rendah,"OverTime_Yes, RelationshipSatisfaction, YearsWithCurrManager",No
+EMP-9F59FB122A,Research & Development,Laboratory Technician,1,0.862,Tinggi,"OverTime_Yes, JobRole_Laboratory Technician, RelationshipSatisfaction",Yes
+EMP-403CA8EF15,Research & Development,Laboratory Technician,1,0.165,Rendah,"NumCompaniesWorked, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-8A9446D5ED,Research & Development,Healthcare Representative,3,0.113,Rendah,"DistanceFromHome, YearsWithCurrManager, EnvironmentSatisfaction",No
+EMP-6C57A4BA2B,Sales,Sales Representative,1,0.597,Sedang,"OverTime_Yes, YearsSinceLastPromotion, JobRole_Sales Representative",Yes
+EMP-F6DEE129B8,Research & Development,Laboratory Technician,1,0.5,Sedang,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",Yes
+EMP-46DA7618F5,Research & Development,Laboratory Technician,1,0.038,Rendah,"JobRole_Laboratory Technician, YearsSinceLastPromotion, MonthlyIncome",No
+EMP-EF4A15A812,Research & Development,Research Scientist,1,0.774,Tinggi,"EnvironmentSatisfaction, EducationField_Technical Degree, DistanceFromHome",No
+EMP-E435F451A7,Research & Development,Laboratory Technician,2,0.054,Rendah,"YearsAtCompany, JobRole_Laboratory Technician, JobInvolvement",No
+EMP-04D647C043,Research & Development,Healthcare Representative,3,0.011,Rendah,"JobInvolvement, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-0D7AA7BDD3,Research & Development,Laboratory Technician,1,0.037,Rendah,"YearsAtCompany, JobRole_Laboratory Technician, DistanceFromHome",No
+EMP-DF73B05BE1,Sales,Sales Executive,2,0.322,Rendah,"JobInvolvement, BusinessTravel_Travel_Frequently, TotalWorkingYears",No
+EMP-8372465ECE,Research & Development,Research Scientist,1,0.219,Rendah,"YearsSinceLastPromotion, DistanceFromHome, JobInvolvement",No
+EMP-BE25F96615,Sales,Sales Representative,1,0.586,Sedang,"OverTime_Yes, JobRole_Sales Representative, TotalWorkingYears",Yes
+EMP-8373B5DDB9,Research & Development,Healthcare Representative,3,0.06,Rendah,"OverTime_Yes, YearsSinceLastPromotion, TrainingTimesLastYear",No
+EMP-44E4073E82,Research & Development,Research Scientist,1,0.625,Sedang,"OverTime_Yes, EnvironmentSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-CD7EC23099,Sales,Sales Executive,2,0.237,Rendah,"OverTime_Yes, YearsSinceLastPromotion, RelationshipSatisfaction",No
+EMP-998502521E,Research & Development,Research Scientist,1,0.07,Rendah,"TrainingTimesLastYear, TotalWorkingYears, YearsInCurrentRole",No
+EMP-13AD1C24F6,Sales,Sales Executive,3,0.306,Rendah,"YearsSinceLastPromotion, YearsAtCompany, Department_Sales",No
+EMP-8B0B802E79,Research & Development,Laboratory Technician,1,0.449,Sedang,"NumCompaniesWorked, JobRole_Laboratory Technician, YearsWithCurrManager",No
+EMP-129472B624,Sales,Sales Representative,2,0.432,Sedang,"JobRole_Sales Representative, YearsAtCompany, YearsSinceLastPromotion",No
+EMP-6201917B79,Research & Development,Healthcare Representative,3,0.051,Rendah,"YearsSinceLastPromotion, YearsAtCompany, JobInvolvement",No
+EMP-5C57313BDC,Human Resources,Human Resources,1,0.691,Sedang,"JobInvolvement, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-2240DE579D,Sales,Sales Executive,4,0.945,Tinggi,"YearsSinceLastPromotion, YearsAtCompany, JobInvolvement",Yes
+EMP-88CADE489F,Research & Development,Laboratory Technician,1,0.356,Sedang,"JobInvolvement, JobRole_Laboratory Technician, TotalWorkingYears",No
+EMP-6107A17C5C,Research & Development,Research Director,4,0.64,Sedang,"YearsAtCompany, YearsSinceLastPromotion, DistanceFromHome",No
+EMP-699960F106,Research & Development,Research Scientist,1,0.749,Tinggi,"EnvironmentSatisfaction, BusinessTravel_Travel_Frequently, NumCompaniesWorked",No
+EMP-6C57057A53,Research & Development,Laboratory Technician,1,0.165,Rendah,"JobRole_Laboratory Technician, YearsInCurrentRole, EnvironmentSatisfaction",No
+EMP-4874CCF861,Human Resources,Human Resources,2,0.29,Rendah,"JobInvolvement, NumCompaniesWorked, YearsWithCurrManager",No
+EMP-A1398AB7E3,Research & Development,Manufacturing Director,2,0.503,Sedang,"OverTime_Yes, JobSatisfaction, YearsWithCurrManager",No
+EMP-D97FE04B88,Research & Development,Laboratory Technician,1,0.577,Sedang,"DistanceFromHome, JobSatisfaction, JobRole_Laboratory Technician",No
+EMP-DDED87B637,Research & Development,Healthcare Representative,2,0.094,Rendah,"NumCompaniesWorked, YearsAtCompany, JobSatisfaction",No
+EMP-B31FBBA3E9,Research & Development,Manufacturing Director,2,0.046,Rendah,"DistanceFromHome, RelationshipSatisfaction, EducationField_Medical",No
+EMP-BFD0FA672B,Research & Development,Research Scientist,1,0.32,Rendah,"YearsInCurrentRole, YearsAtCompany, EnvironmentSatisfaction",No
+EMP-02EDBC2FF2,Sales,Sales Executive,2,0.378,Sedang,"NumCompaniesWorked, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-4B8813EF4C,Sales,Sales Executive,3,0.173,Rendah,"OverTime_Yes, YearsAtCompany, Department_Sales",No
+EMP-DE06CAB67E,Sales,Sales Executive,2,0.813,Tinggi,"OverTime_Yes, JobSatisfaction, NumCompaniesWorked",Yes
+EMP-6C8584747F,Sales,Sales Executive,2,0.863,Tinggi,"JobInvolvement, EnvironmentSatisfaction, YearsWithCurrManager",Yes
+EMP-97B6833875,Research & Development,Laboratory Technician,1,0.62,Sedang,"JobRole_Laboratory Technician, WorkLifeBalance, TotalWorkingYears",No
+EMP-62976B673B,Research & Development,Manufacturing Director,2,0.427,Sedang,"BusinessTravel_Travel_Frequently, DistanceFromHome, EducationField_Technical Degree",No
+EMP-302DC04721,Research & Development,Laboratory Technician,2,0.084,Rendah,"OverTime_Yes, JobRole_Laboratory Technician, YearsSinceLastPromotion",No
+EMP-720EA2B241,Sales,Sales Executive,3,0.377,Sedang,"JobInvolvement, WorkLifeBalance, DistanceFromHome",No
+EMP-42869CD3BB,Sales,Manager,5,0.617,Sedang,"YearsSinceLastPromotion, YearsAtCompany, EnvironmentSatisfaction",No
+EMP-CF24AA653B,Human Resources,Human Resources,3,0.196,Rendah,"JobInvolvement, YearsInCurrentRole, JobRole_Human Resources",No
+EMP-A67B07656B,Research & Development,Research Scientist,1,0.247,Rendah,"JobSatisfaction, BusinessTravel_Travel_Frequently, EducationField_Technical Degree",No
+EMP-162042C079,Human Resources,Human Resources,1,0.475,Sedang,"EnvironmentSatisfaction, BusinessTravel_Travel_Frequently, YearsWithCurrManager",No
+EMP-90683D6AB6,Human Resources,Human Resources,1,0.759,Tinggi,"BusinessTravel_Travel_Frequently, NumCompaniesWorked, TrainingTimesLastYear",Yes
+EMP-9D42BD6756,Sales,Sales Executive,2,0.343,Rendah,"EnvironmentSatisfaction, EducationField_Technical Degree, YearsWithCurrManager",No
+EMP-9CC9D9B788,Research & Development,Research Scientist,1,0.174,Rendah,"YearsInCurrentRole, TotalWorkingYears, WorkLifeBalance",No
+EMP-B7C1CBED2D,Sales,Sales Representative,1,0.847,Tinggi,"JobInvolvement, JobRole_Sales Representative, TotalWorkingYears",Yes
+EMP-2A7C59BE1B,Research & Development,Healthcare Representative,2,0.48,Sedang,"OverTime_Yes, NumCompaniesWorked, BusinessTravel_Travel_Frequently",No
+EMP-FD399E208D,Sales,Sales Executive,3,0.342,Rendah,"JobSatisfaction, RelationshipSatisfaction, JobInvolvement",No
+EMP-42ECDC8699,Research & Development,Research Scientist,1,0.145,Rendah,"OverTime_Yes, YearsInCurrentRole, RelationshipSatisfaction",No
+EMP-C1D33F3BD1,Sales,Sales Executive,2,0.214,Rendah,"NumCompaniesWorked, YearsAtCompany, JobSatisfaction",No
+EMP-9B64FA1441,Sales,Sales Executive,2,0.136,Rendah,"YearsInCurrentRole, TrainingTimesLastYear, Department_Sales",No
+EMP-DCA3C598B5,Sales,Sales Executive,3,0.951,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, JobSatisfaction",Yes
+EMP-83B18FBE11,Research & Development,Laboratory Technician,1,0.521,Sedang,"BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician, YearsInCurrentRole",No
+EMP-E7158A40F2,Sales,Sales Executive,3,0.405,Sedang,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-3F292838D1,Research & Development,Research Scientist,1,0.398,Sedang,"JobSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-71E4FF1095,Research & Development,Healthcare Representative,2,0.065,Rendah,"YearsInCurrentRole, DistanceFromHome, EducationField_Medical",No
+EMP-6A066C0A7A,Research & Development,Research Scientist,1,0.112,Rendah,"EducationField_Technical Degree, EnvironmentSatisfaction, JobSatisfaction",No
+EMP-C6CB15E6FC,Research & Development,Healthcare Representative,2,0.647,Sedang,"OverTime_Yes, JobInvolvement, YearsWithCurrManager",No
+EMP-C5ABAB615E,Research & Development,Research Scientist,1,0.949,Tinggi,"OverTime_Yes, NumCompaniesWorked, BusinessTravel_Travel_Frequently",Yes
+EMP-E413349D8D,Research & Development,Laboratory Technician,1,0.347,Rendah,"NumCompaniesWorked, JobRole_Laboratory Technician, EnvironmentSatisfaction",No
+EMP-2B9A1AADE7,Research & Development,Research Director,5,0.041,Rendah,"NumCompaniesWorked, JobSatisfaction, YearsWithCurrManager",No
+EMP-D6EA378939,Research & Development,Research Scientist,2,0.051,Rendah,"EducationField_Technical Degree, NumCompaniesWorked, JobSatisfaction",No
+EMP-DFE4CFB80D,Research & Development,Laboratory Technician,1,0.174,Rendah,"JobSatisfaction, JobRole_Laboratory Technician, TotalWorkingYears",No
+EMP-515A1B3084,Sales,Sales Executive,2,0.039,Rendah,"OverTime_Yes, YearsAtCompany, Department_Sales",No
+EMP-A632B178B8,Research & Development,Manufacturing Director,4,0.095,Rendah,"OverTime_Yes, EnvironmentSatisfaction, JobInvolvement",No
+EMP-E947CC9449,Human Resources,Human Resources,1,0.116,Rendah,"JobRole_Human Resources, EnvironmentSatisfaction, YearsAtCompany",No
+EMP-E14D1B28F8,Sales,Sales Executive,2,0.431,Sedang,"JobInvolvement, NumCompaniesWorked, RelationshipSatisfaction",No
+EMP-9514DFA65C,Sales,Sales Representative,1,0.881,Tinggi,"JobRole_Sales Representative, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-832F989241,Research & Development,Laboratory Technician,1,0.155,Rendah,"JobRole_Laboratory Technician, JobInvolvement, TotalWorkingYears",No
+EMP-648949D374,Research & Development,Laboratory Technician,1,0.73,Tinggi,"OverTime_Yes, JobSatisfaction, YearsWithCurrManager",Yes
+EMP-86658856BD,Sales,Sales Executive,2,0.689,Sedang,"DistanceFromHome, EnvironmentSatisfaction, YearsAtCompany",No
+EMP-718D67112F,Research & Development,Manager,3,0.232,Rendah,"EnvironmentSatisfaction, EducationField_Technical Degree, YearsWithCurrManager",No
+EMP-25835CD17A,Sales,Sales Executive,2,0.639,Sedang,"RelationshipSatisfaction, JobInvolvement, YearsInCurrentRole",No
+EMP-C4B6D9E70E,Research & Development,Research Director,5,0.052,Rendah,"OverTime_Yes, NumCompaniesWorked, YearsInCurrentRole",No
+EMP-5F5B4C81A8,Research & Development,Healthcare Representative,3,0.529,Sedang,"OverTime_Yes, NumCompaniesWorked, JobSatisfaction",No
+EMP-8A405E7B6F,Research & Development,Research Scientist,1,0.443,Sedang,"OverTime_Yes, BusinessTravel_Travel_Frequently, MonthlyIncome",Yes
+EMP-521D1E2E3E,Human Resources,Human Resources,2,0.273,Rendah,"YearsInCurrentRole, YearsAtCompany, JobRole_Human Resources",No
+EMP-E647454CBA,Sales,Sales Executive,2,0.763,Tinggi,"OverTime_Yes, YearsSinceLastPromotion, DistanceFromHome",Yes
+EMP-7EE18AF123,Research & Development,Research Scientist,1,0.29,Rendah,"YearsSinceLastPromotion, JobSatisfaction, NumCompaniesWorked",No
+EMP-A6E51BEEA7,Research & Development,Research Scientist,1,0.038,Rendah,"TotalWorkingYears, MonthlyIncome, PercentSalaryHike",No
+EMP-E5A92D8BE0,Research & Development,Research Director,3,0.213,Rendah,"NumCompaniesWorked, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-37EF0003FE,Sales,Sales Executive,2,0.734,Tinggi,"NumCompaniesWorked, DistanceFromHome, JobInvolvement",No
+EMP-F4C41B73BA,Research & Development,Laboratory Technician,1,0.144,Rendah,"JobSatisfaction, JobRole_Laboratory Technician, YearsWithCurrManager",No
+EMP-F639545A12,Research & Development,Healthcare Representative,2,0.164,Rendah,"JobSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-2020E278D8,Research & Development,Manufacturing Director,2,0.004,Rendah,"EnvironmentSatisfaction, EducationField_Life Sciences, PercentSalaryHike",No
+EMP-B5D6CCCA9A,Human Resources,Human Resources,1,0.054,Rendah,"EnvironmentSatisfaction, YearsAtCompany, NumCompaniesWorked",No
+EMP-A13DF6601F,Research & Development,Laboratory Technician,2,0.285,Rendah,"JobSatisfaction, BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician",Yes
+EMP-791EB401B2,Research & Development,Manufacturing Director,2,0.13,Rendah,"JobSatisfaction, WorkLifeBalance, YearsAtCompany",Yes
+EMP-58722E4F40,Sales,Sales Executive,2,0.092,Rendah,"BusinessTravel_Travel_Frequently, YearsInCurrentRole, DistanceFromHome",No
+EMP-05C89EA45F,Research & Development,Research Scientist,1,0.423,Sedang,"EnvironmentSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-92A54F76EC,Research & Development,Healthcare Representative,2,0.385,Sedang,"WorkLifeBalance, RelationshipSatisfaction, YearsWithCurrManager",No
+EMP-85DDD368C6,Sales,Sales Executive,3,0.391,Sedang,"YearsSinceLastPromotion, YearsAtCompany, OverTime_Yes",No
+EMP-2EE0AF7A26,Research & Development,Manufacturing Director,3,0.48,Sedang,"NumCompaniesWorked, EnvironmentSatisfaction, YearsWithCurrManager",No
+EMP-8D6128919E,Human Resources,Human Resources,1,0.55,Sedang,"OverTime_Yes, YearsInCurrentRole, DistanceFromHome",Yes
+EMP-83FEA79F84,Research & Development,Healthcare Representative,2,0.02,Rendah,"DistanceFromHome, JobSatisfaction, YearsAtCompany",Yes
+EMP-EC9EB261DB,Research & Development,Healthcare Representative,2,0.016,Rendah,"NumCompaniesWorked, YearsInCurrentRole, YearsWithCurrManager",No
+EMP-42B1B30D85,Sales,Sales Executive,2,0.097,Rendah,"EducationField_Technical Degree, YearsAtCompany, YearsSinceLastPromotion",No
+EMP-035BBAE081,Sales,Manager,4,0.066,Rendah,"YearsSinceLastPromotion, YearsAtCompany, TrainingTimesLastYear",No
+EMP-63D729BFB0,Research & Development,Laboratory Technician,1,0.527,Sedang,"JobInvolvement, JobRole_Laboratory Technician, DistanceFromHome",No
+EMP-20AC00027B,Research & Development,Manufacturing Director,3,0.681,Sedang,"YearsSinceLastPromotion, YearsAtCompany, OverTime_Yes",No
+EMP-FA6BB0AB4B,Research & Development,Healthcare Representative,2,0.2,Rendah,"YearsSinceLastPromotion, JobSatisfaction, EnvironmentSatisfaction",No
+EMP-C777785C8A,Research & Development,Research Scientist,2,0.026,Rendah,"YearsInCurrentRole, WorkLifeBalance, NumCompaniesWorked",No
+EMP-7607A7DEFD,Sales,Sales Executive,3,0.569,Sedang,"EnvironmentSatisfaction, JobSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-961019BDB7,Research & Development,Research Scientist,1,0.102,Rendah,"JobSatisfaction, TotalWorkingYears, YearsWithCurrManager",No
+EMP-4D3967D26F,Sales,Sales Representative,2,0.835,Tinggi,"OverTime_Yes, JobInvolvement, JobRole_Sales Representative",No
+EMP-BB667E950F,Sales,Sales Executive,2,0.5,Sedang,"RelationshipSatisfaction, YearsWithCurrManager, TotalWorkingYears",No
+EMP-2C01D8FC94,Research & Development,Research Director,4,0.528,Sedang,"OverTime_Yes, EnvironmentSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-4F3236F8B6,Research & Development,Research Scientist,1,0.262,Rendah,"YearsWithCurrManager, YearsInCurrentRole, TotalWorkingYears",No
+EMP-2D4F1DA1BB,Human Resources,Human Resources,1,0.224,Rendah,"JobSatisfaction, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-C268BBD953,Human Resources,Human Resources,1,0.917,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, JobSatisfaction",Yes
+EMP-26FCEE88B5,Sales,Sales Executive,2,0.026,Rendah,"YearsSinceLastPromotion, Department_Sales, NumCompaniesWorked",No
+EMP-6D4DFC7CBD,Research & Development,Research Scientist,2,0.204,Rendah,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-918074DBB8,Sales,Sales Executive,2,0.156,Rendah,"YearsSinceLastPromotion, EnvironmentSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-23DA32B8DE,Research & Development,Laboratory Technician,1,0.705,Tinggi,"OverTime_Yes, BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician",No
+EMP-B8C508EACF,Research & Development,Laboratory Technician,1,0.175,Rendah,"BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician, YearsAtCompany",No
+EMP-A85830B79E,Sales,Sales Executive,2,0.761,Tinggi,"NumCompaniesWorked, BusinessTravel_Travel_Frequently, YearsWithCurrManager",No
+EMP-DE59437A3B,Research & Development,Research Scientist,1,0.293,Rendah,"EducationField_Technical Degree, TrainingTimesLastYear, MonthlyIncome",No
+EMP-42D97026D9,Research & Development,Laboratory Technician,1,0.58,Sedang,"YearsWithCurrManager, JobRole_Laboratory Technician, YearsInCurrentRole",No
+EMP-6BE6FBA185,Research & Development,Manufacturing Director,3,0.01,Rendah,"YearsSinceLastPromotion, WorkLifeBalance, YearsAtCompany",No
+EMP-D99FED1E7F,Human Resources,Human Resources,1,0.062,Rendah,"TotalWorkingYears, YearsWithCurrManager, JobRole_Human Resources",No
+EMP-2D9CD14978,Research & Development,Healthcare Representative,2,0.284,Rendah,"NumCompaniesWorked, JobInvolvement, DistanceFromHome",No
+EMP-93B7F4DFAA,Research & Development,Laboratory Technician,1,0.286,Rendah,"YearsWithCurrManager, YearsInCurrentRole, JobRole_Laboratory Technician",No
+EMP-0E6EEC0270,Sales,Sales Executive,2,0.952,Tinggi,"OverTime_Yes, NumCompaniesWorked, JobInvolvement",Yes
+EMP-19B5ABC9A6,Sales,Sales Executive,4,0.034,Rendah,"YearsAtCompany, EnvironmentSatisfaction, JobSatisfaction",No
+EMP-7E03762656,Sales,Sales Representative,2,0.363,Sedang,"JobRole_Sales Representative, DistanceFromHome, YearsSinceLastPromotion",No
+EMP-4A478A36D8,Human Resources,Human Resources,1,0.344,Rendah,"YearsWithCurrManager, YearsInCurrentRole, TotalWorkingYears",No
+EMP-B31A024D6A,Research & Development,Manager,5,0.084,Rendah,"YearsAtCompany, NumCompaniesWorked, EnvironmentSatisfaction",No
+EMP-C255222672,Research & Development,Research Director,5,0.094,Rendah,"YearsAtCompany, YearsSinceLastPromotion, JobInvolvement",No
+EMP-2EA5C944DE,Research & Development,Research Scientist,1,0.889,Tinggi,"OverTime_Yes, BusinessTravel_Travel_Frequently, YearsWithCurrManager",Yes
+EMP-5D5F44DF46,Sales,Sales Executive,3,0.05,Rendah,"NumCompaniesWorked, JobSatisfaction, Department_Sales",Yes
+EMP-BD4A72FF16,Research & Development,Research Scientist,1,0.554,Sedang,"YearsSinceLastPromotion, JobSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-A6F0407C2E,Research & Development,Research Scientist,2,0.131,Rendah,"NumCompaniesWorked, DistanceFromHome, YearsWithCurrManager",No
+EMP-F1A8F991BD,Research & Development,Research Scientist,1,0.183,Rendah,"NumCompaniesWorked, EducationField_Technical Degree, JobInvolvement",No
+EMP-1F8A6CAF75,Sales,Sales Representative,1,0.344,Rendah,"JobRole_Sales Representative, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-BB4966ADD9,Sales,Sales Representative,1,0.779,Tinggi,"JobRole_Sales Representative, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-B0FEC52C35,Research & Development,Research Scientist,1,0.833,Tinggi,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",Yes
+EMP-6832CCAABE,Sales,Sales Executive,2,0.634,Sedang,"OverTime_Yes, EducationField_Technical Degree, RelationshipSatisfaction",No
+EMP-C7C8425DA0,Research & Development,Laboratory Technician,2,0.318,Rendah,"JobRole_Laboratory Technician, DistanceFromHome, RelationshipSatisfaction",No
+EMP-975026D9CD,Sales,Sales Executive,3,0.393,Sedang,"OverTime_Yes, YearsWithCurrManager, Department_Sales",No
+EMP-E12A8ADC52,Research & Development,Laboratory Technician,1,0.581,Sedang,"JobSatisfaction, JobRole_Laboratory Technician, YearsWithCurrManager",No
+EMP-D754AED8A8,Research & Development,Research Scientist,2,0.349,Sedang,"OverTime_Yes, JobSatisfaction, NumCompaniesWorked",No
+EMP-F41149C4F1,Research & Development,Manufacturing Director,2,0.572,Sedang,"OverTime_Yes, JobInvolvement, TotalWorkingYears",No
+EMP-7949D045B4,Research & Development,Manufacturing Director,2,0.06,Rendah,"DistanceFromHome, JobInvolvement, EnvironmentSatisfaction",No
+EMP-E1B9198D99,Human Resources,Human Resources,2,0.652,Sedang,"BusinessTravel_Travel_Frequently, YearsInCurrentRole, JobInvolvement",No
+EMP-55940409A4,Research & Development,Manager,4,0.168,Rendah,"YearsSinceLastPromotion, YearsAtCompany, EnvironmentSatisfaction",No
+EMP-59D4B26DC4,Research & Development,Research Scientist,1,0.709,Tinggi,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-D52DDA91B0,Sales,Sales Executive,2,0.093,Rendah,"EnvironmentSatisfaction, Department_Sales, WorkLifeBalance",No
+EMP-85C8954061,Research & Development,Manager,4,0.025,Rendah,"YearsAtCompany, BusinessTravel_Travel_Frequently, DistanceFromHome",No
+EMP-6F0B880A1D,Research & Development,Healthcare Representative,2,0.077,Rendah,"JobSatisfaction, YearsInCurrentRole, YearsWithCurrManager",No
+EMP-BE33CA0314,Research & Development,Research Scientist,1,0.803,Tinggi,"OverTime_Yes, JobInvolvement, JobSatisfaction",Yes
+EMP-68DBFC57E7,Research & Development,Laboratory Technician,1,0.432,Sedang,"EnvironmentSatisfaction, YearsWithCurrManager, JobRole_Laboratory Technician",Yes
+EMP-386942413A,Sales,Sales Executive,2,0.624,Sedang,"WorkLifeBalance, JobInvolvement, TrainingTimesLastYear",No
+EMP-2B328C5BF8,Sales,Sales Executive,2,0.191,Rendah,"NumCompaniesWorked, JobSatisfaction, Department_Sales",No
+EMP-C9DD1F348A,Research & Development,Research Director,3,0.166,Rendah,"NumCompaniesWorked, YearsAtCompany, JobSatisfaction",No
+EMP-ED5934748D,Sales,Sales Executive,2,0.273,Rendah,"OverTime_Yes, YearsInCurrentRole, Department_Sales",No
+EMP-3CD8D47D5B,Sales,Sales Executive,2,0.454,Sedang,"OverTime_Yes, YearsWithCurrManager, JobInvolvement",No
+EMP-22DAB0EC1B,Research & Development,Laboratory Technician,1,0.662,Sedang,"NumCompaniesWorked, EnvironmentSatisfaction, JobRole_Laboratory Technician",No
+EMP-701315A088,Research & Development,Laboratory Technician,1,0.169,Rendah,"YearsSinceLastPromotion, BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician",No
+EMP-891DA262E3,Research & Development,Healthcare Representative,2,0.404,Sedang,"BusinessTravel_Travel_Frequently, YearsInCurrentRole, EnvironmentSatisfaction",No
+EMP-6123834897,Sales,Sales Executive,2,0.502,Sedang,"YearsAtCompany, EnvironmentSatisfaction, Department_Sales",No
+EMP-1455C4244B,Sales,Sales Executive,2,0.395,Sedang,"OverTime_Yes, BusinessTravel_Travel_Frequently, JobInvolvement",No
+EMP-F5971618D1,Sales,Sales Representative,1,0.951,Tinggi,"JobRole_Sales Representative, JobSatisfaction, BusinessTravel_Travel_Frequently",Yes
+EMP-5F47B2DE5C,Sales,Sales Executive,2,0.398,Sedang,"JobInvolvement, EnvironmentSatisfaction, NumCompaniesWorked",No
+EMP-37167A520C,Research & Development,Research Scientist,1,0.448,Sedang,"EducationField_Technical Degree, YearsWithCurrManager, MonthlyIncome",No
+EMP-0FF534D178,Research & Development,Research Scientist,2,0.651,Sedang,"OverTime_Yes, YearsAtCompany, BusinessTravel_Travel_Frequently",No
+EMP-3F0D581736,Sales,Sales Executive,2,0.804,Tinggi,"OverTime_Yes, YearsInCurrentRole, TrainingTimesLastYear",Yes
+EMP-A246CDDA75,Research & Development,Research Scientist,2,0.043,Rendah,"NumCompaniesWorked, EducationField_Technical Degree, JobSatisfaction",No
+EMP-937BEA8EF4,Sales,Sales Executive,2,0.434,Sedang,"JobSatisfaction, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-F210DD3578,Research & Development,Manufacturing Director,2,0.541,Sedang,"YearsSinceLastPromotion, EnvironmentSatisfaction, JobSatisfaction",No
+EMP-FA5C1B7045,Research & Development,Research Scientist,2,0.303,Rendah,"YearsAtCompany, OverTime_Yes, BusinessTravel_Travel_Frequently",No
+EMP-A502813F32,Sales,Manager,4,0.194,Rendah,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-A897C48E2B,Research & Development,Research Scientist,1,0.802,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, BusinessTravel_Travel_Frequently",Yes
+EMP-784696064B,Research & Development,Research Scientist,1,0.035,Rendah,"TrainingTimesLastYear, YearsInCurrentRole, EnvironmentSatisfaction",No
+EMP-4663B9F36C,Research & Development,Research Director,5,0.067,Rendah,"BusinessTravel_Travel_Frequently, YearsSinceLastPromotion, EnvironmentSatisfaction",No
+EMP-959338385C,Sales,Sales Executive,2,0.494,Sedang,"OverTime_Yes, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-AF1763ACBC,Human Resources,Human Resources,1,0.946,Tinggi,"EnvironmentSatisfaction, BusinessTravel_Travel_Frequently, YearsWithCurrManager",Yes
+EMP-3063A6A4CB,Sales,Sales Executive,2,0.473,Sedang,"JobSatisfaction, WorkLifeBalance, DistanceFromHome",No
+EMP-AFEC92EC02,Research & Development,Research Scientist,1,0.126,Rendah,"TotalWorkingYears, MonthlyIncome, DistanceFromHome",No
+EMP-D89C491141,Research & Development,Research Scientist,1,0.201,Rendah,"OverTime_Yes, JobSatisfaction, TotalWorkingYears",No
+EMP-2755B0CDF6,Research & Development,Laboratory Technician,1,0.272,Rendah,"EnvironmentSatisfaction, JobRole_Laboratory Technician, YearsWithCurrManager",No
+EMP-02806CF16F,Sales,Sales Executive,3,0.715,Tinggi,"YearsAtCompany, EnvironmentSatisfaction, YearsWithCurrManager",No
+EMP-1A803E8A99,Sales,Sales Executive,3,0.073,Rendah,"YearsWithCurrManager, Department_Sales, WorkLifeBalance",No
+EMP-B7A7DF722B,Research & Development,Laboratory Technician,1,0.384,Sedang,"YearsSinceLastPromotion, JobSatisfaction, JobRole_Laboratory Technician",No
+EMP-A3303BE65E,Research & Development,Healthcare Representative,2,0.212,Rendah,"EnvironmentSatisfaction, JobSatisfaction, RelationshipSatisfaction",No
+EMP-AB0B768FB3,Research & Development,Healthcare Representative,2,0.011,Rendah,"YearsInCurrentRole, NumCompaniesWorked, YearsWithCurrManager",No
+EMP-74B6F5A5A9,Research & Development,Research Scientist,2,0.376,Sedang,"YearsSinceLastPromotion, JobInvolvement, JobSatisfaction",No
+EMP-47F5F8F738,Research & Development,Laboratory Technician,1,0.777,Tinggi,"JobRole_Laboratory Technician, EducationField_Technical Degree, YearsInCurrentRole",Yes
+EMP-91C72D75F0,Sales,Sales Representative,1,0.948,Tinggi,"EnvironmentSatisfaction, JobRole_Sales Representative, JobSatisfaction",No
+EMP-8B52A48D54,Sales,Sales Executive,2,0.138,Rendah,"OverTime_Yes, YearsAtCompany, Department_Sales",No
+EMP-37BD93B059,Sales,Sales Executive,2,0.101,Rendah,"RelationshipSatisfaction, Department_Sales, TotalWorkingYears",No
+EMP-18C9E07967,Research & Development,Manufacturing Director,2,0.4,Sedang,"NumCompaniesWorked, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-F17DF4965B,Sales,Sales Executive,2,0.715,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, DistanceFromHome",Yes
+EMP-3438E28158,Sales,Sales Executive,3,0.955,Tinggi,"OverTime_Yes, EnvironmentSatisfaction, JobSatisfaction",Yes
+EMP-FA8674BE5F,Research & Development,Research Scientist,2,0.101,Rendah,"EnvironmentSatisfaction, MonthlyIncome, WorkLifeBalance",No
+EMP-934679D2C8,Research & Development,Healthcare Representative,2,0.027,Rendah,"BusinessTravel_Travel_Frequently, YearsAtCompany, PerformanceRating",No
+EMP-9BFB5CB3EF,Research & Development,Healthcare Representative,3,0.037,Rendah,"EnvironmentSatisfaction, TrainingTimesLastYear, YearsAtCompany",No
+EMP-D5B3BE8F39,Human Resources,Human Resources,1,0.78,Tinggi,"OverTime_Yes, BusinessTravel_Travel_Frequently, YearsWithCurrManager",No
+EMP-EEEC8385FF,Human Resources,Manager,5,0.322,Rendah,"OverTime_Yes, DistanceFromHome, TrainingTimesLastYear",No
+EMP-DF9B5B4A81,Research & Development,Laboratory Technician,1,0.376,Sedang,"OverTime_Yes, JobInvolvement, YearsWithCurrManager",No
+EMP-ED384891EA,Sales,Sales Executive,4,0.85,Tinggi,"YearsSinceLastPromotion, YearsAtCompany, JobSatisfaction",No
+EMP-F3A3968227,Research & Development,Research Scientist,2,0.16,Rendah,"YearsAtCompany, DistanceFromHome, JobInvolvement",No
+EMP-CB1B552667,Research & Development,Research Director,3,0.008,Rendah,"YearsAtCompany, YearsSinceLastPromotion, NumCompaniesWorked",No
+EMP-B57DCDDFDC,Research & Development,Manufacturing Director,2,0.607,Sedang,"OverTime_Yes, JobSatisfaction, NumCompaniesWorked",No
+EMP-51E479C900,Research & Development,Healthcare Representative,2,0.539,Sedang,"JobInvolvement, TotalWorkingYears, YearsWithCurrManager",No
+EMP-7B28C35F25,Research & Development,Laboratory Technician,1,0.244,Rendah,"JobRole_Laboratory Technician, YearsInCurrentRole, TotalWorkingYears",No
+EMP-58D14E9E3D,Research & Development,Laboratory Technician,2,0.676,Sedang,"YearsSinceLastPromotion, BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician",No
+EMP-6015EA638E,Sales,Sales Executive,2,0.129,Rendah,"YearsSinceLastPromotion, YearsAtCompany, EnvironmentSatisfaction",No
+EMP-22B409DCC6,Human Resources,Human Resources,1,0.503,Sedang,"YearsInCurrentRole, YearsWithCurrManager, JobRole_Human Resources",No
+EMP-40C69CECB7,Research & Development,Laboratory Technician,1,0.098,Rendah,"JobRole_Laboratory Technician, YearsAtCompany, JobSatisfaction",No
+EMP-FA0E09924B,Research & Development,Laboratory Technician,1,0.557,Sedang,"OverTime_Yes, JobRole_Laboratory Technician, NumCompaniesWorked",No
+EMP-87016FDD1D,Research & Development,Healthcare Representative,3,0.339,Rendah,"YearsSinceLastPromotion, YearsAtCompany, EnvironmentSatisfaction",No
+EMP-72045ECBA5,Research & Development,Laboratory Technician,1,0.163,Rendah,"YearsWithCurrManager, JobRole_Laboratory Technician, TotalWorkingYears",No
+EMP-0C01B26923,Sales,Sales Executive,2,0.039,Rendah,"YearsAtCompany, YearsSinceLastPromotion, RelationshipSatisfaction",No
+EMP-D6CE6530F2,Sales,Sales Representative,1,0.469,Sedang,"EnvironmentSatisfaction, JobRole_Sales Representative, TotalWorkingYears",No
+EMP-B8D5B441FA,Research & Development,Manufacturing Director,2,0.645,Sedang,"YearsSinceLastPromotion, EnvironmentSatisfaction, BusinessTravel_Travel_Frequently",No
+EMP-72941D8D2D,Research & Development,Research Scientist,2,0.61,Sedang,"OverTime_Yes, JobSatisfaction, NumCompaniesWorked",No
+EMP-23A9B7D9C9,Research & Development,Research Scientist,1,0.064,Rendah,"YearsWithCurrManager, RelationshipSatisfaction, MonthlyIncome",No
+EMP-47ABFA781A,Research & Development,Research Director,3,0.006,Rendah,"YearsAtCompany, WorkLifeBalance, YearsSinceLastPromotion",No
+EMP-12552E349D,Research & Development,Laboratory Technician,1,0.824,Tinggi,"OverTime_Yes, NumCompaniesWorked, JobRole_Laboratory Technician",No
+EMP-BF7BBB5E23,Research & Development,Research Scientist,1,0.15,Rendah,"TotalWorkingYears, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-534B473F1F,Research & Development,Research Scientist,2,0.05,Rendah,"YearsAtCompany, EnvironmentSatisfaction, EducationField_Life Sciences",No
+EMP-CD6CE6133B,Research & Development,Healthcare Representative,2,0.471,Sedang,"OverTime_Yes, YearsSinceLastPromotion, YearsWithCurrManager",No
+EMP-C7A2317A7E,Research & Development,Laboratory Technician,1,0.862,Tinggi,"DistanceFromHome, JobRole_Laboratory Technician, YearsWithCurrManager",No
+EMP-09C081FE3B,Research & Development,Laboratory Technician,1,0.488,Sedang,"NumCompaniesWorked, EnvironmentSatisfaction, YearsWithCurrManager",No
+EMP-2853A74524,Sales,Sales Representative,1,0.604,Sedang,"JobRole_Sales Representative, TotalWorkingYears, JobInvolvement",No
+EMP-49064F0799,Research & Development,Research Scientist,2,0.272,Rendah,"NumCompaniesWorked, EnvironmentSatisfaction, DistanceFromHome",No
+EMP-A148CF6BD9,Research & Development,Research Director,3,0.071,Rendah,"YearsAtCompany, JobInvolvement, RelationshipSatisfaction",No
+EMP-F6599E195A,Sales,Sales Executive,3,0.052,Rendah,"YearsAtCompany, YearsSinceLastPromotion, Department_Sales",No
+EMP-78E6EE8B76,Research & Development,Research Director,3,0.049,Rendah,"OverTime_Yes, YearsAtCompany, YearsSinceLastPromotion",No
+EMP-411374EF15,Sales,Sales Executive,2,0.593,Sedang,"OverTime_Yes, EnvironmentSatisfaction, TotalWorkingYears",No
+EMP-10AA276E02,Sales,Sales Representative,1,0.172,Rendah,"DistanceFromHome, EnvironmentSatisfaction, JobRole_Sales Representative",No
+EMP-4A0A45B916,Research & Development,Research Scientist,1,0.716,Tinggi,"OverTime_Yes, NumCompaniesWorked, YearsWithCurrManager",No
+EMP-B63E9C79CA,Sales,Sales Representative,1,0.924,Tinggi,"OverTime_Yes, JobRole_Sales Representative, JobSatisfaction",No
+EMP-0C18CB4FED,Research & Development,Manager,5,0.018,Rendah,"YearsInCurrentRole, WorkLifeBalance, JobLevel",No
+EMP-B515A56386,Sales,Sales Representative,1,0.895,Tinggi,"JobRole_Sales Representative, JobSatisfaction, BusinessTravel_Travel_Frequently",Yes
+EMP-84D29D610D,Sales,Sales Executive,3,0.098,Rendah,"EnvironmentSatisfaction, JobInvolvement, Department_Sales",No
+EMP-41FE31D2B2,Research & Development,Manufacturing Director,2,0.089,Rendah,"NumCompaniesWorked, BusinessTravel_Travel_Frequently, YearsWithCurrManager",No
+EMP-C4000CBB43,Research & Development,Healthcare Representative,2,0.006,Rendah,"YearsAtCompany, RelationshipSatisfaction, WorkLifeBalance",No
+EMP-A750DAF6D5,Research & Development,Research Scientist,1,0.549,Sedang,"OverTime_Yes, NumCompaniesWorked, EnvironmentSatisfaction",Yes
+EMP-7C8841F21B,Research & Development,Manager,5,0.119,Rendah,"YearsAtCompany, EnvironmentSatisfaction, NumCompaniesWorked",No
+EMP-B34D567D3A,Research & Development,Laboratory Technician,1,0.336,Rendah,"YearsSinceLastPromotion, NumCompaniesWorked, JobRole_Laboratory Technician",Yes
+EMP-909E828F0F,Research & Development,Manufacturing Director,4,0.074,Rendah,"YearsAtCompany, DistanceFromHome, EnvironmentSatisfaction",No
+EMP-D16DF85878,Sales,Sales Executive,2,0.091,Rendah,"DistanceFromHome, JobInvolvement, Department_Sales",No
+EMP-1F38496058,Sales,Sales Executive,2,0.066,Rendah,"YearsSinceLastPromotion, YearsAtCompany, JobInvolvement",No
+EMP-7EBA9588FF,Sales,Sales Executive,2,0.049,Rendah,"JobInvolvement, JobSatisfaction, Department_Sales",No
+EMP-EAF3BC03A9,Research & Development,Research Scientist,1,0.466,Sedang,"JobSatisfaction, EducationField_Technical Degree, TotalWorkingYears",No
+EMP-B12A5C1FEB,Human Resources,Human Resources,3,0.539,Sedang,"OverTime_Yes, DistanceFromHome, YearsInCurrentRole",No
+EMP-457CEBCA40,Sales,Sales Executive,2,0.099,Rendah,"EnvironmentSatisfaction, TrainingTimesLastYear, YearsAtCompany",No
+EMP-327ED89D42,Sales,Sales Executive,2,0.238,Rendah,"NumCompaniesWorked, BusinessTravel_Travel_Frequently, YearsWithCurrManager",Yes
+EMP-2BB75A1DDD,Sales,Sales Executive,2,0.491,Sedang,"YearsWithCurrManager, RelationshipSatisfaction, JobInvolvement",No
+EMP-1588071736,Sales,Sales Executive,2,0.39,Sedang,"NumCompaniesWorked, YearsWithCurrManager, DistanceFromHome",No
+EMP-B994F14B32,Research & Development,Research Scientist,1,0.224,Rendah,"JobInvolvement, YearsWithCurrManager, YearsInCurrentRole",No
+EMP-33AC973DF5,Research & Development,Healthcare Representative,2,0.471,Sedang,"OverTime_Yes, BusinessTravel_Travel_Frequently, DistanceFromHome",No
+EMP-334D0CB0FC,Research & Development,Research Scientist,1,0.048,Rendah,"YearsWithCurrManager, MonthlyIncome, YearsInCurrentRole",No
+EMP-59CA984A4D,Research & Development,Research Scientist,1,0.055,Rendah,"JobInvolvement, YearsWithCurrManager, TotalWorkingYears",No
+EMP-333541C88C,Research & Development,Laboratory Technician,2,0.895,Tinggi,"OverTime_Yes, JobRole_Laboratory Technician, RelationshipSatisfaction",No
+EMP-CD565EEF64,Research & Development,Research Scientist,1,0.708,Tinggi,"DistanceFromHome, JobSatisfaction, WorkLifeBalance",No
+EMP-0D73AB6075,Sales,Sales Executive,3,0.789,Tinggi,"OverTime_Yes, DistanceFromHome, JobSatisfaction",Yes
+EMP-3E8F3B850C,Sales,Sales Executive,4,0.574,Sedang,"YearsAtCompany, YearsSinceLastPromotion, DistanceFromHome",No
+EMP-A5DCCC4869,Research & Development,Manufacturing Director,2,0.139,Rendah,"JobSatisfaction, EnvironmentSatisfaction, YearsAtCompany",No
+EMP-439B034EBD,Sales,Sales Representative,1,0.536,Sedang,"JobRole_Sales Representative, YearsWithCurrManager, JobInvolvement",No
+EMP-BEE814ECDD,Research & Development,Laboratory Technician,2,0.209,Rendah,"BusinessTravel_Travel_Frequently, JobRole_Laboratory Technician, DistanceFromHome",No
+EMP-6603F0EEDB,Research & Development,Healthcare Representative,3,0.068,Rendah,"JobSatisfaction, RelationshipSatisfaction, JobInvolvement",No
+EMP-4A0F75088A,Research & Development,Manufacturing Director,2,0.531,Sedang,"OverTime_Yes, TrainingTimesLastYear, YearsInCurrentRole",No
+EMP-AA7C667FCD,Sales,Sales Executive,2,0.116,Rendah,"BusinessTravel_Travel_Frequently, JobInvolvement, JobSatisfaction",No
+EMP-3F0256DF59,Research & Development,Laboratory Technician,2,0.274,Rendah,"JobRole_Laboratory Technician, RelationshipSatisfaction, YearsWithCurrManager",No

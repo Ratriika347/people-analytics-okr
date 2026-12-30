@@ -1,0 +1,10 @@
+email,nama,emp_id,peran,Department,akses_individu
+dewi.hr@contoh.co.id,Dewi,EMP-DFCE51D8B8,Admin HR,Human Resources,Ya
+dewi.hr@contoh.co.id,Dewi,EMP-DFCE51D8B8,Admin HR,Research & Development,Ya
+dewi.hr@contoh.co.id,Dewi,EMP-DFCE51D8B8,Admin HR,Sales,Ya
+bayu.hrbp@contoh.co.id,Bayu,EMP-4CCB7E3E07,HR Business Partner,Sales,Ya
+andi.mgr@contoh.co.id,Andi,EMP-316073C8E2,Manajer Departemen,Sales,Tidak
+sinta.mgr@contoh.co.id,Sinta,EMP-B7E601C21E,Manajer Departemen,Research & Development,Tidak
+rina.dir@contoh.co.id,Rina,EMP-0FA406749D,Direksi,Human Resources,Tidak
+rina.dir@contoh.co.id,Rina,EMP-0FA406749D,Direksi,Research & Development,Tidak
+rina.dir@contoh.co.id,Rina,EMP-0FA406749D,Direksi,Sales,Tidak

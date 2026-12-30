@@ -1,0 +1,353 @@
+kr_id,quarter,dept_key,team,objective,key_result,unit,direction,baseline,target,actual,progress_pct,status,owner_emp_id
+289,2025-Q1,1,Human Resources,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,13.48,63.0,At Risk,EMP-CF24AA653B
+290,2025-Q1,1,Human Resources,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.82,64.0,At Risk,EMP-CF24AA653B
+291,2025-Q1,1,Human Resources,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,13.9,73.8,On Track,EMP-4BC733B78C
+292,2025-Q1,1,Human Resources,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,65.82,86.1,On Track,EMP-4BC733B78C
+321,2025-Q1,1,Manager,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,13.35,66.3,At Risk,EMP-ACDE2FF5C5
+322,2025-Q1,1,Manager,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.87,74.0,On Track,EMP-ACDE2FF5C5
+323,2025-Q1,1,Manager,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,14.91,86.4,On Track,EMP-ACDE2FF5C5
+324,2025-Q1,1,Manager,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,58.62,62.1,At Risk,EMP-ACDE2FF5C5
+97,2025-Q1,2,Healthcare Representative,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.37,89.5,On Track,EMP-9FB8A1EE9C
+98,2025-Q1,2,Healthcare Representative,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,86.5,111.7,On Track,EMP-9FB8A1EE9C
+99,2025-Q1,2,Healthcare Representative,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.62,58.7,At Risk,EMP-6BC6F21C4C
+100,2025-Q1,2,Healthcare Representative,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,91.96,69.6,At Risk,EMP-6BC6F21C4C
+129,2025-Q1,2,Laboratory Technician,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,1.9,31.7,Off Track,EMP-90913BBAD6
+130,2025-Q1,2,Laboratory Technician,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,99.51,68.3,At Risk,EMP-90913BBAD6
+131,2025-Q1,2,Laboratory Technician,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.64,57.3,At Risk,EMP-7B8080D163
+132,2025-Q1,2,Laboratory Technician,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,89.65,46.5,At Risk,EMP-7B8080D163
+161,2025-Q1,2,Manager,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.24,70.7,On Track,EMP-0C18CB4FED
+162,2025-Q1,2,Manager,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,103.56,54.8,At Risk,EMP-0C18CB4FED
+163,2025-Q1,2,Manager,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.79,47.3,At Risk,EMP-7BD53AD938
+164,2025-Q1,2,Manager,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,90.41,54.1,At Risk,EMP-7BD53AD938
+193,2025-Q1,2,Manufacturing Director,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.69,78.2,On Track,EMP-437DF303C8
+194,2025-Q1,2,Manufacturing Director,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,117.03,9.9,Off Track,EMP-437DF303C8
+195,2025-Q1,2,Manufacturing Director,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,3.29,14.0,Off Track,EMP-24B8C977B5
+196,2025-Q1,2,Manufacturing Director,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,92.24,72.4,On Track,EMP-24B8C977B5
+225,2025-Q1,2,Research Director,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,3.56,59.3,At Risk,EMP-72ABCFE9CE
+226,2025-Q1,2,Research Director,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,97.77,74.1,On Track,EMP-72ABCFE9CE
+227,2025-Q1,2,Research Director,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.45,70.0,At Risk,EMP-A148CF6BD9
+228,2025-Q1,2,Research Director,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,91.3,63.0,At Risk,EMP-A148CF6BD9
+257,2025-Q1,2,Research Scientist,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,6.24,104.0,On Track,EMP-2650DBA1EB
+258,2025-Q1,2,Research Scientist,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,102.64,57.9,At Risk,EMP-2650DBA1EB
+259,2025-Q1,2,Research Scientist,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.18,88.0,On Track,EMP-2650DBA1EB
+260,2025-Q1,2,Research Scientist,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,91.59,65.9,At Risk,EMP-2650DBA1EB
+1,2025-Q1,3,Manager,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,9.79,81.6,On Track,EMP-A6D1A88EFA
+2,2025-Q1,3,Manager,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,34.15,85.4,On Track,EMP-A6D1A88EFA
+3,2025-Q1,3,Manager,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,3.97,28.3,Off Track,EMP-4EF306F648
+4,2025-Q1,3,Manager,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,38.27,40.5,At Risk,EMP-4EF306F648
+33,2025-Q1,3,Sales Executive,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,8.97,74.8,On Track,EMP-28BF79BF90
+34,2025-Q1,3,Sales Executive,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,28.99,72.5,On Track,EMP-28BF79BF90
+35,2025-Q1,3,Sales Executive,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.25,75.0,On Track,EMP-FD399E208D
+36,2025-Q1,3,Sales Executive,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,26.98,87.6,On Track,EMP-FD399E208D
+65,2025-Q1,3,Sales Representative,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,3.92,32.7,Off Track,EMP-3B9DD93B84
+66,2025-Q1,3,Sales Representative,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,26.52,66.3,At Risk,EMP-3B9DD93B84
+67,2025-Q1,3,Sales Representative,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.08,46.7,At Risk,EMP-22B26E4B8D
+68,2025-Q1,3,Sales Representative,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,34.37,56.8,At Risk,EMP-22B26E4B8D
+293,2025-Q2,1,Human Resources,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,13.4,65.0,At Risk,EMP-364AA1E1A5
+294,2025-Q2,1,Human Resources,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.99,98.0,On Track,EMP-364AA1E1A5
+295,2025-Q2,1,Human Resources,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,12.21,52.6,At Risk,EMP-4BC733B78C
+296,2025-Q2,1,Human Resources,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,55.33,51.1,At Risk,EMP-4BC733B78C
+325,2025-Q2,1,Manager,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,13.35,66.3,At Risk,EMP-42C48FA68E
+326,2025-Q2,1,Manager,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.85,70.0,On Track,EMP-42C48FA68E
+327,2025-Q2,1,Manager,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,15.04,88.0,On Track,EMP-94EF80657C
+328,2025-Q2,1,Manager,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,49.48,31.6,Off Track,EMP-94EF80657C
+101,2025-Q2,2,Healthcare Representative,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.57,76.2,On Track,EMP-1B1B20DFB8
+102,2025-Q2,2,Healthcare Representative,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,103.09,56.4,At Risk,EMP-1B1B20DFB8
+103,2025-Q2,2,Healthcare Representative,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.05,96.7,On Track,EMP-5F5B4C81A8
+104,2025-Q2,2,Healthcare Representative,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,92.94,79.4,On Track,EMP-5F5B4C81A8
+133,2025-Q2,2,Laboratory Technician,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,2.29,38.2,Off Track,EMP-7B8080D163
+134,2025-Q2,2,Laboratory Technician,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,101.97,60.1,At Risk,EMP-7B8080D163
+135,2025-Q2,2,Laboratory Technician,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.87,42.0,At Risk,EMP-01F0EEC94E
+136,2025-Q2,2,Laboratory Technician,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,87.67,26.7,Off Track,EMP-01F0EEC94E
+165,2025-Q2,2,Manager,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.49,91.5,On Track,EMP-CB0AE0960C
+166,2025-Q2,2,Manager,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,106.01,46.6,At Risk,EMP-CB0AE0960C
+167,2025-Q2,2,Manager,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.39,74.0,On Track,EMP-89D3C29EC3
+168,2025-Q2,2,Manager,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,91.35,63.5,At Risk,EMP-89D3C29EC3
+197,2025-Q2,2,Manufacturing Director,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,0.82,13.7,Off Track,EMP-20AC00027B
+198,2025-Q2,2,Manufacturing Director,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,111.07,29.8,Off Track,EMP-20AC00027B
+199,2025-Q2,2,Manufacturing Director,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.84,44.0,At Risk,EMP-6CE4EF1A66
+200,2025-Q2,2,Manufacturing Director,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,92.17,71.7,On Track,EMP-6CE4EF1A66
+229,2025-Q2,2,Research Director,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,3.92,65.3,At Risk,EMP-402815A2FF
+230,2025-Q2,2,Research Director,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,97.99,73.4,On Track,EMP-402815A2FF
+231,2025-Q2,2,Research Director,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.0,100.0,On Track,EMP-E57B33B252
+232,2025-Q2,2,Research Director,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,86.9,19.0,Off Track,EMP-E57B33B252
+261,2025-Q2,2,Research Scientist,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.83,80.5,On Track,EMP-2650DBA1EB
+262,2025-Q2,2,Research Scientist,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,84.0,120.0,On Track,EMP-2650DBA1EB
+263,2025-Q2,2,Research Scientist,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.95,103.3,On Track,EMP-2650DBA1EB
+264,2025-Q2,2,Research Scientist,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,92.68,76.8,On Track,EMP-2650DBA1EB
+5,2025-Q2,3,Manager,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,7.41,61.8,At Risk,EMP-7623E4F557
+6,2025-Q2,3,Manager,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,27.09,67.7,At Risk,EMP-7623E4F557
+7,2025-Q2,3,Manager,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.11,51.7,At Risk,EMP-D49324242E
+8,2025-Q2,3,Manager,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,27.44,85.7,On Track,EMP-D49324242E
+37,2025-Q2,3,Sales Executive,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,10.23,85.2,On Track,EMP-3B456ACD19
+38,2025-Q2,3,Sales Executive,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,29.2,73.0,On Track,EMP-3B456ACD19
+39,2025-Q2,3,Sales Executive,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.26,76.7,On Track,EMP-FF31B33121
+40,2025-Q2,3,Sales Executive,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,27.77,84.3,On Track,EMP-FF31B33121
+69,2025-Q2,3,Sales Representative,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,8.04,67.0,At Risk,EMP-D6CE6530F2
+70,2025-Q2,3,Sales Representative,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,28.54,71.4,On Track,EMP-D6CE6530F2
+71,2025-Q2,3,Sales Representative,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.14,56.7,At Risk,EMP-7066D3DA28
+72,2025-Q2,3,Sales Representative,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,36.1,49.6,At Risk,EMP-7066D3DA28
+297,2025-Q3,1,Human Resources,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,12.56,86.0,On Track,EMP-4BC733B78C
+298,2025-Q3,1,Human Resources,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.85,70.0,On Track,EMP-4BC733B78C
+299,2025-Q3,1,Human Resources,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,15.65,95.6,On Track,EMP-CF24AA653B
+300,2025-Q3,1,Human Resources,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,65.86,86.2,On Track,EMP-CF24AA653B
+329,2025-Q3,1,Manager,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,14.27,43.3,At Risk,EMP-EEEC8385FF
+330,2025-Q3,1,Manager,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.63,26.0,Off Track,EMP-EEEC8385FF
+331,2025-Q3,1,Manager,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,12.75,59.4,At Risk,EMP-DFF394E368
+332,2025-Q3,1,Manager,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,66.38,87.9,On Track,EMP-DFF394E368
+105,2025-Q3,2,Healthcare Representative,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,3.9,65.0,At Risk,EMP-8DB5C234B4
+106,2025-Q3,2,Healthcare Representative,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,92.5,91.7,On Track,EMP-8DB5C234B4
+107,2025-Q3,2,Healthcare Representative,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.97,102.0,On Track,EMP-9BFB5CB3EF
+108,2025-Q3,2,Healthcare Representative,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,97.0,120.0,On Track,EMP-9BFB5CB3EF
+137,2025-Q3,2,Laboratory Technician,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,3.37,56.2,At Risk,EMP-7B8080D163
+138,2025-Q3,2,Laboratory Technician,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,94.72,84.3,On Track,EMP-7B8080D163
+139,2025-Q3,2,Laboratory Technician,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.66,56.0,At Risk,EMP-7B8080D163
+140,2025-Q3,2,Laboratory Technician,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,90.03,50.3,At Risk,EMP-7B8080D163
+169,2025-Q3,2,Manager,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.68,94.7,On Track,EMP-0C18CB4FED
+170,2025-Q3,2,Manager,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,94.37,85.4,On Track,EMP-0C18CB4FED
+171,2025-Q3,2,Manager,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.98,101.3,On Track,EMP-DAE76960D2
+172,2025-Q3,2,Manager,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,92.16,71.6,On Track,EMP-DAE76960D2
+201,2025-Q3,2,Manufacturing Director,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,2.02,33.7,Off Track,EMP-538DD24F43
+202,2025-Q3,2,Manufacturing Director,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,103.75,54.2,At Risk,EMP-538DD24F43
+203,2025-Q3,2,Manufacturing Director,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.79,47.3,At Risk,EMP-538DD24F43
+204,2025-Q3,2,Manufacturing Director,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,88.11,31.1,Off Track,EMP-538DD24F43
+233,2025-Q3,2,Research Director,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.52,75.3,On Track,EMP-E5B10186BA
+234,2025-Q3,2,Research Director,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,96.68,77.7,On Track,EMP-E5B10186BA
+235,2025-Q3,2,Research Director,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.53,64.7,At Risk,EMP-0F57BBF78F
+236,2025-Q3,2,Research Director,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,88.67,36.7,Off Track,EMP-0F57BBF78F
+265,2025-Q3,2,Research Scientist,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.32,72.0,On Track,EMP-2650DBA1EB
+266,2025-Q3,2,Research Scientist,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,92.11,93.0,On Track,EMP-2650DBA1EB
+267,2025-Q3,2,Research Scientist,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.48,68.0,At Risk,EMP-2650DBA1EB
+268,2025-Q3,2,Research Scientist,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,92.89,78.9,On Track,EMP-2650DBA1EB
+9,2025-Q3,3,Manager,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,8.51,70.9,On Track,EMP-55862FFB66
+10,2025-Q3,3,Manager,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,36.85,92.1,On Track,EMP-55862FFB66
+11,2025-Q3,3,Manager,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.27,78.3,On Track,EMP-42869CD3BB
+12,2025-Q3,3,Manager,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,35.43,52.4,At Risk,EMP-42869CD3BB
+41,2025-Q3,3,Sales Executive,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,8.01,66.8,At Risk,EMP-E6F921F9FB
+42,2025-Q3,3,Sales Executive,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,25.5,63.7,At Risk,EMP-E6F921F9FB
+43,2025-Q3,3,Sales Executive,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.16,60.0,At Risk,EMP-87D798B7DE
+44,2025-Q3,3,Sales Executive,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,31.77,67.6,At Risk,EMP-87D798B7DE
+73,2025-Q3,3,Sales Representative,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,3.1,25.8,Off Track,EMP-E23E6D70BE
+74,2025-Q3,3,Sales Representative,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,12.24,30.6,Off Track,EMP-E23E6D70BE
+75,2025-Q3,3,Sales Representative,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.0,33.3,Off Track,EMP-BF9F775CC5
+76,2025-Q3,3,Sales Representative,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,38.49,39.6,Off Track,EMP-BF9F775CC5
+301,2025-Q4,1,Human Resources,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,12.73,81.7,On Track,EMP-B12A5C1FEB
+302,2025-Q4,1,Human Resources,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,4.09,118.0,On Track,EMP-B12A5C1FEB
+303,2025-Q4,1,Human Resources,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,13.32,66.5,At Risk,EMP-B12A5C1FEB
+304,2025-Q4,1,Human Resources,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,49.15,30.5,Off Track,EMP-B12A5C1FEB
+333,2025-Q4,1,Manager,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,12.86,78.5,On Track,EMP-EEEC8385FF
+334,2025-Q4,1,Manager,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.98,96.0,On Track,EMP-EEEC8385FF
+335,2025-Q4,1,Manager,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,16.08,101.0,On Track,EMP-EEEC8385FF
+336,2025-Q4,1,Manager,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,61.92,73.1,On Track,EMP-EEEC8385FF
+109,2025-Q4,2,Healthcare Representative,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.71,95.2,On Track,EMP-C11C036CD3
+110,2025-Q4,2,Healthcare Representative,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,99.87,67.1,At Risk,EMP-C11C036CD3
+111,2025-Q4,2,Healthcare Representative,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.84,44.0,At Risk,EMP-93F286825E
+112,2025-Q4,2,Healthcare Representative,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,94.22,92.2,On Track,EMP-93F286825E
+141,2025-Q4,2,Laboratory Technician,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.82,80.3,On Track,EMP-01F0EEC94E
+142,2025-Q4,2,Laboratory Technician,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,102.43,58.6,At Risk,EMP-01F0EEC94E
+143,2025-Q4,2,Laboratory Technician,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.81,46.0,At Risk,EMP-90913BBAD6
+144,2025-Q4,2,Laboratory Technician,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,92.63,76.3,On Track,EMP-90913BBAD6
+173,2025-Q4,2,Manager,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.3,71.7,On Track,EMP-85C8954061
+174,2025-Q4,2,Manager,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,95.7,81.0,On Track,EMP-85C8954061
+175,2025-Q4,2,Manager,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.3,80.0,On Track,EMP-B31A024D6A
+176,2025-Q4,2,Manager,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,90.45,54.5,At Risk,EMP-B31A024D6A
+205,2025-Q4,2,Manufacturing Director,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,0.76,12.7,Off Track,EMP-9AD1EA0514
+206,2025-Q4,2,Manufacturing Director,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,109.39,35.4,Off Track,EMP-9AD1EA0514
+207,2025-Q4,2,Manufacturing Director,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.98,34.7,Off Track,EMP-310E376734
+208,2025-Q4,2,Manufacturing Director,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,89.48,44.8,At Risk,EMP-310E376734
+237,2025-Q4,2,Research Director,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,6.47,107.8,On Track,EMP-AD5E76EF0E
+238,2025-Q4,2,Research Director,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,107.21,42.6,At Risk,EMP-AD5E76EF0E
+239,2025-Q4,2,Research Director,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.14,90.7,On Track,EMP-94086022C4
+240,2025-Q4,2,Research Director,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,91.67,66.7,At Risk,EMP-94086022C4
+269,2025-Q4,2,Research Scientist,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,6.0,100.0,On Track,EMP-2650DBA1EB
+270,2025-Q4,2,Research Scientist,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,84.93,116.9,On Track,EMP-2650DBA1EB
+271,2025-Q4,2,Research Scientist,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.91,106.0,On Track,EMP-2650DBA1EB
+272,2025-Q4,2,Research Scientist,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,89.8,48.0,At Risk,EMP-2650DBA1EB
+13,2025-Q4,3,Manager,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,6.23,51.9,At Risk,EMP-B4C75033C2
+14,2025-Q4,3,Manager,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,35.46,88.6,On Track,EMP-B4C75033C2
+15,2025-Q4,3,Manager,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.22,70.0,At Risk,EMP-C7E6A7759F
+16,2025-Q4,3,Manager,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,31.83,67.4,At Risk,EMP-C7E6A7759F
+45,2025-Q4,3,Sales Executive,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,6.88,57.3,At Risk,EMP-C507CDC15C
+46,2025-Q4,3,Sales Executive,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,37.61,94.0,On Track,EMP-C507CDC15C
+47,2025-Q4,3,Sales Executive,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.05,41.7,At Risk,EMP-732FE3C8E9
+48,2025-Q4,3,Sales Executive,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,31.69,68.0,At Risk,EMP-732FE3C8E9
+77,2025-Q4,3,Sales Representative,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,5.15,42.9,At Risk,EMP-4F89FEE4E0
+78,2025-Q4,3,Sales Representative,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,21.4,53.5,At Risk,EMP-4F89FEE4E0
+79,2025-Q4,3,Sales Representative,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.32,86.7,On Track,EMP-F5971618D1
+80,2025-Q4,3,Sales Representative,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,35.06,53.9,At Risk,EMP-F5971618D1
+305,2026-Q1,1,Human Resources,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,13.48,63.0,At Risk,EMP-4BC733B78C
+306,2026-Q1,1,Human Resources,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.87,74.0,On Track,EMP-4BC733B78C
+307,2026-Q1,1,Human Resources,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,15.86,98.2,On Track,EMP-364AA1E1A5
+308,2026-Q1,1,Human Resources,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,52.0,40.0,At Risk,EMP-364AA1E1A5
+337,2026-Q1,1,Manager,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,13.04,74.0,On Track,EMP-89474FC558
+338,2026-Q1,1,Manager,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,4.02,104.0,On Track,EMP-89474FC558
+339,2026-Q1,1,Manager,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,14.22,77.8,On Track,EMP-89474FC558
+340,2026-Q1,1,Manager,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,57.76,59.2,At Risk,EMP-89474FC558
+113,2026-Q1,2,Healthcare Representative,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.8,80.0,On Track,EMP-9BFB5CB3EF
+114,2026-Q1,2,Healthcare Representative,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,97.16,76.1,On Track,EMP-9BFB5CB3EF
+115,2026-Q1,2,Healthcare Representative,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.22,85.3,On Track,EMP-6BC6F21C4C
+116,2026-Q1,2,Healthcare Representative,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,95.97,109.7,On Track,EMP-6BC6F21C4C
+145,2026-Q1,2,Laboratory Technician,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.18,86.3,On Track,EMP-7B8080D163
+146,2026-Q1,2,Laboratory Technician,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,102.2,59.3,At Risk,EMP-7B8080D163
+147,2026-Q1,2,Laboratory Technician,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,3.03,31.3,Off Track,EMP-01F0EEC94E
+148,2026-Q1,2,Laboratory Technician,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,87.83,28.3,Off Track,EMP-01F0EEC94E
+177,2026-Q1,2,Manager,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.93,82.2,On Track,EMP-16C4DF1521
+178,2026-Q1,2,Manager,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,84.0,120.0,On Track,EMP-16C4DF1521
+179,2026-Q1,2,Manager,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.77,115.3,On Track,EMP-04AEDEE91F
+180,2026-Q1,2,Manager,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,91.06,60.6,At Risk,EMP-04AEDEE91F
+209,2026-Q1,2,Manufacturing Director,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,3.06,51.0,At Risk,EMP-E7F16C15A8
+210,2026-Q1,2,Manufacturing Director,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,101.43,61.9,At Risk,EMP-E7F16C15A8
+211,2026-Q1,2,Manufacturing Director,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.83,44.7,At Risk,EMP-8FCCA67E5F
+212,2026-Q1,2,Manufacturing Director,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,89.87,48.7,At Risk,EMP-8FCCA67E5F
+241,2026-Q1,2,Research Director,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,3.23,53.8,At Risk,EMP-CAF7EFC48C
+242,2026-Q1,2,Research Director,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,99.56,68.1,At Risk,EMP-CAF7EFC48C
+243,2026-Q1,2,Research Director,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.99,100.7,On Track,EMP-0F57BBF78F
+244,2026-Q1,2,Research Director,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,93.65,86.5,On Track,EMP-0F57BBF78F
+273,2026-Q1,2,Research Scientist,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,6.08,101.3,On Track,EMP-2650DBA1EB
+274,2026-Q1,2,Research Scientist,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,90.97,96.8,On Track,EMP-2650DBA1EB
+275,2026-Q1,2,Research Scientist,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.95,103.3,On Track,EMP-2650DBA1EB
+276,2026-Q1,2,Research Scientist,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,97.0,120.0,On Track,EMP-2650DBA1EB
+17,2026-Q1,3,Manager,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,11.64,97.0,On Track,EMP-D704687CCD
+18,2026-Q1,3,Manager,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,27.79,69.5,At Risk,EMP-D704687CCD
+19,2026-Q1,3,Manager,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.18,63.3,At Risk,EMP-D8A0032192
+20,2026-Q1,3,Manager,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,32.27,65.5,At Risk,EMP-D8A0032192
+49,2026-Q1,3,Sales Executive,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,10.54,87.8,On Track,EMP-0F5457DBF8
+50,2026-Q1,3,Sales Executive,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,36.15,90.4,On Track,EMP-0F5457DBF8
+51,2026-Q1,3,Sales Executive,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.35,91.7,On Track,EMP-3B456ACD19
+52,2026-Q1,3,Sales Executive,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,31.4,69.2,At Risk,EMP-3B456ACD19
+81,2026-Q1,3,Sales Representative,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,5.27,43.9,At Risk,EMP-DB74942A0F
+82,2026-Q1,3,Sales Representative,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,23.38,58.4,At Risk,EMP-DB74942A0F
+83,2026-Q1,3,Sales Representative,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.06,43.3,At Risk,EMP-2500FBE6EC
+84,2026-Q1,3,Sales Representative,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,34.61,55.8,At Risk,EMP-2500FBE6EC
+309,2026-Q2,1,Human Resources,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,14.34,41.5,At Risk,EMP-4BC733B78C
+310,2026-Q2,1,Human Resources,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.79,58.0,At Risk,EMP-4BC733B78C
+311,2026-Q2,1,Human Resources,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,14.59,82.4,On Track,EMP-4CCB7E3E07
+312,2026-Q2,1,Human Resources,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,65.21,84.0,On Track,EMP-4CCB7E3E07
+341,2026-Q2,1,Manager,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,14.09,47.8,At Risk,EMP-97F481BED7
+342,2026-Q2,1,Manager,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.8,60.0,At Risk,EMP-97F481BED7
+343,2026-Q2,1,Manager,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,13.62,70.2,On Track,EMP-89474FC558
+344,2026-Q2,1,Manager,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,68.06,93.5,On Track,EMP-89474FC558
+117,2026-Q2,2,Healthcare Representative,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.2,86.7,On Track,EMP-AFE9966558
+118,2026-Q2,2,Healthcare Representative,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,99.25,69.2,At Risk,EMP-AFE9966558
+119,2026-Q2,2,Healthcare Representative,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.65,56.7,At Risk,EMP-8373B5DDB9
+120,2026-Q2,2,Healthcare Representative,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,93.02,80.2,On Track,EMP-8373B5DDB9
+149,2026-Q2,2,Laboratory Technician,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.5,91.7,On Track,EMP-01F0EEC94E
+150,2026-Q2,2,Laboratory Technician,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,103.92,53.6,At Risk,EMP-01F0EEC94E
+151,2026-Q2,2,Laboratory Technician,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.76,49.3,At Risk,EMP-01F0EEC94E
+152,2026-Q2,2,Laboratory Technician,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,93.64,86.4,On Track,EMP-01F0EEC94E
+181,2026-Q2,2,Manager,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,2.99,49.8,At Risk,EMP-16C4DF1521
+182,2026-Q2,2,Manager,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,99.8,67.3,At Risk,EMP-16C4DF1521
+183,2026-Q2,2,Manager,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.22,85.3,On Track,EMP-89D3C29EC3
+184,2026-Q2,2,Manager,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,95.33,103.3,On Track,EMP-89D3C29EC3
+213,2026-Q2,2,Manufacturing Director,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,2.59,43.2,At Risk,EMP-909E828F0F
+214,2026-Q2,2,Manufacturing Director,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,111.39,28.7,Off Track,EMP-909E828F0F
+215,2026-Q2,2,Manufacturing Director,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.76,49.3,At Risk,EMP-0766CF1641
+216,2026-Q2,2,Manufacturing Director,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,89.12,41.2,At Risk,EMP-0766CF1641
+245,2026-Q2,2,Research Director,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.99,99.8,On Track,EMP-6107A17C5C
+246,2026-Q2,2,Research Director,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,94.47,85.1,On Track,EMP-6107A17C5C
+247,2026-Q2,2,Research Director,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.83,111.3,On Track,EMP-3A534F6F72
+248,2026-Q2,2,Research Director,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,93.51,85.1,On Track,EMP-3A534F6F72
+277,2026-Q2,2,Research Scientist,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,3.33,55.5,At Risk,EMP-2650DBA1EB
+278,2026-Q2,2,Research Scientist,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,94.5,85.0,On Track,EMP-2650DBA1EB
+279,2026-Q2,2,Research Scientist,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.87,108.7,On Track,EMP-2650DBA1EB
+280,2026-Q2,2,Research Scientist,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,91.52,65.2,At Risk,EMP-2650DBA1EB
+21,2026-Q2,3,Manager,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,9.77,81.4,On Track,EMP-D8A0032192
+22,2026-Q2,3,Manager,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,32.93,82.3,On Track,EMP-D8A0032192
+23,2026-Q2,3,Manager,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.3,83.3,On Track,EMP-8CE7C9BFFB
+24,2026-Q2,3,Manager,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,19.94,116.9,On Track,EMP-8CE7C9BFFB
+53,2026-Q2,3,Sales Executive,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,11.38,94.8,On Track,EMP-10B6A6C390
+54,2026-Q2,3,Sales Executive,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,29.53,73.8,On Track,EMP-10B6A6C390
+55,2026-Q2,3,Sales Executive,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.11,51.7,At Risk,EMP-24953B3D08
+56,2026-Q2,3,Sales Executive,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,34.8,55.0,At Risk,EMP-24953B3D08
+85,2026-Q2,3,Sales Representative,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,3.54,29.5,Off Track,EMP-58CA920753
+86,2026-Q2,3,Sales Representative,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,29.1,72.8,On Track,EMP-58CA920753
+87,2026-Q2,3,Sales Representative,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.21,68.3,At Risk,EMP-FF4FED3976
+88,2026-Q2,3,Sales Representative,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,35.48,52.2,At Risk,EMP-FF4FED3976
+313,2026-Q3,1,Human Resources,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,14.13,46.7,At Risk,EMP-CF24AA653B
+314,2026-Q3,1,Human Resources,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.64,28.0,Off Track,EMP-CF24AA653B
+315,2026-Q3,1,Human Resources,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,14.09,76.1,On Track,EMP-CF24AA653B
+316,2026-Q3,1,Human Resources,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,59.69,65.6,At Risk,EMP-CF24AA653B
+345,2026-Q3,1,Manager,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,13.95,51.3,At Risk,EMP-EB0ABBD7E2
+346,2026-Q3,1,Manager,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.93,86.0,On Track,EMP-EB0ABBD7E2
+347,2026-Q3,1,Manager,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,12.65,58.1,At Risk,EMP-EEEC8385FF
+348,2026-Q3,1,Manager,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,66.53,88.4,On Track,EMP-EEEC8385FF
+121,2026-Q3,2,Healthcare Representative,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.82,97.0,On Track,EMP-CBB7321470
+122,2026-Q3,2,Healthcare Representative,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,84.0,120.0,On Track,EMP-CBB7321470
+123,2026-Q3,2,Healthcare Representative,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.09,94.0,On Track,EMP-3A00DC4787
+124,2026-Q3,2,Healthcare Representative,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,96.1,111.0,On Track,EMP-3A00DC4787
+153,2026-Q3,2,Laboratory Technician,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.21,86.8,On Track,EMP-7B8080D163
+154,2026-Q3,2,Laboratory Technician,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,107.76,40.8,At Risk,EMP-7B8080D163
+155,2026-Q3,2,Laboratory Technician,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.43,71.3,On Track,EMP-7B8080D163
+156,2026-Q3,2,Laboratory Technician,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,90.08,50.8,At Risk,EMP-7B8080D163
+185,2026-Q3,2,Manager,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.05,67.5,At Risk,EMP-72336EAE7F
+186,2026-Q3,2,Manager,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,108.69,37.7,Off Track,EMP-72336EAE7F
+187,2026-Q3,2,Manager,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.34,77.3,On Track,EMP-E3B6176788
+188,2026-Q3,2,Manager,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,90.94,59.4,At Risk,EMP-E3B6176788
+217,2026-Q3,2,Manufacturing Director,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.57,76.2,On Track,EMP-DFB1B949DB
+218,2026-Q3,2,Manufacturing Director,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,104.29,52.4,At Risk,EMP-DFB1B949DB
+219,2026-Q3,2,Manufacturing Director,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,3.06,29.3,Off Track,EMP-B922095369
+220,2026-Q3,2,Manufacturing Director,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,87.24,22.4,Off Track,EMP-B922095369
+249,2026-Q3,2,Research Director,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.31,71.8,On Track,EMP-79DA0DD6D2
+250,2026-Q3,2,Research Director,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,96.26,79.1,On Track,EMP-79DA0DD6D2
+251,2026-Q3,2,Research Director,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.54,64.0,At Risk,EMP-5354369B70
+252,2026-Q3,2,Research Director,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,94.76,97.6,On Track,EMP-5354369B70
+281,2026-Q3,2,Research Scientist,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,7.2,120.0,On Track,EMP-2650DBA1EB
+282,2026-Q3,2,Research Scientist,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,88.3,105.7,On Track,EMP-2650DBA1EB
+283,2026-Q3,2,Research Scientist,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.77,115.3,On Track,EMP-2650DBA1EB
+284,2026-Q3,2,Research Scientist,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,93.69,86.9,On Track,EMP-2650DBA1EB
+25,2026-Q3,3,Manager,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,7.84,65.3,At Risk,EMP-D8A0032192
+26,2026-Q3,3,Manager,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,23.72,59.3,At Risk,EMP-D8A0032192
+27,2026-Q3,3,Manager,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.33,88.3,On Track,EMP-035BBAE081
+28,2026-Q3,3,Manager,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,24.44,98.2,On Track,EMP-035BBAE081
+57,2026-Q3,3,Sales Executive,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,10.69,89.1,On Track,EMP-720EA2B241
+58,2026-Q3,3,Sales Executive,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,32.8,82.0,On Track,EMP-720EA2B241
+59,2026-Q3,3,Sales Executive,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.36,93.3,On Track,EMP-C4F6B9C935
+60,2026-Q3,3,Sales Executive,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,31.06,70.6,On Track,EMP-C4F6B9C935
+89,2026-Q3,3,Sales Representative,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,8.04,67.0,At Risk,EMP-4DF24650DD
+90,2026-Q3,3,Sales Representative,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,21.99,55.0,At Risk,EMP-4DF24650DD
+91,2026-Q3,3,Sales Representative,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.22,70.0,At Risk,EMP-4D3967D26F
+92,2026-Q3,3,Sales Representative,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,32.16,66.0,At Risk,EMP-4D3967D26F
+317,2026-Q4,1,Human Resources,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,12.38,90.5,On Track,EMP-CF24AA653B
+318,2026-Q4,1,Human Resources,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.9,80.0,On Track,EMP-CF24AA653B
+319,2026-Q4,1,Human Resources,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,15.34,91.8,On Track,EMP-B12A5C1FEB
+320,2026-Q4,1,Human Resources,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,64.34,81.1,On Track,EMP-B12A5C1FEB
+349,2026-Q4,1,Manager,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,14.25,43.8,At Risk,EMP-ACDE2FF5C5
+350,2026-Q4,1,Manager,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,4.0,100.0,On Track,EMP-ACDE2FF5C5
+351,2026-Q4,1,Manager,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,13.47,68.4,At Risk,EMP-7B4E797D46
+352,2026-Q4,1,Manager,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,60.93,69.8,At Risk,EMP-7B4E797D46
+125,2026-Q4,2,Healthcare Representative,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.15,69.2,At Risk,EMP-86D68ED8B9
+126,2026-Q4,2,Healthcare Representative,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,97.92,73.6,On Track,EMP-86D68ED8B9
+127,2026-Q4,2,Healthcare Representative,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.32,78.7,On Track,EMP-6201917B79
+128,2026-Q4,2,Healthcare Representative,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,97.0,120.0,On Track,EMP-6201917B79
+157,2026-Q4,2,Laboratory Technician,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,3.41,56.8,At Risk,EMP-90913BBAD6
+158,2026-Q4,2,Laboratory Technician,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,99.92,66.9,At Risk,EMP-90913BBAD6
+159,2026-Q4,2,Laboratory Technician,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.18,88.0,On Track,EMP-90913BBAD6
+160,2026-Q4,2,Laboratory Technician,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,91.2,62.0,At Risk,EMP-90913BBAD6
+189,2026-Q4,2,Manager,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,7.2,120.0,On Track,EMP-55940409A4
+190,2026-Q4,2,Manager,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,98.53,71.6,On Track,EMP-55940409A4
+191,2026-Q4,2,Manager,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.53,64.7,At Risk,EMP-CB0AE0960C
+192,2026-Q4,2,Manager,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,93.03,80.3,On Track,EMP-CB0AE0960C
+221,2026-Q4,2,Manufacturing Director,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,3.08,51.3,At Risk,EMP-6CE4EF1A66
+222,2026-Q4,2,Manufacturing Director,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,103.28,55.7,At Risk,EMP-6CE4EF1A66
+223,2026-Q4,2,Manufacturing Director,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,3.33,11.3,Off Track,EMP-E7F16C15A8
+224,2026-Q4,2,Manufacturing Director,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,91.47,64.7,At Risk,EMP-E7F16C15A8
+253,2026-Q4,2,Research Director,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.7,95.0,On Track,EMP-C612FB5234
+254,2026-Q4,2,Research Director,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,97.35,75.5,On Track,EMP-C612FB5234
+255,2026-Q4,2,Research Director,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.96,102.7,On Track,EMP-79DA0DD6D2
+256,2026-Q4,2,Research Director,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,94.43,94.3,On Track,EMP-79DA0DD6D2
+285,2026-Q4,2,Research Scientist,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,6.97,116.2,On Track,EMP-2650DBA1EB
+286,2026-Q4,2,Research Scientist,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,84.0,120.0,On Track,EMP-2650DBA1EB
+287,2026-Q4,2,Research Scientist,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.93,104.7,On Track,EMP-2650DBA1EB
+288,2026-Q4,2,Research Scientist,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,95.45,104.5,On Track,EMP-2650DBA1EB
+29,2026-Q4,3,Manager,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,7.23,60.2,At Risk,EMP-8CE7C9BFFB
+30,2026-Q4,3,Manager,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,24.23,60.6,At Risk,EMP-8CE7C9BFFB
+31,2026-Q4,3,Manager,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.34,90.0,On Track,EMP-C5C48B2032
+32,2026-Q4,3,Manager,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,25.94,91.9,On Track,EMP-C5C48B2032
+61,2026-Q4,3,Sales Executive,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,11.18,93.2,On Track,EMP-57FDA71DFE
+62,2026-Q4,3,Sales Executive,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,29.78,74.4,On Track,EMP-57FDA71DFE
+63,2026-Q4,3,Sales Executive,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.34,90.0,On Track,EMP-283098F84B
+64,2026-Q4,3,Sales Executive,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,31.82,67.4,At Risk,EMP-283098F84B
+93,2026-Q4,3,Sales Representative,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,7.47,62.2,At Risk,EMP-51D9F2BD42
+94,2026-Q4,3,Sales Representative,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,18.63,46.6,At Risk,EMP-51D9F2BD42
+95,2026-Q4,3,Sales Representative,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.22,70.0,At Risk,EMP-84F4B3187C
+96,2026-Q4,3,Sales Representative,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,30.85,71.5,On Track,EMP-84F4B3187C

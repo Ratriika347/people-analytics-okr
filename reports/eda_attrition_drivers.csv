@@ -1,0 +1,28 @@
+fitur,jenis,uji,p_value,efek,keterangan,signifikan
+TotalWorkingYears,numerik,Mann-Whitney,2.399569364798952e-14,0.311705866450392,median keluar 7 vs bertahan 10,True
+MonthlyIncome,numerik,Mann-Whitney,2.950830917288873e-14,0.3113397052231017,median keluar 3202 vs bertahan 5204,True
+YearsAtCompany,numerik,Mann-Whitney,2.916191369956416e-13,0.2979149342449722,median keluar 3 vs bertahan 6,True
+YearsInCurrentRole,numerik,Mann-Whitney,4.429559530312778e-12,0.2799011706893071,median keluar 2 vs bertahan 3,True
+YearsWithCurrManager,numerik,Mann-Whitney,1.8067542583144407e-11,0.27204752567406176,median keluar 2 vs bertahan 3,True
+Age,numerik,Mann-Whitney,5.304342075341702e-11,0.2686425684670164,median keluar 32 vs bertahan 36,True
+OverTime,kategori,Chi-square,8.15842372153832e-21,0.24406463632881792,Cramér's V = 0.24,True
+JobRole,kategori,Chi-square,2.752481638050657e-15,0.24214215996065436,Cramér's V = 0.24,True
+JobLevel,kategori,Chi-square,6.634684715458957e-15,0.22212488536500727,Cramér's V = 0.22,True
+StockOptionLevel,kategori,Chi-square,4.379390336108354e-13,0.2030353025269054,Cramér's V = 0.20,True
+MaritalStatus,kategori,Chi-square,9.45551106034083e-11,0.1772113472450737,Cramér's V = 0.18,True
+JobInvolvement,kategori,Chi-square,2.8631806367134195e-06,0.13922042727457964,Cramér's V = 0.14,True
+BusinessTravel,kategori,Chi-square,5.608614476449931e-06,0.12825997643406717,Cramér's V = 0.13,True
+DistanceFromHome,numerik,Mann-Whitney,0.0023870470273627984,0.12398150714698808,median keluar 9 vs bertahan 7,True
+EnvironmentSatisfaction,kategori,Chi-square,5.1234689062894205e-05,0.12372858554725893,Cramér's V = 0.12,True
+JobSatisfaction,kategori,Chi-square,0.0005563004510387556,0.1091247710343438,Cramér's V = 0.11,True
+WorkLifeBalance,kategori,Chi-square,0.0009725698845348824,0.10538267516821954,Cramér's V = 0.11,True
+EducationField,kategori,Chi-square,0.006773980139025212,0.10440851908182988,Cramér's V = 0.10,True
+Department,kategori,Chi-square,0.004525606574479633,0.0856984402909795,Cramér's V = 0.09,True
+YearsSinceLastPromotion,numerik,Mann-Whitney,0.0411791057847264,0.08032619147836739,median keluar 1 vs bertahan 1,True
+TrainingTimesLastYear,numerik,Mann-Whitney,0.04729570730410349,0.07750982988902233,median keluar 2 vs bertahan 3,True
+RelationshipSatisfaction,kategori,Chi-square,0.15497244371052638,0.05971057096963259,Cramér's V = 0.06,False
+NumCompaniesWorked,numerik,Mann-Whitney,0.24236505088116522,0.04667015717556233,median keluar 1 vs bertahan 2,False
+Education,kategori,Chi-square,0.5455253376565949,0.04572887712247177,Cramér's V = 0.05,False
+PercentSalaryHike,numerik,Mann-Whitney,0.36551461755468617,0.03684882332207473,median keluar 14 vs bertahan 14,False
+Gender,kategori,Chi-square,0.29057244902890855,0.027565224125453088,Cramér's V = 0.03,False
+PerformanceRating,kategori,Chi-square,0.9900745465934576,0.0003244612429112405,Cramér's V = 0.00,False

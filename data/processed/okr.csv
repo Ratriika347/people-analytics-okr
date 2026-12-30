@@ -1,0 +1,353 @@
+kr_id,quarter,department,team,objective_id,objective,key_result,unit,direction,baseline,target,actual,progress_pct,status,owner_emp_id
+KR-00001,2025-Q1,Sales,Manager,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,9.79,81.6,On Track,EMP-A6D1A88EFA
+KR-00002,2025-Q1,Sales,Manager,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,34.15,85.4,On Track,EMP-A6D1A88EFA
+KR-00003,2025-Q1,Sales,Manager,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,3.97,27.6,Off Track,EMP-4EF306F648
+KR-00004,2025-Q1,Sales,Manager,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,38.27,40.5,At Risk,EMP-4EF306F648
+KR-00005,2025-Q2,Sales,Manager,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,7.41,61.7,At Risk,EMP-7623E4F557
+KR-00006,2025-Q2,Sales,Manager,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,27.09,67.7,At Risk,EMP-7623E4F557
+KR-00007,2025-Q2,Sales,Manager,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.11,51.0,At Risk,EMP-D49324242E
+KR-00008,2025-Q2,Sales,Manager,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,27.44,85.7,On Track,EMP-D49324242E
+KR-00009,2025-Q3,Sales,Manager,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,8.51,70.9,On Track,EMP-55862FFB66
+KR-00010,2025-Q3,Sales,Manager,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,36.85,92.1,On Track,EMP-55862FFB66
+KR-00011,2025-Q3,Sales,Manager,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.27,78.9,On Track,EMP-42869CD3BB
+KR-00012,2025-Q3,Sales,Manager,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,35.43,52.4,At Risk,EMP-42869CD3BB
+KR-00013,2025-Q4,Sales,Manager,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,6.23,51.9,At Risk,EMP-B4C75033C2
+KR-00014,2025-Q4,Sales,Manager,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,35.46,88.6,On Track,EMP-B4C75033C2
+KR-00015,2025-Q4,Sales,Manager,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.22,70.1,On Track,EMP-C7E6A7759F
+KR-00016,2025-Q4,Sales,Manager,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,31.83,67.4,At Risk,EMP-C7E6A7759F
+KR-00017,2026-Q1,Sales,Manager,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,11.64,97.0,On Track,EMP-D704687CCD
+KR-00018,2026-Q1,Sales,Manager,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,27.79,69.5,At Risk,EMP-D704687CCD
+KR-00019,2026-Q1,Sales,Manager,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.18,64.0,At Risk,EMP-D8A0032192
+KR-00020,2026-Q1,Sales,Manager,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,32.27,65.5,At Risk,EMP-D8A0032192
+KR-00021,2026-Q2,Sales,Manager,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,9.77,81.4,On Track,EMP-D8A0032192
+KR-00022,2026-Q2,Sales,Manager,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,32.93,82.3,On Track,EMP-D8A0032192
+KR-00023,2026-Q2,Sales,Manager,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.3,82.7,On Track,EMP-8CE7C9BFFB
+KR-00024,2026-Q2,Sales,Manager,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,19.94,116.9,On Track,EMP-8CE7C9BFFB
+KR-00025,2026-Q3,Sales,Manager,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,7.84,65.3,At Risk,EMP-D8A0032192
+KR-00026,2026-Q3,Sales,Manager,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,23.72,59.3,At Risk,EMP-D8A0032192
+KR-00027,2026-Q3,Sales,Manager,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.33,87.9,On Track,EMP-035BBAE081
+KR-00028,2026-Q3,Sales,Manager,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,24.44,98.2,On Track,EMP-035BBAE081
+KR-00029,2026-Q4,Sales,Manager,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,7.23,60.3,At Risk,EMP-8CE7C9BFFB
+KR-00030,2026-Q4,Sales,Manager,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,24.23,60.6,At Risk,EMP-8CE7C9BFFB
+KR-00031,2026-Q4,Sales,Manager,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.34,90.1,On Track,EMP-C5C48B2032
+KR-00032,2026-Q4,Sales,Manager,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,25.94,91.9,On Track,EMP-C5C48B2032
+KR-00033,2025-Q1,Sales,Sales Executive,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,8.97,74.8,On Track,EMP-28BF79BF90
+KR-00034,2025-Q1,Sales,Sales Executive,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,28.99,72.5,On Track,EMP-28BF79BF90
+KR-00035,2025-Q1,Sales,Sales Executive,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.25,74.5,On Track,EMP-FD399E208D
+KR-00036,2025-Q1,Sales,Sales Executive,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,26.98,87.6,On Track,EMP-FD399E208D
+KR-00037,2025-Q2,Sales,Sales Executive,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,10.23,85.2,On Track,EMP-3B456ACD19
+KR-00038,2025-Q2,Sales,Sales Executive,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,29.2,73.0,On Track,EMP-3B456ACD19
+KR-00039,2025-Q2,Sales,Sales Executive,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.26,77.4,On Track,EMP-FF31B33121
+KR-00040,2025-Q2,Sales,Sales Executive,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,27.77,84.3,On Track,EMP-FF31B33121
+KR-00041,2025-Q3,Sales,Sales Executive,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,8.01,66.8,At Risk,EMP-E6F921F9FB
+KR-00042,2025-Q3,Sales,Sales Executive,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,25.5,63.7,At Risk,EMP-E6F921F9FB
+KR-00043,2025-Q3,Sales,Sales Executive,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.16,60.4,At Risk,EMP-87D798B7DE
+KR-00044,2025-Q3,Sales,Sales Executive,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,31.77,67.6,At Risk,EMP-87D798B7DE
+KR-00045,2025-Q4,Sales,Sales Executive,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,6.88,57.3,At Risk,EMP-C507CDC15C
+KR-00046,2025-Q4,Sales,Sales Executive,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,37.61,94.0,On Track,EMP-C507CDC15C
+KR-00047,2025-Q4,Sales,Sales Executive,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.05,41.0,At Risk,EMP-732FE3C8E9
+KR-00048,2025-Q4,Sales,Sales Executive,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,31.69,67.9,At Risk,EMP-732FE3C8E9
+KR-00049,2026-Q1,Sales,Sales Executive,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,10.54,87.9,On Track,EMP-0F5457DBF8
+KR-00050,2026-Q1,Sales,Sales Executive,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,36.15,90.4,On Track,EMP-0F5457DBF8
+KR-00051,2026-Q1,Sales,Sales Executive,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.35,92.0,On Track,EMP-3B456ACD19
+KR-00052,2026-Q1,Sales,Sales Executive,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,31.4,69.2,At Risk,EMP-3B456ACD19
+KR-00053,2026-Q2,Sales,Sales Executive,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,11.38,94.8,On Track,EMP-10B6A6C390
+KR-00054,2026-Q2,Sales,Sales Executive,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,29.53,73.8,On Track,EMP-10B6A6C390
+KR-00055,2026-Q2,Sales,Sales Executive,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.11,52.1,At Risk,EMP-24953B3D08
+KR-00056,2026-Q2,Sales,Sales Executive,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,34.8,55.0,At Risk,EMP-24953B3D08
+KR-00057,2026-Q3,Sales,Sales Executive,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,10.69,89.1,On Track,EMP-720EA2B241
+KR-00058,2026-Q3,Sales,Sales Executive,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,32.8,82.0,On Track,EMP-720EA2B241
+KR-00059,2026-Q3,Sales,Sales Executive,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.36,93.0,On Track,EMP-C4F6B9C935
+KR-00060,2026-Q3,Sales,Sales Executive,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,31.06,70.6,On Track,EMP-C4F6B9C935
+KR-00061,2026-Q4,Sales,Sales Executive,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,11.18,93.2,On Track,EMP-57FDA71DFE
+KR-00062,2026-Q4,Sales,Sales Executive,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,29.78,74.5,On Track,EMP-57FDA71DFE
+KR-00063,2026-Q4,Sales,Sales Executive,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.34,89.8,On Track,EMP-283098F84B
+KR-00064,2026-Q4,Sales,Sales Executive,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,31.82,67.4,At Risk,EMP-283098F84B
+KR-00065,2025-Q1,Sales,Sales Representative,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,3.92,32.6,Off Track,EMP-3B9DD93B84
+KR-00066,2025-Q1,Sales,Sales Representative,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,26.52,66.3,At Risk,EMP-3B9DD93B84
+KR-00067,2025-Q1,Sales,Sales Representative,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.08,47.2,At Risk,EMP-22B26E4B8D
+KR-00068,2025-Q1,Sales,Sales Representative,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,34.37,56.8,At Risk,EMP-22B26E4B8D
+KR-00069,2025-Q2,Sales,Sales Representative,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,8.04,67.0,At Risk,EMP-D6CE6530F2
+KR-00070,2025-Q2,Sales,Sales Representative,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,28.54,71.4,On Track,EMP-D6CE6530F2
+KR-00071,2025-Q2,Sales,Sales Representative,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.14,56.1,At Risk,EMP-7066D3DA28
+KR-00072,2025-Q2,Sales,Sales Representative,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,36.1,49.6,At Risk,EMP-7066D3DA28
+KR-00073,2025-Q3,Sales,Sales Representative,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,3.1,25.8,Off Track,EMP-E23E6D70BE
+KR-00074,2025-Q3,Sales,Sales Representative,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,12.24,30.6,Off Track,EMP-E23E6D70BE
+KR-00075,2025-Q3,Sales,Sales Representative,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.0,33.1,Off Track,EMP-BF9F775CC5
+KR-00076,2025-Q3,Sales,Sales Representative,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,38.49,39.6,Off Track,EMP-BF9F775CC5
+KR-00077,2025-Q4,Sales,Sales Representative,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,5.15,42.9,At Risk,EMP-4F89FEE4E0
+KR-00078,2025-Q4,Sales,Sales Representative,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,21.4,53.5,At Risk,EMP-4F89FEE4E0
+KR-00079,2025-Q4,Sales,Sales Representative,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.32,87.0,On Track,EMP-F5971618D1
+KR-00080,2025-Q4,Sales,Sales Representative,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,35.06,53.9,At Risk,EMP-F5971618D1
+KR-00081,2026-Q1,Sales,Sales Representative,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,5.27,43.9,At Risk,EMP-DB74942A0F
+KR-00082,2026-Q1,Sales,Sales Representative,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,23.38,58.4,At Risk,EMP-DB74942A0F
+KR-00083,2026-Q1,Sales,Sales Representative,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.06,43.6,At Risk,EMP-2500FBE6EC
+KR-00084,2026-Q1,Sales,Sales Representative,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,34.61,55.8,At Risk,EMP-2500FBE6EC
+KR-00085,2026-Q2,Sales,Sales Representative,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,3.54,29.5,Off Track,EMP-58CA920753
+KR-00086,2026-Q2,Sales,Sales Representative,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,29.1,72.7,On Track,EMP-58CA920753
+KR-00087,2026-Q2,Sales,Sales Representative,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.21,68.8,At Risk,EMP-FF4FED3976
+KR-00088,2026-Q2,Sales,Sales Representative,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,35.48,52.2,At Risk,EMP-FF4FED3976
+KR-00089,2026-Q3,Sales,Sales Representative,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,8.04,67.0,At Risk,EMP-4DF24650DD
+KR-00090,2026-Q3,Sales,Sales Representative,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,21.99,55.0,At Risk,EMP-4DF24650DD
+KR-00091,2026-Q3,Sales,Sales Representative,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.22,70.2,On Track,EMP-4D3967D26F
+KR-00092,2026-Q3,Sales,Sales Representative,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,32.16,66.0,At Risk,EMP-4D3967D26F
+KR-00093,2026-Q4,Sales,Sales Representative,SAL-O1,Meningkatkan penjualan wilayah,Pertumbuhan penjualan,%,up,0.0,12.0,7.47,62.3,At Risk,EMP-51D9F2BD42
+KR-00094,2026-Q4,Sales,Sales Representative,SAL-O1,Meningkatkan penjualan wilayah,Jumlah outlet aktif baru,outlet,up,0.0,40.0,18.63,46.6,At Risk,EMP-51D9F2BD42
+KR-00095,2026-Q4,Sales,Sales Representative,SAL-O2,Meningkatkan kepuasan pelanggan,Skor kepuasan pelanggan,skor 1-5,up,3.8,4.4,4.22,70.6,On Track,EMP-84F4B3187C
+KR-00096,2026-Q4,Sales,Sales Representative,SAL-O2,Meningkatkan kepuasan pelanggan,Waktu respons keluhan,jam,down,48.0,24.0,30.85,71.5,On Track,EMP-84F4B3187C
+KR-00097,2025-Q1,Research & Development,Healthcare Representative,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.37,89.5,On Track,EMP-9FB8A1EE9C
+KR-00098,2025-Q1,Research & Development,Healthcare Representative,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,86.5,111.7,On Track,EMP-9FB8A1EE9C
+KR-00099,2025-Q1,Research & Development,Healthcare Representative,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.62,58.6,At Risk,EMP-6BC6F21C4C
+KR-00100,2025-Q1,Research & Development,Healthcare Representative,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,91.96,69.6,At Risk,EMP-6BC6F21C4C
+KR-00101,2025-Q2,Research & Development,Healthcare Representative,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.57,76.1,On Track,EMP-1B1B20DFB8
+KR-00102,2025-Q2,Research & Development,Healthcare Representative,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,103.09,56.4,At Risk,EMP-1B1B20DFB8
+KR-00103,2025-Q2,Research & Development,Healthcare Representative,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.05,96.6,On Track,EMP-5F5B4C81A8
+KR-00104,2025-Q2,Research & Development,Healthcare Representative,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,92.94,79.4,On Track,EMP-5F5B4C81A8
+KR-00105,2025-Q3,Research & Development,Healthcare Representative,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,3.9,65.1,At Risk,EMP-8DB5C234B4
+KR-00106,2025-Q3,Research & Development,Healthcare Representative,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,92.5,91.7,On Track,EMP-8DB5C234B4
+KR-00107,2025-Q3,Research & Development,Healthcare Representative,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.97,102.2,On Track,EMP-9BFB5CB3EF
+KR-00108,2025-Q3,Research & Development,Healthcare Representative,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,97.0,120.0,On Track,EMP-9BFB5CB3EF
+KR-00109,2025-Q4,Research & Development,Healthcare Representative,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.71,95.2,On Track,EMP-C11C036CD3
+KR-00110,2025-Q4,Research & Development,Healthcare Representative,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,99.87,67.1,At Risk,EMP-C11C036CD3
+KR-00111,2025-Q4,Research & Development,Healthcare Representative,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.84,44.2,At Risk,EMP-93F286825E
+KR-00112,2025-Q4,Research & Development,Healthcare Representative,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,94.22,92.2,On Track,EMP-93F286825E
+KR-00113,2026-Q1,Research & Development,Healthcare Representative,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.8,80.1,On Track,EMP-9BFB5CB3EF
+KR-00114,2026-Q1,Research & Development,Healthcare Representative,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,97.16,76.1,On Track,EMP-9BFB5CB3EF
+KR-00115,2026-Q1,Research & Development,Healthcare Representative,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.22,85.6,On Track,EMP-6BC6F21C4C
+KR-00116,2026-Q1,Research & Development,Healthcare Representative,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,95.97,109.7,On Track,EMP-6BC6F21C4C
+KR-00117,2026-Q2,Research & Development,Healthcare Representative,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.2,86.7,On Track,EMP-AFE9966558
+KR-00118,2026-Q2,Research & Development,Healthcare Representative,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,99.25,69.2,At Risk,EMP-AFE9966558
+KR-00119,2026-Q2,Research & Development,Healthcare Representative,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.65,56.4,At Risk,EMP-8373B5DDB9
+KR-00120,2026-Q2,Research & Development,Healthcare Representative,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,93.02,80.2,On Track,EMP-8373B5DDB9
+KR-00121,2026-Q3,Research & Development,Healthcare Representative,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.82,97.0,On Track,EMP-CBB7321470
+KR-00122,2026-Q3,Research & Development,Healthcare Representative,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,84.0,120.0,On Track,EMP-CBB7321470
+KR-00123,2026-Q3,Research & Development,Healthcare Representative,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.09,94.0,On Track,EMP-3A00DC4787
+KR-00124,2026-Q3,Research & Development,Healthcare Representative,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,96.1,111.0,On Track,EMP-3A00DC4787
+KR-00125,2026-Q4,Research & Development,Healthcare Representative,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.15,69.2,At Risk,EMP-86D68ED8B9
+KR-00126,2026-Q4,Research & Development,Healthcare Representative,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,97.92,73.6,On Track,EMP-86D68ED8B9
+KR-00127,2026-Q4,Research & Development,Healthcare Representative,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.32,78.4,On Track,EMP-6201917B79
+KR-00128,2026-Q4,Research & Development,Healthcare Representative,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,97.0,120.0,On Track,EMP-6201917B79
+KR-00129,2025-Q1,Research & Development,Laboratory Technician,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,1.9,31.6,Off Track,EMP-90913BBAD6
+KR-00130,2025-Q1,Research & Development,Laboratory Technician,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,99.51,68.3,At Risk,EMP-90913BBAD6
+KR-00131,2025-Q1,Research & Development,Laboratory Technician,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.64,57.4,At Risk,EMP-7B8080D163
+KR-00132,2025-Q1,Research & Development,Laboratory Technician,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,89.65,46.5,At Risk,EMP-7B8080D163
+KR-00133,2025-Q2,Research & Development,Laboratory Technician,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,2.29,38.1,Off Track,EMP-7B8080D163
+KR-00134,2025-Q2,Research & Development,Laboratory Technician,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,101.97,60.1,At Risk,EMP-7B8080D163
+KR-00135,2025-Q2,Research & Development,Laboratory Technician,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.87,42.1,At Risk,EMP-01F0EEC94E
+KR-00136,2025-Q2,Research & Development,Laboratory Technician,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,87.67,26.7,Off Track,EMP-01F0EEC94E
+KR-00137,2025-Q3,Research & Development,Laboratory Technician,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,3.37,56.1,At Risk,EMP-7B8080D163
+KR-00138,2025-Q3,Research & Development,Laboratory Technician,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,94.72,84.3,On Track,EMP-7B8080D163
+KR-00139,2025-Q3,Research & Development,Laboratory Technician,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.66,55.9,At Risk,EMP-7B8080D163
+KR-00140,2025-Q3,Research & Development,Laboratory Technician,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,90.03,50.3,At Risk,EMP-7B8080D163
+KR-00141,2025-Q4,Research & Development,Laboratory Technician,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.82,80.3,On Track,EMP-01F0EEC94E
+KR-00142,2025-Q4,Research & Development,Laboratory Technician,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,102.43,58.6,At Risk,EMP-01F0EEC94E
+KR-00143,2025-Q4,Research & Development,Laboratory Technician,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.81,46.0,At Risk,EMP-90913BBAD6
+KR-00144,2025-Q4,Research & Development,Laboratory Technician,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,92.63,76.3,On Track,EMP-90913BBAD6
+KR-00145,2026-Q1,Research & Development,Laboratory Technician,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.18,86.4,On Track,EMP-7B8080D163
+KR-00146,2026-Q1,Research & Development,Laboratory Technician,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,102.2,59.3,At Risk,EMP-7B8080D163
+KR-00147,2026-Q1,Research & Development,Laboratory Technician,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,3.03,31.2,Off Track,EMP-01F0EEC94E
+KR-00148,2026-Q1,Research & Development,Laboratory Technician,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,87.83,28.3,Off Track,EMP-01F0EEC94E
+KR-00149,2026-Q2,Research & Development,Laboratory Technician,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.5,91.7,On Track,EMP-01F0EEC94E
+KR-00150,2026-Q2,Research & Development,Laboratory Technician,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,103.92,53.6,At Risk,EMP-01F0EEC94E
+KR-00151,2026-Q2,Research & Development,Laboratory Technician,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.76,49.5,At Risk,EMP-01F0EEC94E
+KR-00152,2026-Q2,Research & Development,Laboratory Technician,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,93.64,86.4,On Track,EMP-01F0EEC94E
+KR-00153,2026-Q3,Research & Development,Laboratory Technician,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.21,86.8,On Track,EMP-7B8080D163
+KR-00154,2026-Q3,Research & Development,Laboratory Technician,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,107.76,40.8,At Risk,EMP-7B8080D163
+KR-00155,2026-Q3,Research & Development,Laboratory Technician,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.43,71.5,On Track,EMP-7B8080D163
+KR-00156,2026-Q3,Research & Development,Laboratory Technician,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,90.08,50.8,At Risk,EMP-7B8080D163
+KR-00157,2026-Q4,Research & Development,Laboratory Technician,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,3.41,56.9,At Risk,EMP-90913BBAD6
+KR-00158,2026-Q4,Research & Development,Laboratory Technician,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,99.92,66.9,At Risk,EMP-90913BBAD6
+KR-00159,2026-Q4,Research & Development,Laboratory Technician,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.18,88.3,On Track,EMP-90913BBAD6
+KR-00160,2026-Q4,Research & Development,Laboratory Technician,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,91.2,62.0,At Risk,EMP-90913BBAD6
+KR-00161,2025-Q1,Research & Development,Manager,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.24,70.7,On Track,EMP-0C18CB4FED
+KR-00162,2025-Q1,Research & Development,Manager,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,103.56,54.8,At Risk,EMP-0C18CB4FED
+KR-00163,2025-Q1,Research & Development,Manager,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.79,47.3,At Risk,EMP-7BD53AD938
+KR-00164,2025-Q1,Research & Development,Manager,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,90.41,54.1,At Risk,EMP-7BD53AD938
+KR-00165,2025-Q2,Research & Development,Manager,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.49,91.5,On Track,EMP-CB0AE0960C
+KR-00166,2025-Q2,Research & Development,Manager,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,106.01,46.6,At Risk,EMP-CB0AE0960C
+KR-00167,2025-Q2,Research & Development,Manager,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.39,73.8,On Track,EMP-89D3C29EC3
+KR-00168,2025-Q2,Research & Development,Manager,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,91.35,63.5,At Risk,EMP-89D3C29EC3
+KR-00169,2025-Q3,Research & Development,Manager,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.68,94.7,On Track,EMP-0C18CB4FED
+KR-00170,2025-Q3,Research & Development,Manager,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,94.37,85.4,On Track,EMP-0C18CB4FED
+KR-00171,2025-Q3,Research & Development,Manager,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.98,101.4,On Track,EMP-DAE76960D2
+KR-00172,2025-Q3,Research & Development,Manager,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,92.16,71.6,On Track,EMP-DAE76960D2
+KR-00173,2025-Q4,Research & Development,Manager,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.3,71.7,On Track,EMP-85C8954061
+KR-00174,2025-Q4,Research & Development,Manager,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,95.7,81.0,On Track,EMP-85C8954061
+KR-00175,2025-Q4,Research & Development,Manager,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.3,79.7,On Track,EMP-B31A024D6A
+KR-00176,2025-Q4,Research & Development,Manager,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,90.45,54.5,At Risk,EMP-B31A024D6A
+KR-00177,2026-Q1,Research & Development,Manager,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.93,82.2,On Track,EMP-16C4DF1521
+KR-00178,2026-Q1,Research & Development,Manager,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,84.0,120.0,On Track,EMP-16C4DF1521
+KR-00179,2026-Q1,Research & Development,Manager,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.77,115.2,On Track,EMP-04AEDEE91F
+KR-00180,2026-Q1,Research & Development,Manager,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,91.06,60.6,At Risk,EMP-04AEDEE91F
+KR-00181,2026-Q2,Research & Development,Manager,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,2.99,49.9,At Risk,EMP-16C4DF1521
+KR-00182,2026-Q2,Research & Development,Manager,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,99.8,67.3,At Risk,EMP-16C4DF1521
+KR-00183,2026-Q2,Research & Development,Manager,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.22,85.5,On Track,EMP-89D3C29EC3
+KR-00184,2026-Q2,Research & Development,Manager,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,95.33,103.3,On Track,EMP-89D3C29EC3
+KR-00185,2026-Q3,Research & Development,Manager,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.05,67.6,At Risk,EMP-72336EAE7F
+KR-00186,2026-Q3,Research & Development,Manager,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,108.69,37.7,Off Track,EMP-72336EAE7F
+KR-00187,2026-Q3,Research & Development,Manager,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.34,77.4,On Track,EMP-E3B6176788
+KR-00188,2026-Q3,Research & Development,Manager,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,90.94,59.4,At Risk,EMP-E3B6176788
+KR-00189,2026-Q4,Research & Development,Manager,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,7.2,120.0,On Track,EMP-55940409A4
+KR-00190,2026-Q4,Research & Development,Manager,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,98.53,71.6,On Track,EMP-55940409A4
+KR-00191,2026-Q4,Research & Development,Manager,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.53,64.6,At Risk,EMP-CB0AE0960C
+KR-00192,2026-Q4,Research & Development,Manager,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,93.03,80.3,On Track,EMP-CB0AE0960C
+KR-00193,2025-Q1,Research & Development,Manufacturing Director,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.69,78.2,On Track,EMP-437DF303C8
+KR-00194,2025-Q1,Research & Development,Manufacturing Director,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,117.03,9.9,Off Track,EMP-437DF303C8
+KR-00195,2025-Q1,Research & Development,Manufacturing Director,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,3.29,13.7,Off Track,EMP-24B8C977B5
+KR-00196,2025-Q1,Research & Development,Manufacturing Director,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,92.24,72.4,On Track,EMP-24B8C977B5
+KR-00197,2025-Q2,Research & Development,Manufacturing Director,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,0.82,13.7,Off Track,EMP-20AC00027B
+KR-00198,2025-Q2,Research & Development,Manufacturing Director,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,111.07,29.8,Off Track,EMP-20AC00027B
+KR-00199,2025-Q2,Research & Development,Manufacturing Director,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.84,44.0,At Risk,EMP-6CE4EF1A66
+KR-00200,2025-Q2,Research & Development,Manufacturing Director,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,92.17,71.7,On Track,EMP-6CE4EF1A66
+KR-00201,2025-Q3,Research & Development,Manufacturing Director,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,2.02,33.7,Off Track,EMP-538DD24F43
+KR-00202,2025-Q3,Research & Development,Manufacturing Director,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,103.75,54.2,At Risk,EMP-538DD24F43
+KR-00203,2025-Q3,Research & Development,Manufacturing Director,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.79,47.3,At Risk,EMP-538DD24F43
+KR-00204,2025-Q3,Research & Development,Manufacturing Director,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,88.11,31.1,Off Track,EMP-538DD24F43
+KR-00205,2025-Q4,Research & Development,Manufacturing Director,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,0.76,12.6,Off Track,EMP-9AD1EA0514
+KR-00206,2025-Q4,Research & Development,Manufacturing Director,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,109.39,35.4,Off Track,EMP-9AD1EA0514
+KR-00207,2025-Q4,Research & Development,Manufacturing Director,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.98,34.8,Off Track,EMP-310E376734
+KR-00208,2025-Q4,Research & Development,Manufacturing Director,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,89.48,44.8,At Risk,EMP-310E376734
+KR-00209,2026-Q1,Research & Development,Manufacturing Director,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,3.06,51.1,At Risk,EMP-E7F16C15A8
+KR-00210,2026-Q1,Research & Development,Manufacturing Director,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,101.43,61.9,At Risk,EMP-E7F16C15A8
+KR-00211,2026-Q1,Research & Development,Manufacturing Director,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.83,44.7,At Risk,EMP-8FCCA67E5F
+KR-00212,2026-Q1,Research & Development,Manufacturing Director,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,89.87,48.7,At Risk,EMP-8FCCA67E5F
+KR-00213,2026-Q2,Research & Development,Manufacturing Director,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,2.59,43.1,At Risk,EMP-909E828F0F
+KR-00214,2026-Q2,Research & Development,Manufacturing Director,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,111.39,28.7,Off Track,EMP-909E828F0F
+KR-00215,2026-Q2,Research & Development,Manufacturing Director,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.76,49.5,At Risk,EMP-0766CF1641
+KR-00216,2026-Q2,Research & Development,Manufacturing Director,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,89.12,41.2,At Risk,EMP-0766CF1641
+KR-00217,2026-Q3,Research & Development,Manufacturing Director,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.57,76.1,On Track,EMP-DFB1B949DB
+KR-00218,2026-Q3,Research & Development,Manufacturing Director,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,104.29,52.4,At Risk,EMP-DFB1B949DB
+KR-00219,2026-Q3,Research & Development,Manufacturing Director,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,3.06,29.4,Off Track,EMP-B922095369
+KR-00220,2026-Q3,Research & Development,Manufacturing Director,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,87.24,22.4,Off Track,EMP-B922095369
+KR-00221,2026-Q4,Research & Development,Manufacturing Director,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,3.08,51.4,At Risk,EMP-6CE4EF1A66
+KR-00222,2026-Q4,Research & Development,Manufacturing Director,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,103.28,55.7,At Risk,EMP-6CE4EF1A66
+KR-00223,2026-Q4,Research & Development,Manufacturing Director,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,3.33,11.2,Off Track,EMP-E7F16C15A8
+KR-00224,2026-Q4,Research & Development,Manufacturing Director,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,91.47,64.7,At Risk,EMP-E7F16C15A8
+KR-00225,2025-Q1,Research & Development,Research Director,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,3.56,59.4,At Risk,EMP-72ABCFE9CE
+KR-00226,2025-Q1,Research & Development,Research Director,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,97.77,74.1,On Track,EMP-72ABCFE9CE
+KR-00227,2025-Q1,Research & Development,Research Director,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.45,69.9,At Risk,EMP-A148CF6BD9
+KR-00228,2025-Q1,Research & Development,Research Director,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,91.3,63.0,At Risk,EMP-A148CF6BD9
+KR-00229,2025-Q2,Research & Development,Research Director,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,3.92,65.3,At Risk,EMP-402815A2FF
+KR-00230,2025-Q2,Research & Development,Research Director,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,97.99,73.4,On Track,EMP-402815A2FF
+KR-00231,2025-Q2,Research & Development,Research Director,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.0,99.7,On Track,EMP-E57B33B252
+KR-00232,2025-Q2,Research & Development,Research Director,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,86.9,19.0,Off Track,EMP-E57B33B252
+KR-00233,2025-Q3,Research & Development,Research Director,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.52,75.3,On Track,EMP-E5B10186BA
+KR-00234,2025-Q3,Research & Development,Research Director,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,96.68,77.7,On Track,EMP-E5B10186BA
+KR-00235,2025-Q3,Research & Development,Research Director,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.53,64.4,At Risk,EMP-0F57BBF78F
+KR-00236,2025-Q3,Research & Development,Research Director,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,88.67,36.7,Off Track,EMP-0F57BBF78F
+KR-00237,2025-Q4,Research & Development,Research Director,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,6.47,107.9,On Track,EMP-AD5E76EF0E
+KR-00238,2025-Q4,Research & Development,Research Director,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,107.21,42.6,At Risk,EMP-AD5E76EF0E
+KR-00239,2025-Q4,Research & Development,Research Director,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.14,90.6,On Track,EMP-94086022C4
+KR-00240,2025-Q4,Research & Development,Research Director,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,91.67,66.7,At Risk,EMP-94086022C4
+KR-00241,2026-Q1,Research & Development,Research Director,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,3.23,53.8,At Risk,EMP-CAF7EFC48C
+KR-00242,2026-Q1,Research & Development,Research Director,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,99.56,68.1,At Risk,EMP-CAF7EFC48C
+KR-00243,2026-Q1,Research & Development,Research Director,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.99,100.8,On Track,EMP-0F57BBF78F
+KR-00244,2026-Q1,Research & Development,Research Director,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,93.65,86.5,On Track,EMP-0F57BBF78F
+KR-00245,2026-Q2,Research & Development,Research Director,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.99,99.9,On Track,EMP-6107A17C5C
+KR-00246,2026-Q2,Research & Development,Research Director,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,94.47,85.1,On Track,EMP-6107A17C5C
+KR-00247,2026-Q2,Research & Development,Research Director,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.83,111.2,On Track,EMP-3A534F6F72
+KR-00248,2026-Q2,Research & Development,Research Director,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,93.51,85.1,On Track,EMP-3A534F6F72
+KR-00249,2026-Q3,Research & Development,Research Director,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.31,71.9,On Track,EMP-79DA0DD6D2
+KR-00250,2026-Q3,Research & Development,Research Director,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,96.26,79.1,On Track,EMP-79DA0DD6D2
+KR-00251,2026-Q3,Research & Development,Research Director,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.54,63.9,At Risk,EMP-5354369B70
+KR-00252,2026-Q3,Research & Development,Research Director,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,94.76,97.6,On Track,EMP-5354369B70
+KR-00253,2026-Q4,Research & Development,Research Director,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,5.7,95.0,On Track,EMP-C612FB5234
+KR-00254,2026-Q4,Research & Development,Research Director,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,97.35,75.5,On Track,EMP-C612FB5234
+KR-00255,2026-Q4,Research & Development,Research Director,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.96,102.7,On Track,EMP-79DA0DD6D2
+KR-00256,2026-Q4,Research & Development,Research Director,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,94.43,94.3,On Track,EMP-79DA0DD6D2
+KR-00257,2025-Q1,Research & Development,Research Scientist,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,6.24,103.9,On Track,EMP-2650DBA1EB
+KR-00258,2025-Q1,Research & Development,Research Scientist,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,102.64,57.9,At Risk,EMP-2650DBA1EB
+KR-00259,2025-Q1,Research & Development,Research Scientist,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.18,88.0,On Track,EMP-2650DBA1EB
+KR-00260,2025-Q1,Research & Development,Research Scientist,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,91.59,65.9,At Risk,EMP-2650DBA1EB
+KR-00261,2025-Q2,Research & Development,Research Scientist,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.83,80.4,On Track,EMP-2650DBA1EB
+KR-00262,2025-Q2,Research & Development,Research Scientist,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,84.0,120.0,On Track,EMP-2650DBA1EB
+KR-00263,2025-Q2,Research & Development,Research Scientist,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.95,103.6,On Track,EMP-2650DBA1EB
+KR-00264,2025-Q2,Research & Development,Research Scientist,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,92.68,76.8,On Track,EMP-2650DBA1EB
+KR-00265,2025-Q3,Research & Development,Research Scientist,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,4.32,72.0,On Track,EMP-2650DBA1EB
+KR-00266,2025-Q3,Research & Development,Research Scientist,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,92.11,93.0,On Track,EMP-2650DBA1EB
+KR-00267,2025-Q3,Research & Development,Research Scientist,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,2.48,68.0,At Risk,EMP-2650DBA1EB
+KR-00268,2025-Q3,Research & Development,Research Scientist,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,92.89,78.9,On Track,EMP-2650DBA1EB
+KR-00269,2025-Q4,Research & Development,Research Scientist,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,6.0,100.0,On Track,EMP-2650DBA1EB
+KR-00270,2025-Q4,Research & Development,Research Scientist,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,84.93,116.9,On Track,EMP-2650DBA1EB
+KR-00271,2025-Q4,Research & Development,Research Scientist,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.91,106.0,On Track,EMP-2650DBA1EB
+KR-00272,2025-Q4,Research & Development,Research Scientist,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,89.8,48.0,At Risk,EMP-2650DBA1EB
+KR-00273,2026-Q1,Research & Development,Research Scientist,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,6.08,101.4,On Track,EMP-2650DBA1EB
+KR-00274,2026-Q1,Research & Development,Research Scientist,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,90.97,96.8,On Track,EMP-2650DBA1EB
+KR-00275,2026-Q1,Research & Development,Research Scientist,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.95,103.6,On Track,EMP-2650DBA1EB
+KR-00276,2026-Q1,Research & Development,Research Scientist,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,97.0,120.0,On Track,EMP-2650DBA1EB
+KR-00277,2026-Q2,Research & Development,Research Scientist,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,3.33,55.5,At Risk,EMP-2650DBA1EB
+KR-00278,2026-Q2,Research & Development,Research Scientist,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,94.5,85.0,On Track,EMP-2650DBA1EB
+KR-00279,2026-Q2,Research & Development,Research Scientist,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.87,108.6,On Track,EMP-2650DBA1EB
+KR-00280,2026-Q2,Research & Development,Research Scientist,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,91.52,65.2,At Risk,EMP-2650DBA1EB
+KR-00281,2026-Q3,Research & Development,Research Scientist,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,7.2,120.0,On Track,EMP-2650DBA1EB
+KR-00282,2026-Q3,Research & Development,Research Scientist,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,88.3,105.7,On Track,EMP-2650DBA1EB
+KR-00283,2026-Q3,Research & Development,Research Scientist,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.77,115.2,On Track,EMP-2650DBA1EB
+KR-00284,2026-Q3,Research & Development,Research Scientist,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,93.69,86.9,On Track,EMP-2650DBA1EB
+KR-00285,2026-Q4,Research & Development,Research Scientist,RES-O1,Mempercepat pengembangan produk,Prototipe selesai,prototipe,up,0.0,6.0,6.97,116.1,On Track,EMP-2650DBA1EB
+KR-00286,2026-Q4,Research & Development,Research Scientist,RES-O1,Mempercepat pengembangan produk,Waktu siklus pengembangan,hari,down,120.0,90.0,84.0,120.0,On Track,EMP-2650DBA1EB
+KR-00287,2026-Q4,Research & Development,Research Scientist,RES-O2,Meningkatkan kualitas produk,Tingkat cacat produk,%,down,3.5,2.0,1.93,104.5,On Track,EMP-2650DBA1EB
+KR-00288,2026-Q4,Research & Development,Research Scientist,RES-O2,Meningkatkan kualitas produk,Uji kualitas lulus pertama kali,%,up,85.0,95.0,95.45,104.5,On Track,EMP-2650DBA1EB
+KR-00289,2025-Q1,Human Resources,Human Resources,HUM-O1,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,13.48,63.1,At Risk,EMP-CF24AA653B
+KR-00290,2025-Q1,Human Resources,Human Resources,HUM-O1,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.82,63.0,At Risk,EMP-CF24AA653B
+KR-00291,2025-Q1,Human Resources,Human Resources,HUM-O2,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,13.9,73.7,On Track,EMP-4BC733B78C
+KR-00292,2025-Q1,Human Resources,Human Resources,HUM-O2,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,65.82,86.1,On Track,EMP-4BC733B78C
+KR-00293,2025-Q2,Human Resources,Human Resources,HUM-O1,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,13.4,65.1,At Risk,EMP-364AA1E1A5
+KR-00294,2025-Q2,Human Resources,Human Resources,HUM-O1,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.99,97.2,On Track,EMP-364AA1E1A5
+KR-00295,2025-Q2,Human Resources,Human Resources,HUM-O2,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,12.21,52.7,At Risk,EMP-4BC733B78C
+KR-00296,2025-Q2,Human Resources,Human Resources,HUM-O2,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,55.33,51.1,At Risk,EMP-4BC733B78C
+KR-00297,2025-Q3,Human Resources,Human Resources,HUM-O1,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,12.56,85.9,On Track,EMP-4BC733B78C
+KR-00298,2025-Q3,Human Resources,Human Resources,HUM-O1,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.85,69.3,At Risk,EMP-4BC733B78C
+KR-00299,2025-Q3,Human Resources,Human Resources,HUM-O2,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,15.65,95.6,On Track,EMP-CF24AA653B
+KR-00300,2025-Q3,Human Resources,Human Resources,HUM-O2,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,65.86,86.2,On Track,EMP-CF24AA653B
+KR-00301,2025-Q4,Human Resources,Human Resources,HUM-O1,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,12.73,81.6,On Track,EMP-B12A5C1FEB
+KR-00302,2025-Q4,Human Resources,Human Resources,HUM-O1,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,4.09,117.1,On Track,EMP-B12A5C1FEB
+KR-00303,2025-Q4,Human Resources,Human Resources,HUM-O2,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,13.32,66.5,At Risk,EMP-B12A5C1FEB
+KR-00304,2025-Q4,Human Resources,Human Resources,HUM-O2,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,49.15,30.5,Off Track,EMP-B12A5C1FEB
+KR-00305,2026-Q1,Human Resources,Human Resources,HUM-O1,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,13.48,62.9,At Risk,EMP-4BC733B78C
+KR-00306,2026-Q1,Human Resources,Human Resources,HUM-O1,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.87,74.2,On Track,EMP-4BC733B78C
+KR-00307,2026-Q1,Human Resources,Human Resources,HUM-O2,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,15.86,98.2,On Track,EMP-364AA1E1A5
+KR-00308,2026-Q1,Human Resources,Human Resources,HUM-O2,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,52.0,40.0,At Risk,EMP-364AA1E1A5
+KR-00309,2026-Q2,Human Resources,Human Resources,HUM-O1,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,14.34,41.5,At Risk,EMP-4BC733B78C
+KR-00310,2026-Q2,Human Resources,Human Resources,HUM-O1,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.79,57.7,At Risk,EMP-4BC733B78C
+KR-00311,2026-Q2,Human Resources,Human Resources,HUM-O2,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,14.59,82.3,On Track,EMP-4CCB7E3E07
+KR-00312,2026-Q2,Human Resources,Human Resources,HUM-O2,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,65.21,84.0,On Track,EMP-4CCB7E3E07
+KR-00313,2026-Q3,Human Resources,Human Resources,HUM-O1,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,14.13,46.8,At Risk,EMP-CF24AA653B
+KR-00314,2026-Q3,Human Resources,Human Resources,HUM-O1,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.64,28.9,Off Track,EMP-CF24AA653B
+KR-00315,2026-Q3,Human Resources,Human Resources,HUM-O2,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,14.09,76.1,On Track,EMP-CF24AA653B
+KR-00316,2026-Q3,Human Resources,Human Resources,HUM-O2,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,59.69,65.6,At Risk,EMP-CF24AA653B
+KR-00317,2026-Q4,Human Resources,Human Resources,HUM-O1,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,12.38,90.6,On Track,EMP-CF24AA653B
+KR-00318,2026-Q4,Human Resources,Human Resources,HUM-O1,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.9,79.3,On Track,EMP-CF24AA653B
+KR-00319,2026-Q4,Human Resources,Human Resources,HUM-O2,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,15.34,91.8,On Track,EMP-B12A5C1FEB
+KR-00320,2026-Q4,Human Resources,Human Resources,HUM-O2,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,64.34,81.1,On Track,EMP-B12A5C1FEB
+KR-00321,2025-Q1,Human Resources,Manager,HUM-O1,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,13.35,66.4,At Risk,EMP-ACDE2FF5C5
+KR-00322,2025-Q1,Human Resources,Manager,HUM-O1,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.87,73.9,On Track,EMP-ACDE2FF5C5
+KR-00323,2025-Q1,Human Resources,Manager,HUM-O2,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,14.91,86.4,On Track,EMP-ACDE2FF5C5
+KR-00324,2025-Q1,Human Resources,Manager,HUM-O2,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,58.62,62.1,At Risk,EMP-ACDE2FF5C5
+KR-00325,2025-Q2,Human Resources,Manager,HUM-O1,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,13.35,66.1,At Risk,EMP-42C48FA68E
+KR-00326,2025-Q2,Human Resources,Manager,HUM-O1,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.85,69.1,At Risk,EMP-42C48FA68E
+KR-00327,2025-Q2,Human Resources,Manager,HUM-O2,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,15.04,88.0,On Track,EMP-94EF80657C
+KR-00328,2025-Q2,Human Resources,Manager,HUM-O2,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,49.48,31.6,Off Track,EMP-94EF80657C
+KR-00329,2025-Q3,Human Resources,Manager,HUM-O1,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,14.27,43.3,At Risk,EMP-EEEC8385FF
+KR-00330,2025-Q3,Human Resources,Manager,HUM-O1,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.63,26.3,Off Track,EMP-EEEC8385FF
+KR-00331,2025-Q3,Human Resources,Manager,HUM-O2,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,12.75,59.4,At Risk,EMP-DFF394E368
+KR-00332,2025-Q3,Human Resources,Manager,HUM-O2,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,66.38,87.9,On Track,EMP-DFF394E368
+KR-00333,2025-Q4,Human Resources,Manager,HUM-O1,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,12.86,78.4,On Track,EMP-EEEC8385FF
+KR-00334,2025-Q4,Human Resources,Manager,HUM-O1,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.98,96.2,On Track,EMP-EEEC8385FF
+KR-00335,2025-Q4,Human Resources,Manager,HUM-O2,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,16.08,101.0,On Track,EMP-EEEC8385FF
+KR-00336,2025-Q4,Human Resources,Manager,HUM-O2,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,61.92,73.1,On Track,EMP-EEEC8385FF
+KR-00337,2026-Q1,Human Resources,Manager,HUM-O1,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,13.04,74.0,On Track,EMP-89474FC558
+KR-00338,2026-Q1,Human Resources,Manager,HUM-O1,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,4.02,103.0,On Track,EMP-89474FC558
+KR-00339,2026-Q1,Human Resources,Manager,HUM-O2,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,14.22,77.8,On Track,EMP-89474FC558
+KR-00340,2026-Q1,Human Resources,Manager,HUM-O2,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,57.76,59.2,At Risk,EMP-89474FC558
+KR-00341,2026-Q2,Human Resources,Manager,HUM-O1,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,14.09,47.8,At Risk,EMP-97F481BED7
+KR-00342,2026-Q2,Human Resources,Manager,HUM-O1,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.8,59.7,At Risk,EMP-97F481BED7
+KR-00343,2026-Q2,Human Resources,Manager,HUM-O2,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,13.62,70.3,On Track,EMP-89474FC558
+KR-00344,2026-Q2,Human Resources,Manager,HUM-O2,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,68.06,93.5,On Track,EMP-89474FC558
+KR-00345,2026-Q3,Human Resources,Manager,HUM-O1,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,13.95,51.3,At Risk,EMP-EB0ABBD7E2
+KR-00346,2026-Q3,Human Resources,Manager,HUM-O1,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,3.93,86.8,On Track,EMP-EB0ABBD7E2
+KR-00347,2026-Q3,Human Resources,Manager,HUM-O2,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,12.65,58.1,At Risk,EMP-EEEC8385FF
+KR-00348,2026-Q3,Human Resources,Manager,HUM-O2,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,66.53,88.4,On Track,EMP-EEEC8385FF
+KR-00349,2026-Q4,Human Resources,Manager,HUM-O1,Meningkatkan retensi karyawan,Turnover tahunan,%,down,16.0,12.0,14.25,43.8,At Risk,EMP-ACDE2FF5C5
+KR-00350,2026-Q4,Human Resources,Manager,HUM-O1,Meningkatkan retensi karyawan,Skor engagement karyawan,skor 1-5,up,3.5,4.0,4.0,99.0,On Track,EMP-ACDE2FF5C5
+KR-00351,2026-Q4,Human Resources,Manager,HUM-O2,Memperkuat pengembangan kompetensi,Jam pelatihan per karyawan,jam,up,8.0,16.0,13.47,68.4,At Risk,EMP-7B4E797D46
+KR-00352,2026-Q4,Human Resources,Manager,HUM-O2,Memperkuat pengembangan kompetensi,Posisi kunci dengan suksesor,%,up,40.0,70.0,60.93,69.8,At Risk,EMP-7B4E797D46
