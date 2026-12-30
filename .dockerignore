@@ -1,0 +1,10 @@
+.venv/
+.git/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/
+data/*.db
+notebooks/
+powerbi/
+docs/
+*.pbix
