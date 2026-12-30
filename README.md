@@ -2,7 +2,7 @@
 
 Aplikasi analitik SDM untuk tim HR: memantau KPI karyawan, memprediksi dan menjelaskan risiko karyawan keluar (*attrition*), mensimulasikan program retensi dalam rupiah, dan mengelola OKR tim, dengan login dan hak akses yang terhubung ke data HR.
 
-**Demo online:** _[tambahkan link setelah deploy]_ · Akun demo: `dewi.hr` (Admin HR), `bayu.hrbp`, `andi.mgr`, `rina.dir` · password `PeopleDemo2026`
+**Demo online:** [https://people-analytics-okr-f6fc3.containers.snapdeploy.app](https://people-analytics-okr-f6fc3.containers.snapdeploy.app) (gratis, tidur bila tidak dipakai; buka pertama bisa butuh ±1 menit) · Akun demo: `dewi.hr` (Admin HR), `bayu.hrbp`, `andi.mgr`, `rina.dir` · password `PeopleDemo2026`
 
 **Laporan Power BI (PDF):** [`powerbi/HR_People_Analytics.pdf`](powerbi/HR_People_Analytics.pdf) · **Studi kasus 1 halaman:** [`docs/studi_kasus.pdf`](docs/studi_kasus.pdf)
 
